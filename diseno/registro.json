@@ -1562,6 +1562,40 @@
    ],
    "formularios_en_pagina": [],
    "nota": "La cuenta de plata (comisiones de Booking) NO va en la web: va en un PDF aparte para el dueño."
+  },
+  {
+   "slug": "pizzeria-jose",
+   "url": "https://pizzeria-jose.vercel.app/",
+   "hero": {
+    "arquetipo": "cartel-o-marquesina",
+    "detalle": "Cartel rojo de pizzería porteña: 'Gran' chico arriba y 'Pizzería José' en letras de marquesina dentro de un cartel con marco de lamparitas que se encienden en secuencia, y (Sofia Sans Extra Condensed 900) que se prenden una por una en la intro; abajo 'pizza al corte · desde 1943' en neón (Tilt Neon), estado abierto/cerrado, 'Armá tu pedido' y WhatsApp; debajo la vidriera con fotos del salón (1 paño en celu, 3 en desktop) y etiqueta con la dirección",
+    "mascara_foto": "paños de vidriera con marco",
+    "botones": 2,
+    "animado": true
+   },
+   "nav": "sello JOSÉ/DEVOTO arriba y botón fijo 'Menú' que abre un menú a pantalla completa; se esconde al bajar y vuelve al subir",
+   "botones_estilo": "placa de cartel: rectángulo radio 10 con reborde inferior de 4 px, rojo o amarillo",
+   "firma": "se prende el cartel: las letras se encienden una por una (intro y entradas de sección con luz), detalle de neón",
+   "wow": "La de todos los gustos: pizza de 8 porciones de gustos distintos que gira (se arrastra), tocás una porción y sale al plato con nombre y botones Porción/Grande que suman a 'Tu caja' del kit; tamaño fijo; carteles de neón con el nombre de cada gusto (a los costados en desktop, en tira debajo en celu) que se prenden con la porción elegida",
+   "fuentes": {
+    "titulos": "Sofia Sans Extra Condensed 800/900",
+    "cuerpo": "Public Sans",
+    "detalle": "Tilt Neon"
+   },
+   "fondo": "#F4F1EC",
+   "piezas": "intro marquesina · hero cartel + vidriera · pizza de todos los gustos · carta como pantallas del mostrador (paginada) · también hay (empanadas, cocina, postres) · pedí en 3 pasos · historia 1943/1992/hoy · el salón (galería arrastrable + reseñas) · cómo llegar con horarios y mapa",
+   "secciones": [
+    "hero",
+    "gustos",
+    "carta",
+    "tambien",
+    "pedi",
+    "historia",
+    "salon",
+    "llegar"
+   ],
+   "formularios_en_pagina": [],
+   "nota": "Precios 'a confirmar' (PedidosYa bloqueó el relevamiento): el talle va como nota en el carrito."
   }
  ]
 }

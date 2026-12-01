@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -1469,6 +1469,35 @@
    ],
    "formularios_en_pagina": [],
    "experimento": "A (demo liviana; la cuenta va en el mensaje, no en la web; reserva por mail porque no tienen WhatsApp)"
+  },
+  {
+   "slug": "posada-del-faro",
+   "url": "https://posada-del-faro.vercel.app/",
+   "hero": {
+    "arquetipo": "foto-revelada-por-haz",
+    "detalle": "fondo noche de faro con el faro dibujado grande a la izquierda (celu: chico arriba a la izquierda); la foto real solo se ve fuerte dentro de la cuña de luz (máscara cónica desde la lámpara) y cada 6,5 s el faro da una vuelta entera y deja la foto siguiente donde pasó la luz (49/10/63 desktop, 17/18/50 celu); título abajo, índice vertical a la derecha",
+    "mascara_foto": "cuña de luz cónica que sale de la lámpara",
+    "botones": 1,
+    "animado": true
+   },
+   "nav": "desktop: índice vertical a la derecha (Casa 01 · Fechas 02 · La cuenta 03) en una placa noche/cal; celu: sin barra, botón flotante 'Fechas' con el faro",
+   "botones_estilo": "rectángulo recto (cal o noche) que cruza una franja de luz en diagonal al pasar o tocar",
+   "firma": "el haz: la intro dibuja el faro, prende la lámpara y la luz da una vuelta descubriendo la foto; las secciones entran barridas por una máscara de luz; el haz del motor destella al elegir noches",
+   "wow": "Tus noches con luz: el faro proyecta el haz sobre el calendario (2 meses desktop, 1 celu, 6 filas fijas); pestañas Superior/Standard/Junior con sus tarifas por noche, tocar llegada y salida ilumina las noches; ficha de tamaño fijo en la luz con fechas, total, desglose, seña y mínimos según sus reglas (Año Nuevo 100 % y 7 noches); Reservar abre popup y sale por WhatsApp",
+   "fuentes": {
+    "titulos": "DM Serif Display",
+    "cuerpo": "Hanken Grotesk",
+    "acento": "IBM Plex Mono (cifras y fechas)"
+   },
+   "fondo": "#12243A",
+   "piezas": "intro del faro · hero el haz · motor tus noches con luz · la cuenta (ticket del huésped con cama adicional + 3 pasos: seña, horarios, cancelación) · pie",
+   "secciones": [
+    "casa",
+    "fechas",
+    "cuenta"
+   ],
+   "formularios_en_pagina": [],
+   "experimento": "A (demo liviana; la cuenta de comisiones va en el mensaje, no en la web; reserva solo por WhatsApp)"
   }
  ]
 }

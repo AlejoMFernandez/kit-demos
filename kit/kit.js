@@ -14,6 +14,7 @@
 //   estadias → alojamientos: [data-kit="estadias"] y [data-kit-open="estadias"] (noches, habitaciones, tarifas por temporada, seña)
 //   giftcards → [data-kit="giftcard"] o kit.giftcards.agregar({ monto, para, de, mensaje }) (necesita carrito)
 //   eventos  → "eventos" en cliente.json: catas / pop-ups editables desde el panel; kit.eventos.lista() + evento kit:eventos
+//   mapa     → cada [data-kit-mapa]: mapa real con el pin de la marca anclado al local (kit/mapa.js, kit 1.24)
 //   admin    → el panel vive en /admin (ver kit/admin)
 import { createStore } from './store/index.js';
 import { applyTheme } from './core/theme.js';
@@ -37,7 +38,7 @@ import { initCanchas } from './modules/canchas.js';
 import { tieneEventos, aplicarEventos, proximos } from './core/eventos.js';
 import { sucursales, preciosPorSucursal, precioEnSede, conPreciosSede } from './core/sucursales.js';
 
-export const VERSION = '1.23.0';
+export const VERSION = '1.24.0';
 
 export { stockDe };
 
@@ -158,6 +159,9 @@ export async function initKit(opts = {}) {
     ctx.store.onChange(pintar);
     await pintar();
   }
+
+  // mapa con pin anclado (kit 1.24): se baja solo si la página tiene uno
+  if (document.querySelector('[data-kit-mapa]')) import('./mapa.js').then(m => m.montarMapas()).catch(err => console.warn('[kit] mapa', err));
 
   // Píldora "Probá el panel": en la demo invita al dueño a entrar a /admin.
   if (ctx.store.modo === 'demo' && M.admin && opts.badge !== false) {

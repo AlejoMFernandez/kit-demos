@@ -1,0 +1,42 @@
+/* KIT DEMOS — mapa con pin anclado (kit/mapa.js). Lee las variables --kit-* de la marca, con respaldo propio. */
+[data-kit-mapa] { position: relative; overflow: hidden; isolation: isolate; }
+.kit-mapa { position: absolute; inset: 0; z-index: 0; background: color-mix(in srgb, var(--kit-bg, #eee) 80%, #ccc); font-family: var(--kit-font-body, inherit); }
+.kit-mapa .leaflet-tile-pane { filter: var(--kit-mapa-filtro, none); }
+.kit-mapa.leaflet-container a { color: var(--kit-primary, #111); }
+
+/* pin: un marcador de tamaño 0 en la coordenada; el dibujo cuelga hacia arriba con la punta justo encima */
+.kit-mapa-marcador { background: none; border: 0; }
+.kit-mapa-pin { position: absolute; left: 0; bottom: 0; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; cursor: pointer;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,.35)); animation: kit-mapa-cae .7s cubic-bezier(.2,.8,.2,1.2) backwards; transform-origin: 50% 100%; }
+.kit-mapa-pin__cabeza { width: 64px; height: 64px; border-radius: 50%; background: var(--kit-surface, #fff); display: grid; place-items: center; box-shadow: 0 0 0 4px var(--kit-surface, #fff); }
+.kit-mapa-pin__cabeza img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; display: block; }
+.kit-mapa-pin__punto { width: 22px; height: 22px; border-radius: 50%; background: var(--kit-accent, #c00); }
+.kit-mapa-pin__punta { width: 0; height: 0; margin-top: 2px; border: 9px solid transparent; border-top: 13px solid var(--kit-surface, #fff); border-bottom: 0; }
+.kit-mapa-pin__sombra { position: absolute; left: 0; top: 0; width: 18px; height: 6px; margin: -3px 0 0 -9px; border-radius: 50%; background: rgba(0,0,0,.28); filter: blur(1.5px); pointer-events: none; }
+.kit-mapa-marcador:hover .kit-mapa-pin, .kit-mapa-marcador:focus-visible .kit-mapa-pin { transform: translateX(-50%) translateY(-3px); transition: transform .2s; }
+.kit-mapa-marcador:focus-visible { outline: none; }
+.kit-mapa-marcador:focus-visible .kit-mapa-pin__cabeza { box-shadow: 0 0 0 4px var(--kit-surface, #fff), 0 0 0 7px var(--kit-accent, #c00); }
+@keyframes kit-mapa-cae { from { opacity: 0; transform: translateX(-50%) translateY(-26px) scale(.8); } to { opacity: 1; transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .kit-mapa-pin { animation: none; } }
+
+/* globo con nombre, dirección y "Cómo llego" */
+.kit-mapa-globo .leaflet-popup-content-wrapper { border-radius: var(--kit-radius, 12px); background: var(--kit-surface, #fff); color: var(--kit-text, #151515); box-shadow: var(--kit-shadow, 0 10px 30px -12px rgba(0,0,0,.35)); }
+.kit-mapa-globo .leaflet-popup-tip { background: var(--kit-surface, #fff); }
+.kit-mapa-globo .leaflet-popup-content { margin: 12px 16px; display: grid; gap: 3px; font: 400 14px/1.35 var(--kit-font-body, inherit); min-width: 170px; }
+.kit-mapa-globo__t { font: 700 16px/1.15 var(--kit-font-head, inherit); }
+.kit-mapa-globo__d { color: var(--kit-muted, #666); }
+.kit-mapa-globo__a { margin-top: 6px; font-weight: 700; color: var(--kit-primary, #111) !important; text-decoration: none; }
+.kit-mapa-globo__a:hover { text-decoration: underline; }
+
+/* controles */
+.kit-mapa-ctl { display: grid; gap: 6px; margin: 0 12px 26px 0 !important; }
+.kit-mapa-ctl button { width: 40px; height: 40px; border: 0; border-radius: var(--kit-radius-btn, 10px); background: var(--kit-surface, #fff); color: var(--kit-text, #151515);
+  font: 700 20px/1 var(--kit-font-body, system-ui); display: grid; place-items: center; cursor: pointer; box-shadow: 0 4px 12px -4px rgba(0,0,0,.35); }
+.kit-mapa-ctl button:hover { background: var(--kit-primary, #111); color: var(--kit-on-primary, #fff); }
+.kit-mapa-ctl button:focus-visible { outline: 3px solid var(--kit-accent, #c00); outline-offset: 2px; }
+.kit-mapa .leaflet-control-attribution { font-size: 10px; background: color-mix(in srgb, var(--kit-surface, #fff) 82%, transparent); }
+
+/* aviso de gesto */
+.kit-mapa-aviso { position: absolute; inset: 0; z-index: 500; display: grid; place-items: center; padding: 24px; text-align: center; pointer-events: none;
+  background: rgba(0,0,0,.45); color: #fff; font: 600 17px/1.3 var(--kit-font-body, inherit); opacity: 0; transition: opacity .25s; }
+.kit-mapa-aviso.is-on { opacity: 1; }

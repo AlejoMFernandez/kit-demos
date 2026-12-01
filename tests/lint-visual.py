@@ -380,7 +380,7 @@ async def revisar(browser, nombre, w, h, tactil):
 
 
 PERF = r"""() => { const vh = innerHeight, out = { sin_medidas: [], sin_lazy: [], desperdicio: [] };
-  for (const im of document.images) { const r = im.getBoundingClientRect(); if (r.width < 40 || !im.currentSrc || im.currentSrc.startsWith('data:') || /\.svg/.test(im.currentSrc)) continue;
+  for (const im of document.images) { const r = im.getBoundingClientRect(); if (r.width < 40 || !im.currentSrc || im.currentSrc.startsWith('data:') || /\.svg/.test(im.currentSrc) || im.classList.contains('leaflet-tile')) continue;  // tiles del mapa: Leaflet ya las pide solo cuando se ven
     const n = im.currentSrc.split('/').pop().split('?')[0].slice(0, 40), cs = getComputedStyle(im), top = r.top + scrollY;
     if (!(im.getAttribute('width') && im.getAttribute('height')) && cs.aspectRatio === 'auto' && !/px/.test(im.style.height || '')) out.sin_medidas.push(n);
     if (top > vh * 1.5 && im.loading !== 'lazy') out.sin_lazy.push(n);

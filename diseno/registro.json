@@ -1413,6 +1413,35 @@
    ],
    "formularios_en_pagina": [],
    "experimento": "A (demo liviana)"
+  },
+  {
+   "slug": "la-posadita",
+   "url": "https://la-posadita.vercel.app/",
+   "hero": {
+    "arquetipo": "logo-como-ventana",
+    "detalle": "la casita del cartel real (techo con la punta corrida a la izquierda) gigante como ventana: adentro pasan 60/45/59 en desktop y 7/59/54 en celu con zoom lento; abajo la placa con L a POSADITA como en el cartel; pie con 4,8 de Google, 'La Juanita — José Ignacio' espaciado y el llavero 'Reservá directo'",
+    "mascara_foto": "polígono asimétrico del cartel (distinto en celu y desktop) con borde pizarra",
+    "botones": 1,
+    "animado": true
+   },
+   "nav": "sin barra: solo el llavero 'Reservá directo' en el hero, flotante después del hero (se esconde sobre el tablero en celu y en el pie)",
+   "botones_estilo": "llavero: etiqueta con punta a la izquierda y agujero, naranja toalla, se mece al pasar",
+   "firma": "vaivén: todo cuelga de un punto y llega meciéndose (el cartel del clavo en la intro, las llaves del gancho, las entradas de sección)",
+   "wow": "Tablero de llaves: la casita en pizarra con un riel y 4 llaves de latón (una por unidad, etiqueta en forma de casita de color); el mouse las hace mecer, el toque descuelga una y abre sobre el tablero una ficha de tamaño fijo (foto, para cuántos, chips, 'Ver fechas' que abre estadías del kit con esa unidad)",
+   "fuentes": {
+    "titulos": "League Gothic",
+    "cuerpo": "Onest",
+    "acento": "Josefin Sans 600 espaciada (subtítulo del cartel)"
+   },
+   "fondo": "#FBF7EF",
+   "piezas": "intro (el cartel cuelga del clavo y crece hasta ser la ventana) · hero casita · tablero de llaves sobre turquesa pileta · pie pizarra con mapa en forma de casita y contacto",
+   "secciones": [
+    "inicio",
+    "llaves",
+    "llegar"
+   ],
+   "formularios_en_pagina": [],
+   "experimento": "A (demo liviana; la cuenta va en el mensaje, no en la web)"
   }
  ]
 }

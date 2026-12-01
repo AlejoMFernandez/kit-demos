@@ -1532,6 +1532,36 @@
     "llegar"
    ],
    "formularios_en_pagina": []
+  },
+  {
+   "slug": "posada-paradiso",
+   "url": "https://posada-paradiso.vercel.app/",
+   "experimento": "A (demo liviana, alojamiento)",
+   "hero": {
+    "arquetipo": "video-o-loop + tipografia-gigante-sobre-foto",
+    "detalle": "'Paradiso' gigante a todo el ancho con la i convertida en el faro de José Ignacio (es su logo); cada 6,5 s el haz del faro gira desde la linterna y deja otra foto de la pileta (22/59/6 desktop, 10/23/2 celu); kicker 'La primera posada del pueblo de José Ignacio', CTA 'Elegí tus noches' y punto que titila 'Puesto Paradiso · hoy desde las 20:00 hs'",
+    "mascara_foto": "barrido cónico (haz de faro) entre fotos",
+    "botones": 1,
+    "animado": true
+   },
+   "nav": "sin barra en el hero; después barra arena con el logo de la i-faro y 'Reservá'",
+   "botones_estilo": "rectángulo rojo que al pasar se llena de agua turquesa oscura con borde de ola",
+   "firma": "el haz del faro: la intro es la noche barrida por el haz desde la i del logo, el haz cambia las fotos del hero y cada bloque se descubre con un barrido cónico de luz",
+   "wow": "La posada desde arriba: tira de noches arrastrable + plano cenital plano (jardín, pileta con sombrillas, 18 dobles y 2 suites con terrazas); las libres esas noches se prenden con luz cálida, las ocupadas rayadas; la ficha de tamaño fijo aparece sobre la pileta con foto, noches y total; 'Reservar la N' abre el popup de estadías del kit",
+   "fuentes": {
+    "titulos": "Outfit (como el wordmark)",
+    "cuerpo": "Instrument Sans"
+   },
+   "fondo": "#F3EBDD",
+   "piezas": "intro faro · hero i-faro con loop de fotos · habitaciones con pestañas doble/suite y mosaico · plano de reservas · galería suelta 'Del jardín al faro' · pie noche",
+   "secciones": [
+    "hero",
+    "habitaciones",
+    "plano",
+    "pueblo"
+   ],
+   "formularios_en_pagina": [],
+   "nota": "La cuenta de plata (comisiones de Booking) NO va en la web: va en un PDF aparte para el dueño."
   }
  ]
 }

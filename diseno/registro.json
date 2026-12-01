@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-30",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -1351,6 +1351,37 @@
     "carta",
     "catering",
     "locales"
+   ],
+   "formularios_en_pagina": []
+  },
+  {
+   "slug": "panaderia-sanabria",
+   "url": "https://panaderia-sanabria.vercel.app/",
+   "hero": {
+    "arquetipo": "vidriera",
+    "detalle": "el azulejo azul petróleo en espiga del local a pantalla completa (SVG plano), el cartel 'Sanabria' vectorizado de la fachada gigante arriba, y una sola torta grande en una blonda de papel que gira lenta como vitrina giratoria; cada 5 s o al arrastrar/tocar da un giro y entra otra torta; cartelito de papel colgado de un piolín con nombre, descripción y 'Encargá esta torta'",
+    "mascara_foto": "círculo dentro de blonda calada (festón)",
+    "botones": 3,
+    "animado": true
+   },
+   "nav": "sello redondo de su caja (Panadería · Sanabria · desde 1977) arriba a la izquierda que abre el menú a pantalla completa desplegándose como papel; carrito = etiqueta de papel 'Tu paquete' colgada de un piolín que se mece, arriba a la derecha",
+   "botones_estilo": "etiqueta de regalo con ojal (frambuesa) que se corre y gira al hover; secundario: texto con subrayado de piolín punteado frambuesa",
+   "firma": "el paquete: el papel se abre desde el centro en dos solapas (intro y entradas) y el piolín frambuesa y blanco se dibuja",
+   "wow": "La docena atada: 6 facturas reales en el mostrador (3 y 3 a los lados en desktop, 2 filas en celu); tocarlas (o arrastrarlas con el mouse) las hace volar a la bandeja de cartón con papel; rótulo fijo con la última y la cuenta; al llenarse el papel con el logo se cierra, el piolín se ata, estampa el sello y una etiqueta kraft resume el contenido; suma 'Docena surtida' al carrito con nota",
+   "fuentes": {
+    "titulos": "Gloock",
+    "cuerpo": "Albert Sans",
+    "acento": "Marcellus"
+   },
+   "fondo": "rgb(30, 78, 94)",
+   "piezas": "hero vidriera giratoria · docena atada (WOW) · tortas por encargo (riel de blondas arrastrable + 3 pasos) · desde 1977 (fachada envuelta con piolín + 3 hitos + 2 fotos) · carta como pizarra de papel sobre el azulejo (3 columnas, foto en blonda al pasar el mouse; pestañas en celu) · cómo llegar (mapa Google + pin sello + horarios) · pie chocolate",
+   "secciones": [
+    "inicio",
+    "docena",
+    "tortas",
+    "historia",
+    "carta",
+    "llegar"
    ],
    "formularios_en_pagina": []
   }

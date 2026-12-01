@@ -534,3 +534,30 @@ Para cadenas con la misma carta y precios distintos en cada local (ej. Hobby: Ma
 - La sede de precios es la elegida en el carrito (`kit.carrito.setSucursal(id)` o `data-kit-sucursal`): la carta y el carrito se recalculan solos y se dispara `kit:precios`.
 - En la demo: `kit.precio(p)` devuelve el precio de la sede actual (para WOWs propios).
 - El panel muestra un campo de precio por sede y el “subir %” sube todas.
+
+
+## Mapa con el pin anclado (kit 1.24)
+
+Mapa real (Leaflet alojado en `kit/vendor`, calles de CARTO/OpenStreetMap) con el pin de la marca puesto
+**en la coordenada del local**: si el visitante arrastra o acerca el mapa, el pin se mueve con él.
+Nunca dibujar un pin encima de un iframe de Google: se queda quieto y deja de marcar el local.
+
+```html
+<div class="mapa" data-kit-mapa
+     data-lat="-34.6106958" data-lng="-58.5070978" data-zoom="16"
+     data-nombre="Panadería Sanabria" data-direccion="Sanabria 2804, Villa Devoto"
+     data-pin="img/sello.svg" data-filtro="sepia(.2) saturate(.8)"></div>
+```
+
+- El contenedor necesita alto propio (`height`/`min-height`); el mapa lo ocupa entero.
+- Se monta solo con `initKit()`. Sin kit: `import { montarMapas } from './kit/mapa.js'; montarMapas();`.
+  Leaflet se baja recién cuando el mapa se acerca a la pantalla: no pesa en la carga inicial.
+- **Coordenadas**: las de la ficha de Google Maps del local (la URL trae `!3d<lat>!4d<lng>`), nunca a ojo.
+- **Pin propio**: `<template data-kit-mapa-pin>…</template>` adentro del contenedor. Se dibuja con la punta
+  abajo al centro, justo sobre la coordenada (si la punta sobresale de la caja, compensar con `margin-bottom`).
+  `data-globo-alto` = alto del pin en px, para que el globo con nombre y "Cómo llego" se abra arriba.
+- `data-estilo`: `voyager` (por defecto), `claro`, `oscuro`, `osm`. `data-filtro`: filtro CSS para teñir las calles.
+- Gestos como el embed de Google: en la compu se arrastra y el zoom va con los botones o Ctrl/⌘ + rueda;
+  en el celu un dedo sigue scrolleando la página y con dos se mueve el mapa. Botón "volver al local".
+- Varias sedes: `el.__kitMapa.irA({ lat, lng, nombre, direccion, destino })` (o el evento `kit:mapa`, que trae la API).
+- Si Leaflet no carga, cae al iframe de Google con su propio marcador (sin nada encima).

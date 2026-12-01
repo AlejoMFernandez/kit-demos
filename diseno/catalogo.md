@@ -141,6 +141,13 @@ la dirección y los botones de cómo llegar y contacto. **Sin fotos**: las del l
 y acá sobran y le sacan lugar al mapa. En desktop, mapa y horarios se reparten todo el ancho; en el celu,
 horarios arriba y mapa debajo.
 
+**El pin va anclado al local, nunca encima del mapa.** Un pin dibujado sobre el iframe de Google se queda
+quieto en el centro: si el visitante arrastra el mapa, el pin lo acompaña y deja de marcar el local (pasó en
+Sanabria, Granero, ISOLA, Mailo y Tibuk; corregido en kit 1.24). El mapa se arma con el módulo del kit
+(`<div data-kit-mapa data-lat data-lng …>`, ver `docs/INTEGRACION.md` → "Mapa"), con las coordenadas
+exactas de la ficha de Google Maps (`!3d<lat>!4d<lng>` en la URL) y el pin de la marca adentro de
+`<template data-kit-mapa-pin>`. Si se usa el iframe de Google, va solo, con su propio marcador y nada encima.
+
 ## Formularios
 
 Nunca desplegados en la página. Reservas, eventos, encargos y gift cards van como una sección con un buen CTA que

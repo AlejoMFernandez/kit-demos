@@ -1384,6 +1384,35 @@
     "llegar"
    ],
    "formularios_en_pagina": []
+  },
+  {
+   "slug": "casa-zinc",
+   "url": "https://casa-zinc.vercel.app/",
+   "hero": {
+    "arquetipo": "objeto-grafico-propio",
+    "detalle": "el calendario de chapa de la casa (taco con marco de zinc remachado) centrado sobre foto a sangre (7/18/38 desktop, 23/33/41 celu); pasar la hoja (toque, deslizar o flechas) cambia el día, la foto baja como hoja nueva y el CTA dice 'Reservar desde el vie 27 nov'; la intro arranca en DICIEMBRE · 31 · 2021, pasa hojas hasta hoy y vuela a su lugar",
+    "mascara_foto": "ninguna (foto a sangre con degradé abajo)",
+    "botones": 2,
+    "animado": true
+   },
+   "nav": "solo la placa del logo (cartel de la fachada rehecho con tipografía) + 'Reservar directo' tipeado; la barra se esconde al bajar",
+   "botones_estilo": "placa de chapa gris con 4 remaches y sombra dura que se hunde al apretar; link a máquina con subrayado que se recoge",
+   "firma": "la hoja del taco: títulos, secciones, ficha y cifras de la cuenta entran girando desde su bisagra de arriba (rotateX)",
+   "wow": "Cinco mundos: los globos reales de su colección (fotos recortadas en círculo) son las habitaciones; ruedan al arrastrar, tocar el del centro abre encima una ficha de anticuario de tamaño fijo (lote, temporada según el día del taco, precio publicado 2021/22, reservar con la llegada del taco)",
+   "fuentes": {
+    "titulos": "Antonio",
+    "cuerpo": "Spectral",
+    "acento": "Courier Prime"
+   },
+   "fondo": "rgb(237, 230, 214)",
+   "piezas": "hero taco · cinco mundos (WOW) · la cuenta (nota a máquina sobre chapa de zinc con chips de habitación/temporada/comisión) · pie hierro",
+   "secciones": [
+    "inicio",
+    "mundos",
+    "cuenta"
+   ],
+   "formularios_en_pagina": [],
+   "experimento": "A (demo liviana)"
   }
  ]
 }

@@ -22,9 +22,10 @@
     "pais": {
       "enum": [
         "AR",
+        "UY",
         "BR"
       ],
-      "description": "Define moneda (ARS/BRL), formato, zona horaria y credenciales de Mercado Pago."
+      "description": "Define moneda (ARS/USD/BRL), formato, zona horaria y credenciales de Mercado Pago (UY: dólares, sin Mercado Pago)."
     },
     "idioma": {
       "enum": [

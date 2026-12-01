@@ -7,7 +7,7 @@
 //   <div class="mapa" data-kit-mapa
 //        data-lat="-34.6106958" data-lng="-58.5070978" data-zoom="16"
 //        data-pin="img/sello.svg" data-nombre="Panadería Sanabria" data-direccion="Sanabria 2804, Villa Devoto"
-//        data-estilo="voyager"></div>
+//        data-filtro="sepia(.25) saturate(.7)"></div>
 //   <script type="module">import { montarMapas } from './kit/mapa.js'; montarMapas();</script>
 //
 // También se monta solo con initKit() si hay [data-kit-mapa] en la página.
@@ -15,20 +15,17 @@
 // Coordenadas: SIEMPRE las del local (Google Maps → ficha del local → la URL trae "!3d<lat>!4d<lng>").
 // Pin propio: un <template data-kit-mapa-pin> adentro del contenedor reemplaza el pin por defecto
 //   (el HTML del template se dibuja con la punta abajo al centro, justo sobre la coordenada).
-// data-estilo: voyager (por defecto) | claro | oscuro | osm.  data-filtro: filtro CSS para teñir las calles
+// data-filtro: filtro CSS para teñir las calles de OpenStreetMap
 //   con la paleta de la marca (ej. "sepia(.25) saturate(.8)").  data-rotulo="false" quita el globo con el nombre;
 //   data-globo-alto: alto del pin propio en px (el globo se abre arriba de él; por defecto 80).
 // Gestos: en compu se arrastra y se hace zoom con los botones o Ctrl + rueda; en el celu un dedo
 //   sigue scrolleando la página y con dos dedos se mueve y se acerca el mapa (como Google Maps embebido).
-// Carga perezosa: Leaflet (alojado en kit/vendor, sin CDN) se baja recién cuando el mapa se acerca a la pantalla.
+// Carga perezosa: Leaflet (alojado en kit/vendor, sin CDN; calles de OpenStreetMap) se baja recién cuando el mapa se acerca a la pantalla.
 
 const BASE = new URL('./', import.meta.url);
-const ESTILOS = {
-  voyager: { url: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · © <a href="https://carto.com/attributions">CARTO</a>', sub: 'abcd' },
-  claro:   { url: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · © <a href="https://carto.com/attributions">CARTO</a>', sub: 'abcd' },
-  oscuro:  { url: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · © <a href="https://carto.com/attributions">CARTO</a>', sub: 'abcd' },
-  osm:     { url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', sub: '' },
-};
+// Calles de OpenStreetMap (sin clave). CARTO pide API key desde 2026: sus tiles salen con "API KEY REQUIRED".
+// data-tiles="https://…/{z}/{x}/{y}.png" (+ data-atribucion) usa otro proveedor si el cliente tiene uno con clave.
+const OSM = { url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', sub: '' };
 
 let leafletP = null;
 function cargarLeaflet() {
@@ -71,7 +68,7 @@ async function montar(el, opts = {}) {
     el.innerHTML = `<iframe title="Mapa: ${esc(d.nombre || '')}" src="https://www.google.com/maps?q=${lat},${lng}&z=${zoom}&output=embed" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>`;
     return null;
   }
-  const est = ESTILOS[d.estilo] || ESTILOS.voyager;
+  const est = d.tiles ? { url: d.tiles, attr: d.atribucion || OSM.attr, sub: d.subdominios || 'abc' } : OSM;
   const caja = document.createElement('div');
   caja.className = 'kit-mapa';
   if (d.filtro) caja.style.setProperty('--kit-mapa-filtro', d.filtro);

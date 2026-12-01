@@ -538,7 +538,7 @@ Para cadenas con la misma carta y precios distintos en cada local (ej. Hobby: Ma
 
 ## Mapa con el pin anclado (kit 1.24)
 
-Mapa real (Leaflet alojado en `kit/vendor`, calles de CARTO/OpenStreetMap) con el pin de la marca puesto
+Mapa real (Leaflet alojado en `kit/vendor`, calles de OpenStreetMap) con el pin de la marca puesto
 **en la coordenada del local**: si el visitante arrastra o acerca el mapa, el pin se mueve con él.
 Nunca dibujar un pin encima de un iframe de Google: se queda quieto y deja de marcar el local.
 
@@ -556,7 +556,8 @@ Nunca dibujar un pin encima de un iframe de Google: se queda quieto y deja de ma
 - **Pin propio**: `<template data-kit-mapa-pin>…</template>` adentro del contenedor. Se dibuja con la punta
   abajo al centro, justo sobre la coordenada (si la punta sobresale de la caja, compensar con `margin-bottom`).
   `data-globo-alto` = alto del pin en px, para que el globo con nombre y "Cómo llego" se abra arriba.
-- `data-estilo`: `voyager` (por defecto), `claro`, `oscuro`, `osm`. `data-filtro`: filtro CSS para teñir las calles.
+- `data-filtro`: filtro CSS para teñir las calles con la paleta (ej. `sepia(.25) saturate(.7)`). OpenStreetMap no pide clave;
+  CARTO sí (desde 2026 sus tiles dicen "API KEY REQUIRED"): no usarlo. Otro proveedor: `data-tiles` + `data-atribucion`.
 - Gestos como el embed de Google: en la compu se arrastra y el zoom va con los botones o Ctrl/⌘ + rueda;
   en el celu un dedo sigue scrolleando la página y con dos se mueve el mapa. Botón "volver al local".
 - Varias sedes: `el.__kitMapa.irA({ lat, lng, nombre, direccion, destino })` (o el evento `kit:mapa`, que trae la API).

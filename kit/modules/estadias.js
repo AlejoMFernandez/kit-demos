@@ -144,7 +144,7 @@ export function initEstadias(ctx, opts = {}) {
         <div><span>${esc(t('estLlegada'))}</span><b>${esc(fCorta(st.llegada))}</b></div>
         <div><span>${esc(t('estSalida'))}</span><b>${esc(fCorta(st.salida))}</b></div>
         <div><span>${q ? esc(`${q.noches} × ${prom != null ? ctx.money(prom) : t('sinPrecio')}`) : esc(t('estNochesLbl'))}</span><b>${q ? (q.total != null ? ctx.money(q.total) : esc(t('sinPrecio'))) : '—'}</b></div>
-        <div class="kit-est__sena"><span>${esc(t('estSenaLbl', { pct: q?.pct ?? (tarifas.sena ?? E.sena) }))}</span><b>${q?.sena != null ? ctx.money(q.sena) : '—'}</b></div>
+        ${(q?.pct ?? (tarifas.sena ?? E.sena)) ? `<div class="kit-est__sena"><span>${esc(t('estSenaLbl', { pct: q?.pct ?? (tarifas.sena ?? E.sena) }))}</span><b>${q?.sena != null ? ctx.money(q.sena) : '—'}</b></div>` : ''}
         <p class="kit-est__min" ${q && q.noches < q.minNoches ? '' : 'hidden'}>${esc(t('estMinNoches', { n: q?.minNoches || E.minNoches }))}</p>`;
       const mp = el.querySelector('[data-mp]'); if (mp) mp.disabled = !!q && q.total == null;
       el.querySelector('[data-hues-n]').textContent = st.huespedes;

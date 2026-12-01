@@ -1498,6 +1498,40 @@
    ],
    "formularios_en_pagina": [],
    "experimento": "A (demo liviana; la cuenta de comisiones va en el mensaje, no en la web; reserva solo por WhatsApp)"
+  },
+  {
+   "slug": "cafe-de-garcia",
+   "url": "https://cafe-de-garcia.vercel.app/",
+   "hero": {
+    "arquetipo": "papel-rasgado",
+    "detalle": "la esquina real de noche con el cartel verde prendido a sangre (18.1; recorte vertical en celu y horizontal en desktop) y encima la placa de papel crema rasgado de sus posts con 'Casi cien años en la misma esquina.', estado abierto/cerrado en vivo, Reservá tu mesa y Ver la carta; la placa se despega y sube girando al bajar; la intro es el grabado de la tapa de su carta que se entinta y el papel se rasga en dos dejando la esquina real",
+    "mascara_foto": "papel rasgado con fibra blanca (clip-path irregular)",
+    "botones": 2,
+    "animado": true
+   },
+   "nav": "sello CG arriba a la izquierda y 'Menú' arriba a la derecha en el hero; al pasar la primera pantalla baja una tira verde (wordmark crema, links, 'Para llevar' con contador de lugar reservado, Reservá); menú que cae como hoja de papel rasgada",
+   "botones_estilo": "cinta de papel verde con bordes laterales rasgados que se levanta y gira 1° al pasar; secundario: mayúsculas espaciadas con raya que se recoge",
+   "firma": "papel rasgado: la intro se rasga en dos, la placa del hero se despega al bajar, fichas, papeles de la historia, recortes y popups con borde de fibra",
+   "wow": "La mesa de pool de García (su fachada dice 'Pool · Billares' y hay un mural del pool en la terraza): mesa plana con paño verde, sello CG impreso y bandas con rombos dorados; física real (se arrastra la blanca hacia atrás y se suelta, o se toca una bola y va sola al agujero); 10 bolas = 10 platos; la embocada abre una ficha de papel rasgado de tamaño fijo sobre el paño con + al carrito; la bola 10 es 'La del Diego' (Ojo Diego Armando)",
+   "fuentes": {
+    "titulos": "Instrument Serif",
+    "cuerpo": "Open Sauce One (la de su carta)",
+    "acento": "Josefin Sans 600 espaciada (la de su carta)"
+   },
+   "fondo": "#F1EADB",
+   "piezas": "intro (grabado de la carta que se rasga) · hero esquina + placa · mesa de pool · historia en 4 papeles sobre el grabado · carta en hoja de papel con pestañas y foto al costado · Menú García como su placa verde con + · afiche de la peña · collage de la terraza · recortes · mapa OSM con el sello · pie verde con el grabado",
+   "secciones": [
+    "esquina",
+    "pool",
+    "historia",
+    "carta",
+    "menu-garcia",
+    "pena",
+    "terraza",
+    "dicen",
+    "llegar"
+   ],
+   "formularios_en_pagina": []
   }
  ]
 }

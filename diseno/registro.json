@@ -1442,6 +1442,33 @@
    ],
    "formularios_en_pagina": [],
    "experimento": "A (demo liviana; la cuenta va en el mensaje, no en la web)"
+  },
+  {
+   "slug": "kala-hotel-boutique",
+   "url": "https://kala-hotel-boutique.vercel.app/",
+   "hero": {
+    "arquetipo": "logo-como-ventana",
+    "detalle": "KALÁ gigante con las letras del cartel (K de trazo, A sin travesaño con gota) como ventanas a 4 fotos: pileta (25), palmeras y balcones (43), pileta (69) y buganvilia (53); gotas y tilde en fucsia; en celu KA / LÁ en dos renglones; las fotos se corren con el mouse",
+    "mascara_foto": "trazos gruesos de las letras del logo (SVG mask)",
+    "botones": 1,
+    "animado": true
+   },
+   "nav": "sin barra: logo trazado arriba a la izquierda y una acción subrayada 'Ver noches libres' a la derecha",
+   "botones_estilo": "persiana: contraventana azul Egeo con listones que se abren al pasar",
+   "firma": "encalado: todo entra con una pasada de brocha de cal (máscara con borde de cerda), también la intro y la salida de la cal",
+   "wow": "La pileta-calendario: la pileta (agua turquesa, borde de piedra, luz que se mueve) es el calendario dic-mar; habitaciones como toallas; noches ocupadas = lona a rayas de reposera; dos toques llegada/salida con ondas en el agua; un muelle fijo con andarivel de boyas guarda la guía, los avisos y la colchoneta (tamaño fijo) con total y 'Pedir la reserva' por mail",
+   "fuentes": {
+    "titulos": "Marcellus",
+    "cuerpo": "Manrope"
+   },
+   "fondo": "#FBFAF6",
+   "piezas": "intro (brocha pinta KALÁ, cae una flor de buganvilia, la cal se barre) · hero letras-ventana · pileta-calendario · pie azul Egeo",
+   "secciones": [
+    "inicio",
+    "noches"
+   ],
+   "formularios_en_pagina": [],
+   "experimento": "A (demo liviana; la cuenta va en el mensaje, no en la web; reserva por mail porque no tienen WhatsApp)"
   }
  ]
 }

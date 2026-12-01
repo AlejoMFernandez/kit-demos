@@ -59,10 +59,10 @@ function pinHTML(el, d) {
 async function montar(el, opts = {}) {
   if (el.__kitMapa) return el.__kitMapa;
   const d = { ...el.dataset, ...opts };
-  const lat = Number(d.lat), lng = Number(d.lng);
+  let lat = Number(d.lat), lng = Number(d.lng);
   if (!Number.isFinite(lat) || !Number.isFinite(lng)) { console.warn('[kit] mapa sin data-lat / data-lng', el); return null; }
-  const zoom = Number(d.zoom || 16);
-  const destino = d.destino || `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
+  let zoom = Number(d.zoom || 16);
+  const destinoDe = (x) => x.destino || `https://www.google.com/maps/dir/?api=1&destination=${x.lat},${x.lng}`;
   let L;
   try { L = await cargarLeaflet(); }
   catch (err) {
@@ -89,9 +89,9 @@ async function montar(el, opts = {}) {
 
   const icono = L.divIcon({ className: 'kit-mapa-marcador', html: pinHTML(el, d), iconSize: [0, 0], iconAnchor: [0, 0] });
   const marcador = L.marker([lat, lng], { icon: icono, keyboard: true, title: d.nombre || '', riseOnHover: true }).addTo(map);
+  const globo = (x) => `<strong class="kit-mapa-globo__t">${esc(x.nombre || '')}</strong>${x.direccion ? `<span class="kit-mapa-globo__d">${esc(x.direccion)}</span>` : ''}<a class="kit-mapa-globo__a" href="${esc(destinoDe(x))}" target="_blank" rel="noopener">${esc(d.textoLlegar || 'Cómo llego')} →</a>`;
   if (d.rotulo !== 'false' && (d.nombre || d.direccion)) {
-    marcador.bindPopup(`<strong class="kit-mapa-globo__t">${esc(d.nombre || '')}</strong>${d.direccion ? `<span class="kit-mapa-globo__d">${esc(d.direccion)}</span>` : ''}<a class="kit-mapa-globo__a" href="${esc(destino)}" target="_blank" rel="noopener">${esc(d.textoLlegar || 'Cómo llego')} →</a>`,
-      { className: 'kit-mapa-globo', offset: [0, -Number(d.globoAlto || 80)], closeButton: false, autoPanPadding: [24, 24] });
+    marcador.bindPopup(globo({ ...d, lat, lng }), { className: 'kit-mapa-globo', offset: [0, -Number(d.globoAlto || 80)], closeButton: false, autoPanPadding: [24, 24] });
   }
 
   // controles: acercar, alejar, volver al local
@@ -129,7 +129,19 @@ async function montar(el, opts = {}) {
 
   // si el contenedor cambia de tamaño (entrada animada, layout), recalcular sin perder el centro
   if ('ResizeObserver' in window) new ResizeObserver(() => map.invalidateSize({ pan: false })).observe(caja);
-  const api = { map, marcador, centrar: () => map.setView([lat, lng], zoom) };
+  const api = {
+    map, marcador,
+    centrar: () => map.setView([lat, lng], zoom),
+    // cambiar de sede (cadenas con varios locales): mueve el pin y el mapa a la otra dirección
+    irA(x = {}) {
+      lat = Number(x.lat); lng = Number(x.lng); if (x.zoom) zoom = Number(x.zoom);
+      Object.assign(d, x);
+      marcador.setLatLng([lat, lng]);
+      if (marcador.getPopup()) { marcador.closePopup(); marcador.setPopupContent(globo({ ...d, lat, lng })); }
+      const lejos = map.distance(map.getCenter(), [lat, lng]) > 5000;
+      lejos ? map.setView([lat, lng], zoom, { animate: false }) : map.flyTo([lat, lng], zoom, { duration: .6 });
+    },
+  };
   el.__kitMapa = api;
   el.classList.add('kit-mapa-on');
   el.dispatchEvent(new CustomEvent('kit:mapa', { bubbles: true, detail: api }));

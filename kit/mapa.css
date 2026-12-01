@@ -8,6 +8,7 @@
 .kit-mapa-marcador { background: none; border: 0; }
 .kit-mapa-pin { position: absolute; left: 0; bottom: 0; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; cursor: pointer;
   filter: drop-shadow(0 8px 10px rgba(0,0,0,.35)); animation: kit-mapa-cae .7s cubic-bezier(.2,.8,.2,1.2) backwards; transform-origin: 50% 100%; }
+.kit-mapa-pin--propio { filter: none; }
 .kit-mapa-pin__cabeza { width: 64px; height: 64px; border-radius: 50%; background: var(--kit-surface, #fff); display: grid; place-items: center; box-shadow: 0 0 0 4px var(--kit-surface, #fff); }
 .kit-mapa-pin__cabeza img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; display: block; }
 .kit-mapa-pin__punto { width: 22px; height: 22px; border-radius: 50%; background: var(--kit-accent, #c00); }

@@ -49,7 +49,7 @@
 	max-width: none !important;
 	max-height: none !important;
 	}
-.leaflet-container .leaflet-marker-pane img,
+/* kit-demos: sin ".leaflet-marker-pane img" acá, así el pin de cada marca conserva el tamaño de su logo */
 .leaflet-container .leaflet-shadow-pane img,
 .leaflet-container .leaflet-tile-pane img,
 .leaflet-container img.leaflet-image-layer,

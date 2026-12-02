@@ -1427,21 +1427,24 @@
    "nav": "sin barra: solo el llavero 'Reservá directo' en el hero, flotante después del hero (se esconde sobre el tablero en celu y en el pie)",
    "botones_estilo": "llavero: etiqueta con punta a la izquierda y agujero, naranja toalla, se mece al pasar",
    "firma": "vaivén: todo cuelga de un punto y llega meciéndose (el cartel del clavo en la intro, las llaves del gancho, las entradas de sección)",
-   "wow": "Tablero de llaves: la casita en pizarra con un riel y 4 llaves de latón (una por unidad, etiqueta en forma de casita de color); el mouse las hace mecer, el toque descuelga una y abre sobre el tablero una ficha de tamaño fijo (foto, para cuántos, chips, 'Ver fechas' que abre estadías del kit con esa unidad)",
+   "wow": "Un día en La Posadita: la casita del cartel grande y centrada; el techo torcido es el recorrido del sol, que se arrastra (o se toca una hora) y cambia la foto de la ventana, el color del cielo (de día a noche, el sol se vuelve luna) y una tarjeta de tamaño fijo con qué pasa a esa hora (desayuno, pileta, bici, playa, bar, noche)",
    "fuentes": {
     "titulos": "League Gothic",
     "cuerpo": "Onest",
     "acento": "Josefin Sans 600 espaciada (subtítulo del cartel)"
    },
    "fondo": "#FBF7EF",
-   "piezas": "intro (el cartel cuelga del clavo y crece hasta ser la ventana) · hero casita · tablero de llaves sobre turquesa pileta · pie pizarra con mapa en forma de casita y contacto",
+   "piezas": "intro (el cartel cuelga del clavo y crece hasta ser la ventana) · hero casita · unidades tipo plataforma (tarjetas con carrusel de fotos arrastrable, etiqueta-llavero, filtro ¿cuántos son?, visor a pantalla completa) · Un día en La Posadita · galería por lugar (mosaico 1+4 y visor) · pie pizarra con mapa y contacto",
    "secciones": [
     "inicio",
-    "llaves",
+    "unidades",
+    "dia",
+    "casa",
     "llegar"
    ],
    "formularios_en_pagina": [],
-   "experimento": "A (demo liviana; la cuenta va en el mensaje, no en la web)"
+   "experimento": "A (demo liviana; la cuenta va en el mensaje, no en la web)",
+   "nota": "Alojamientos: las unidades se muestran como en Booking/Airbnb (fotos primero); el WOW va en la experiencia del lugar, no en la elección de unidad"
   },
   {
    "slug": "kala-hotel-boutique",

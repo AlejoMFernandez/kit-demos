@@ -1547,29 +1547,33 @@
       "experimento": "A (demo liviana, alojamiento)",
       "hero": {
         "arquetipo": "video-o-loop + tipografia-gigante-sobre-foto",
-        "detalle": "'Paradiso' gigante a todo el ancho con la i convertida en el faro (es su logo, quieta: solo titila la linterna); cada 6,5 s la foto nueva de la pileta sube desde abajo con borde de ola, como el agua (22/59/6 desktop, 10/23/2 celu); kicker 'La primera posada del pueblo de José Ignacio', CTA 'Elegí tus noches' y punto que titila 'Puesto Paradiso · hoy desde las 20:00 hs'",
+        "detalle": "'Paradiso' gigante a todo el ancho con la i convertida en el faro (es su logo, quieta: solo titila la linterna); cada 6,5 s la foto nueva de la pileta sube desde abajo con borde de ola, como el agua (22/59/6 desktop, 10/23/2 celu); kicker 'La primera posada del pueblo de José Ignacio', CTA 'Elegí tu cuarto' y punto que titila 'Puesto Paradiso · hoy desde las 20:00 hs'",
         "mascara_foto": "borde de ola que sube (agua de la pileta)",
         "botones": 1,
         "animado": true
       },
-      "nav": "sin barra en el hero; después barra arena con el logo de la i-faro y 'Reservá'; en desktop la tira de noches queda fija debajo al bajar por el plano",
+      "nav": "sin barra en el hero; después barra arena con el logo de la i-faro y 'Reservá' (lleva a los cuartos)",
       "botones_estilo": "rectángulo rojo que al pasar se llena de agua turquesa oscura con borde de ola",
       "firma": "el agua de la pileta: la intro es el logo sobre agua turquesa que se vacía hacia abajo con borde de ola en movimiento; las fotos del hero suben como agua; cada bloque se destapa con una capa que baja con borde de ola; los botones se llenan de agua al pasar. (Se cambió el haz de faro para no repetir Posada del Faro)",
-      "wow": "La posada desde arriba: tira de noches arrastrable + plano cenital plano (jardín, pileta con sombrillas, 18 dobles y 2 suites con terrazas); las libres esas noches se prenden con luz cálida, las ocupadas rayadas; la ficha de tamaño fijo aparece sobre la pileta con foto, noches y total; 'Reservar la N' abre el popup de estadías del kit",
+      "wow": "¿Para dónde vas hoy?: el poste de carteles del pueblo (sale de su propia foto) con 7 tablas pintadas = 7 planes desde la puerta (desayuno, pileta, playa Mansa, faro, playa Brava, laguna en bici, Puesto Paradiso 20 hs); tocar una tabla la mece y cuelga una postal de tamaño fijo con sello de la i-faro y su carrusel de fotos; desktop: poste + postal al costado, abierta en Desayuno; celu y tablet (<1000 px): flechas todas a la derecha y la postal sube como hoja fija desde abajo con borde de ola y X. (v2: reemplazó al plano de reservas, que escondía las fotos)",
       "fuentes": {
         "titulos": "Outfit (como el wordmark)",
         "cuerpo": "Instrument Sans"
       },
       "fondo": "#F3EBDD",
-      "piezas": "intro faro · hero i-faro con loop de fotos · habitaciones con pestañas doble/suite y mosaico · plano de reservas · galería suelta 'Del jardín al faro' · pie noche",
+      "piezas": "intro de agua · hero i-faro con loop de fotos · cuartos como Booking (3 tarjetas con carrusel, contador, puntos, ola abajo de la foto, filtro '¿Cuántos son?', visor a pantalla completa con miniaturas y 'Ver fechas') · poste de planes con postal · 'Recorré Paradiso' con pestañas por lugar y mosaico 1+4 · cómo llegar con mapa dibujado y horarios · pie noche",
       "secciones": [
         "hero",
-        "habitaciones",
-        "plano",
-        "pueblo"
+        "cuartos",
+        "planes",
+        "casa",
+        "llegar"
       ],
       "formularios_en_pagina": [],
-      "nota": "La cuenta de plata (comisiones de Booking) NO va en la web: va en un PDF aparte para el dueño."
+      "nota": "La cuenta de plata (comisiones de Booking) NO va en la web: va en un PDF aparte para el dueño.",
+      "unidades": "tarjetas tipo Booking: Doble con terraza (8 fotos), Suite Junior (6), Suite familiar (5); fotos de su web + Booking; visor a pantalla completa",
+      "fotos_casa": "44 en la web (pileta 11, jardín 8, desayuno 9, Puesto 16) + 18 del pueblo en las postales",
+      "version": "v2 hospedajes (2/12/2026): criterio de La Posadita — fotos primero, WOW en la experiencia, reserva solo por WhatsApp"
     },
     {
       "slug": "pizzeria-jose",

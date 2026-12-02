@@ -3,6 +3,20 @@
 Recorrés el Instagram y los links de un local y dejás una carpeta que alcance para hacer la demo sin volver.
 Las reglas de navegador y cuenta siguen siendo las de la skill (cuenta secundaria, sin API interna, pausas).
 
+## Paso 0: ¿sigue abierto? (antes de bajar una sola foto)
+
+Se chequea primero y queda escrito arriba de todo en `relevamiento.md`, con fecha:
+
+| Señal | Qué mirar | Corta el relevamiento si… |
+|---|---|---|
+| Google Maps | El estado debajo del nombre en la ficha | dice **"Cerrado permanentemente"** o "Cerrado temporalmente" |
+| Instagram | Fecha del **último** post (el `datetime` del `<time>` dentro del post, no la grilla) | tiene más de 6 meses y no hay historias ni reels recientes |
+| Reseñas de Google | Fecha de la reseña más nueva (ordenar por "Más recientes") | la última tiene más de un año |
+| Booking / Airbnb (alojamientos) | Que la ficha abra | redirige al buscador con `closed_msg` o "ya no acepta reservas" |
+| Web | Fechas, tarifas, año del pie | muestra todo de hace años: no corta sola, pero suma a lo de arriba |
+
+Con **una** señal fuerte (Maps cerrado, ficha dada de baja) o **dos** débiles, el local no se releva: va a la Central como `descartado` con la alerta "CERRADO: …" y las señales encontradas, y se le avisa a Alejo. Antecedente: Casa Zinc (La Barra) tuvo relevamiento, demo publicada y pitch armados estando cerrada desde 2021.
+
 ## Datos obligatorios: no se cierra un local sin esta tabla en `relevamiento.md`
 
 | Dato | Resultado | Dónde se buscó (en este orden) |

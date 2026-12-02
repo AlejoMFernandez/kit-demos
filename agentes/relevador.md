@@ -36,3 +36,28 @@ La ficha de Google Maps se consulta **siempre**, no solo cuando falta algo.
 
 En `relevamiento.md`, además de lo de siempre: la lista "qué fotos buenas hay de qué" (con números) y la frase
 "qué tiene este local que no tiene otro".
+
+## Alojamientos (posadas, hoteles, cabañas, glamping): las fotos son el producto
+
+En un hospedaje el huésped decide mirando fotos de **cada unidad**. El feed de Instagram no alcanza: suele tener
+pocas fotos de habitaciones, y de los carruseles solo baja la primera. Antes de cerrar un alojamiento:
+
+1. **Fuentes, en este orden, y de todas se baja**:
+   - **Su web** (galería, páginas de cada habitación): son las fotos profesionales en alta. Bajarlas todas.
+   - **Booking** (buscar el alojamiento por nombre y zona): la galería trae 20-60 fotos ordenadas por tipo de
+     habitación. Abrir cada tipo de habitación y bajar sus fotos con su nombre. Anotar también lo que dice cada
+     unidad (m², camas, capacidad, servicios) y la puntuación.
+   - **Airbnb**, si está publicado: misma lógica, fotos por ambiente.
+   - **Google Maps**: pestaña Fotos (del propietario primero).
+   - **Instagram**: carruseles **completos** (todas las fotos de cada carrusel, no solo la primera) y las
+     destacadas de habitaciones, desayuno, servicios y alrededores.
+   Las fotos se bajan como siempre: dentro de la página, en un zip (`<slug>-fotos.zip`), nunca sueltas.
+2. **Mínimos para cerrar**: por cada tipo de unidad, **4 a 8 fotos** (cama, ambiente completo, baño, vista o
+   terraza), más **15 a 30 de la casa** repartidas en pileta/jardín, desayuno, espacios comunes, fachada y
+   alrededores (playa, pueblo, excursiones). Si no se llega, decirlo en `relevamiento.md` con dónde se buscó.
+3. **Ordenar por unidad**: `fotos/unidades/<id-unidad>/`, `fotos/casa/<lugar>/`, `fotos/alrededores/`. El
+   nombre de la unidad sale de su web o de Booking; si una foto no se sabe de qué unidad es, va a
+   `fotos/unidades/sin-asignar/`.
+4. **Datos extra de la tabla obligatoria** (con fuente): tipos de unidad con capacidad y camas, check-in y
+   check-out, desayuno (incluido o no, horario), mascotas, estadía mínima, tarifas publicadas y temporadas,
+   cómo reservan hoy (Booking, Airbnb, WhatsApp, motor propio) y puntuación en Booking/Google.

@@ -1608,6 +1608,37 @@
       ],
       "formularios_en_pagina": [],
       "nota": "Precios 'a confirmar' (PedidosYa bloqueó el relevamiento): el talle va como nota en el carrito."
+    },
+    {
+      "slug": "casa-bikini",
+      "url": "https://casa-bikini.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento)",
+      "hero": {
+        "arquetipo": "objeto-grafico-propio",
+        "detalle": "la señalética de la casa gigante: la flor de suela calada (sus huecos dejan ver la foto) con la chapa de punta redonda hecha foto de la pileta (34/32/37 desktop, 12/13/37 celu, barridas como tela cada 5 s) y una chapita de acero que cambia de rótulo (Pool, Deck, Jardín); 'casa bikini' en Baumans corten arriba; en celu la flor arriba y la chapa vertical con punta redonda abajo",
+        "mascara_foto": "chapa de su cartelería (rectángulo con punta redonda)",
+        "botones": 2,
+        "animado": true
+      },
+      "nav": "sin barra: el cartel corten 'casa bikini' baja al pasar el hero y se esconde al bajar; chapa flotante 'Tus noches' (se esconde sobre el WOW y la cuenta)",
+      "botones_estilo": "chapa de acero con la flor de suela a la izquierda y punta redonda: se llena de suela desde la izquierda y la flor gira 45°; link con subrayado que se recoge",
+      "firma": "la brisa: la intro es una cortina de voile que se abre de los costados; las fotos entran barridas como tela; las secciones llegan con un leve corrimiento lateral y skew",
+      "wow": "Del cuarto a Playa Bikini: camino de arena del cartel 'casa' al mar con 6 paradas (flores); la flor corten se arrastra o se toca una parada, deja huellas, y un cartel de acero en un poste de corten la sigue con la foto y el texto de la parada (cuarto, desayuno, living, pileta, escalera, playa); tamaño fijo",
+      "fuentes": {
+        "titulos": "Baumans (la del cartel)",
+        "cuerpo": "Figtree",
+        "acento": "Newsreader itálica"
+      },
+      "fondo": "#F4F0E8",
+      "familia": "señalética de la casa",
+      "piezas": "intro cortina de voile · hero señalética · camino a Playa Bikini (WOW) · la cuenta: 8 habitaciones + calendario de dos toques + total, abre el pedido de estadías del kit (WhatsApp + panel) · pie corten",
+      "secciones": [
+        "inicio",
+        "camino",
+        "noches"
+      ],
+      "formularios_en_pagina": [],
+      "nota": "La cuenta le habla al huésped; las comisiones van en el mensaje al dueño. Tarifas de ejemplo."
     }
   ]
 }

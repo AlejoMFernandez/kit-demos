@@ -1720,19 +1720,20 @@
       },
       "nav": "lauburu + LA MASIA en una placa azul arriba a la izquierda (se vuelve transparente fuera del hero) y una pestaña roja que cuelga del borde superior a la derecha ('Reservá directo'), como su etiqueta 'Punta del Este, Uruguay'",
       "botones_estilo": "etiqueta roja recta que se llena de azul noche desde la izquierda; secundario subrayado que se recoge al pasar",
-      "firma": "onda: la intro deja caer una gota dorada que abre anillos y destapa el hero con un hueco circular; las fotos del hero entran como onda; el kayak deja estela de anillos; el lago del WOW se descubre en círculo",
-      "wow": "El lago y el kayak: lago grande dibujado (orilla verde, agua azul) con un kayak rojo que se arrastra desde cualquier punto del agua; 7 orillas (pileta, desayuno, kayak, bicis, huerta, parrilla, playa) con ícono; al llegar o tocar, ficha de tamaño fijo con foto, sello (Incluido / Con cargo / A 7 cuadras) y flechas; en desktop flota en el centro del agua, en el celu queda en un lugar reservado debajo",
+      "firma": "onda: la intro deja caer una gota dorada que abre anillos y destapa el hero con un hueco circular; las fotos del hero entran como onda",
+      "wow": "sin WOW de juego (Alejo pidió simplificar): 'La estadía incluye' en tarjetas con foto, sello (Incluido / Con cargo / A 7 cuadras) y una línea; 3 columnas en mosaico en desktop, fila deslizable en celu",
       "fuentes": {
         "titulos": "Cinzel",
         "cuerpo": "Jost"
       },
       "fondo": "#F5F1E8",
       "familia_visual": "foto a pantalla completa con reflejo (espejo de agua)",
-      "piezas": "intro gota + anillos · hero espejo · suites tipo Booking (carrusel arrastrable de 12 fotos, visor, ficha con 9,6 de Booking, horarios) · el lago y el kayak · tus noches (calendario 2 meses / 1 en celu, suites y personas, total con [TARIFA], WhatsApp; barra fija en celu) · cómo llegar (mapa del kit con el lauburu anclado) · pie",
+      "piezas": "intro gota + anillos · hero espejo · tus noches justo después del hero (calendario 2 meses / 1 en celu, suites y personas, total con [TARIFA], WhatsApp) · suites tipo Booking (carrusel de 12 fotos, visor con foto completa y zoom al tocar) · la estadía incluye (tarjetas con foto) · galería por lugar (chips + mosaico 1 grande y 4) · cómo llegar (mapa del kit con el lauburu anclado) · pie",
       "secciones": [
-        "suites",
-        "lago",
         "noches",
+        "suites",
+        "incluye",
+        "galeria",
         "llegar"
       ],
       "formularios_en_pagina": []

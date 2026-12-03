@@ -1796,6 +1796,35 @@
         "carpa"
       ],
       "formularios_en_pagina": []
+    },
+    {
+      "slug": "la-posta-beach-hotel",
+      "url": "https://la-posta-beach-hotel.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento: hero + reservas + WOW; reserva solo por WhatsApp, sin pagos)",
+      "hero": {
+        "arquetipo": "pliego-de-estampillas",
+        "animado": true,
+        "botones": 1,
+        "detalle": "fondo marino de sus placas, logo vectorizado grande (cangrejo + LA POSTA) y tres estampillas perforadas en abanico con fotos del hotel (56/66/17 desktop, 2/36/44 celu) que se turnan cada 5 s; un matasellos redondo con el cangrejo y la fecha vuelve a sellar en cada cambio; abajo título Gilda + placa perforada",
+        "mascara_foto": "estampilla perforada (mask radial en los 4 lados)"
+      },
+      "nav": "sin barra; botón fijo Reservar (placa perforada) que aparece pasado el hero y se esconde si taparía botones",
+      "botones_estilo": "placa perforada: rectángulo con bordes de estampilla (mask radial) y filete interno, gira y se agranda apenas al pasar",
+      "firma": "se estampa: el matasellos cae con escala + giro y las ondas de cancelación se dibujan (intro, hero, cuenta y postal); las tarjetas entran como estampillas que se pegan",
+      "fuentes": {
+        "titulos": "Gilda Display",
+        "cuerpo": "Mulish",
+        "acento": "Homemade Apple (postal)"
+      },
+      "fondo": "#ebe8e3 (papel) + #102f4e (marino)",
+      "familia_visual": "impreso de la casa: estampillas, matasellos y postal sobre papel y marino",
+      "formularios_en_pagina": [],
+      "piezas": "intro matasellos · hero pliego · habitaciones (6 tipo Booking, carrusel arrastrable, visor, filtro, fila deslizable en celu) · popup fechas (calendario de dos toques, cuenta con matasellos, WhatsApp) · WOW correo · pie",
+      "secciones": [
+        "habitaciones",
+        "correo"
+      ],
+      "wow": "El correo de La Posta: postal grande + pliego de 6 estampillas (desayuno, playa, Dandy, snack, atardecer, la casa); se arrastra o se toca una, vuela al recuadro, cae el matasellos y la postal muestra el momento escrito a mano; se manda por WhatsApp"
     }
   ]
 }

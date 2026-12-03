@@ -1672,6 +1672,35 @@
         "llegar"
       ],
       "formularios_en_pagina": []
+    },
+    {
+      "slug": "posada-de-los-pajaros",
+      "url": "https://posada-de-los-pajaros.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento: hero + la cuenta + WOW; reserva solo por WhatsApp, sin pagos)",
+      "hero": {
+        "arquetipo": "banderola-de-avioneta",
+        "detalle": "el puffin del logo (SVG con alas que aletean) cruza el cielo arrastrando una banderola blanca con letras rojas Saira Condensed, como las avionetas con cartel de las playas; la banderola rota entre 3 promos (finde USD 189 · 5 noches USD 750 · 10 noches USD 1.200) y con cada una cambia la foto de fondo (24/61/65 desktop, 29/66/21 celu); abajo título + pestañas-banderola de promo + CTA 'Armá tu cuenta'",
+        "mascara_foto": "ninguna (foto a pantalla completa con degradé)",
+        "botones": 1,
+        "animado": true
+      },
+      "nav": "sin barra: solo la marca fija (pájaro + 'Posada de los Pájaros' en Jost como el logotipo) que toma fondo blanco al bajar",
+      "botones_estilo": "banderola: rectángulo con cola en V de cartel aéreo, palito amarillo (pico) a la izquierda, se llena de rojo de izquierda a derecha al pasar",
+      "firma": "vuelo: todo entra planeando en una curva corta con leve giro; el pájaro aletea; la intro es el propio hero (cielo azul con nubes planas, entra el pájaro con 'Posada de los Pájaros' y el cielo se abre en la foto desde abajo)",
+      "wow": "Vista de pájaro: mapa plano de La Barra (arroyo, puente ondulado, ruta 10, la posada blanca con pileta, Montoya, Isla de Lobos con faro); 6 puntos que laten; al tocar, el pájaro vuela en curva (estela punteada, se da vuelta según el sentido) y abre una postal de tamaño fijo con foto, distancia y una línea (desktop sobre el mar, celu debajo del mapa)",
+      "fuentes": {
+        "titulos": "Saira Condensed",
+        "cuerpo": "Rethink Sans",
+        "acento": "Jost (logotipo) + Kalam (postal)"
+      },
+      "fondo": "#F6F2E9",
+      "familia_visual": "foto de fondo con pieza de marca protagonista (banderola) + mapa ilustrado plano",
+      "piezas": "intro=hero · hero banderola · la cuenta (promo en pestañas-banderola, 4 habitaciones tipo Booking con carrusel arrastrable y visor, calendario de un toque con noches automáticas y finde solo viernes, ticket dentado con total y por noche, WhatsApp armado) · vista de pájaro · pie",
+      "secciones": [
+        "cuenta",
+        "vista"
+      ],
+      "formularios_en_pagina": []
     }
   ]
 }

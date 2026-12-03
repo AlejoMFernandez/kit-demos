@@ -1731,6 +1731,36 @@
         "llegar"
       ],
       "formularios_en_pagina": []
+    },
+    {
+      "slug": "treehouse-ecolodge",
+      "url": "https://treehouse-ecolodge.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento: 2 casas del árbol; reserva solo por WhatsApp, tarifas de Airbnb)",
+      "hero": {
+        "arquetipo": "partido-foto-foto",
+        "detalle": "pantalla partida Achará | Guazuvirá a sangre (vertical en desktop, horizontal en celu), costura lino con medallón de los pinos del logo; hover/toque agranda una mitad (clip-path + transform, sin saltos); nombres gigantes en Barlow Condensed y 'Ver fechas de…' por casa",
+        "mascara_foto": "ninguna (corte recto)",
+        "botones": 2,
+        "animado": true
+      },
+      "nav": "sin barra arriba: nombre y bajada sobre el hero; barra inferior tipo app (Casas · Alrededor · Reservar) que aparece al dejar el hero y se esconde sobre la placa del WOW y el pie; en desktop, píldora inferior centrada",
+      "botones_estilo": "rectángulo que se llena de farolito en círculo desde el punto de contacto + link en mayúsculas con subrayado que se recoge",
+      "firma": "anillos: la intro dibuja anillos de tronco alrededor de los pinos y abre un hueco circular al hero; la rodaja y las fotos se abren en círculo; cada toque suelta una onda",
+      "wow": "Contá los anillos: rodaja de pino plana grande y centrada; 5 anillos tocables (tu casa, desayuno de Sara, techo verde, baño de bosque, laguna y mar) con números sobre un radio y textos en arco en desktop; la foto crece en el corazón y una placa de tamaño fijo cuenta cada uno",
+      "fuentes": {
+        "titulos": "Barlow Condensed (la del logo)",
+        "cuerpo": "Figtree",
+        "acento": "Newsreader itálica"
+      },
+      "fondo": "#EFE8DC",
+      "familia_visual": "lenguaje de marca (pinos del logo + anillos de tronco) en planos musgo/lino",
+      "piezas": "intro anillos · hero dos casas · Contá los anillos · Tu estadía (casas tipo Airbnb con carrusel arrastrable y visor, calendario 2 meses tocando llegada y salida, cuenta con tarifas por mes y salida a WhatsApp) · pie",
+      "secciones": [
+        "inicio",
+        "anillos",
+        "estadia"
+      ],
+      "formularios_en_pagina": []
     }
   ]
 }

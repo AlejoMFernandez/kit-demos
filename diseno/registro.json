@@ -1698,10 +1698,12 @@
       },
       "fondo": "#F6F2E9",
       "familia_visual": "foto de fondo con pieza de marca protagonista (banderola) + mapa ilustrado plano",
-      "piezas": "intro=hero · hero banderola · la cuenta (promo en pestañas-banderola, 4 habitaciones tipo Booking con carrusel arrastrable y visor, calendario de un toque con noches automáticas y finde solo viernes, ticket dentado con total y por noche, WhatsApp armado) · vista de pájaro · pie",
+      "piezas": "intro=hero · hero banderola · la cuenta (promo en pestañas-banderola, 4 habitaciones tipo Booking con carrusel arrastrable y visor, calendario de un toque con noches automáticas y finde solo viernes, ticket dentado con total y por noche, WhatsApp armado) · vista de pájaro · pie · galería de la casa por lugar (chips banderola + mosaico 1+4 en desktop, fila deslizable en celu, visor) · cómo llegar (Leaflet + OSM con pin del pájaro anclado, llegada/salida/desayuno, botón a Google Maps)",
       "secciones": [
         "cuenta",
-        "vista"
+        "vista",
+        "galeria",
+        "llegar"
       ],
       "formularios_en_pagina": []
     },

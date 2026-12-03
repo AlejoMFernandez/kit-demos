@@ -1631,11 +1631,14 @@
       },
       "fondo": "#F4F0E8",
       "familia": "señalética de la casa",
-      "piezas": "intro cortina de voile · hero señalética · la cuenta (2.º lugar): 8 habitaciones + calendario de dos toques + total, abre el pedido de estadías del kit (WhatsApp + panel) · camino a Playa Bikini (WOW) · pie corten",
+      "piezas": "intro cortina de voile · hero señalética · la cuenta (2.º): habitaciones + calendario de dos toques + total, abre el pedido de estadías del kit · habitaciones como Booking (carrusel por tarjeta, visor con foto completa y zoom opcional, enlace desde la reserva) · camino a Playa Bikini (WOW) · galería por lugares (chips + mosaico 1 grande y 4 chicas) · cómo llegar con Leaflet y la flor anclada · pie corten",
       "secciones": [
         "inicio",
         "noches",
-        "camino"
+        "habitaciones",
+        "camino",
+        "galeria",
+        "llegar"
       ],
       "formularios_en_pagina": [],
       "nota": "La cuenta le habla al huésped; las comisiones van en el mensaje al dueño. Tarifas de ejemplo."

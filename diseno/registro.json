@@ -1827,6 +1827,38 @@
         "correo"
       ],
       "wow": "El correo de La Posta: postal grande + pliego de 6 estampillas (desayuno, playa, Dandy, snack, atardecer, la casa); se arrastra o se toca una, vuela al recuadro, cae el matasellos y la postal muestra el momento escrito a mano; se manda por WhatsApp"
+    },
+    {
+      "slug": "hotel-de-la-barra",
+      "url": "https://hotel-de-la-barra.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento: hero + reservas + habitaciones + WOW + galería + mapa; reserva solo por WhatsApp, sin pagos)",
+      "hero": {
+        "arquetipo": "placa-de-la-casa (piedra con texto en curva)",
+        "animado": true,
+        "botones": 1,
+        "detalle": "fondo arena de sus placas de IG; una piedra orgánica grande (forma que respira) con la foto del living renovado que cambia cada 6 s con barrido en abanico; el texto 'espacios renovados · a 250 m de playa Montoya…' corre por el contorno; piedra chica con surf y sello mostaza giratorio con la caracola; título Prata centrado abajo",
+        "mascara_foto": "piedra orgánica (clipPath que respira)"
+      },
+      "nav": "sin barra en el hero; barra arena que baja pasado el hero (links + Reservar) y hamburguesa a pantalla completa en celu; sello fijo 'Reservá directo'",
+      "botones_estilo": "sello mostaza redondo con texto en ronda girando + píldora mostaza; link con flecha que se estira",
+      "firma": "abanico: todo se abre girando desde un punto como las hojas de la caracola (intro, barrido de fotos, entradas rotate desde la esquina)",
+      "fuentes": {
+        "titulos": "Prata",
+        "cuerpo": "Albert Sans",
+        "acento": "Poiret One espaciada (como su logotipo)"
+      },
+      "fondo": "#D7C8B3 (arena) + #E8DECF + #33405A (tinta) + #E6C98A (mostaza)",
+      "familia_visual": "impreso de la casa: placas de arena con piedras de foto y la caracola del logo",
+      "formularios_en_pagina": [],
+      "piezas": "intro caracola en abanico · hero piedra · reservá directo (calendario de dos toques + resumen tinta, WhatsApp) · 3 habitaciones tipo Booking (carrusel arrastrable, visor) · WOW caracola · la casa (chips + mosaico en piedras) · mapa con pin caracola · pie",
+      "secciones": [
+        "noches",
+        "habitaciones",
+        "caracola",
+        "casa",
+        "llegar"
+      ],
+      "wow": "La caracola: el logo gigante generado en SVG, 8 de sus hojas guardan un momento de la estadía; hover/toque/deslizar el dedo cambia la foto de la perla central (barrido cónico) y la ficha fija; botón 'Acercala al oído' suena el mar sintetizado con WebAudio"
     }
   ]
 }

@@ -1836,10 +1836,10 @@
         "arquetipo": "placa-de-la-casa (piedra con texto en curva)",
         "animado": true,
         "botones": 1,
-        "detalle": "fondo arena de sus placas de IG; una piedra orgánica grande (forma que respira) con la foto del living renovado que cambia cada 6 s con barrido en abanico; el texto 'espacios renovados · a 250 m de playa Montoya…' corre por el contorno; piedra chica con surf y sello mostaza giratorio con la caracola; título Prata centrado abajo",
+        "detalle": "fondo arena de sus placas de IG; una piedra orgánica grande (forma que respira) con la foto del living renovado que cambia cada 6 s con barrido en abanico; el texto 'espacios renovados · a 250 m de playa Montoya…' corre por el contorno; piedra chica con surf arriba a la izquierda y sello mostaza giratorio con la caracola; título Prata centrado abajo",
         "mascara_foto": "piedra orgánica (clipPath que respira)"
       },
-      "nav": "sin barra en el hero; barra arena que baja pasado el hero (links + Reservar) y hamburguesa a pantalla completa en celu; sello fijo 'Reservá directo'",
+      "nav": "sin barra en el hero; barra arena que baja pasado el hero (links + Reservar fijo) y hamburguesa a pantalla completa en celu",
       "botones_estilo": "sello mostaza redondo con texto en ronda girando + píldora mostaza; link con flecha que se estira",
       "firma": "abanico: todo se abre girando desde un punto como las hojas de la caracola (intro, barrido de fotos, entradas rotate desde la esquina)",
       "fuentes": {

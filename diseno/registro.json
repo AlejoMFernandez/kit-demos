@@ -1701,6 +1701,36 @@
         "vista"
       ],
       "formularios_en_pagina": []
+    },
+    {
+      "slug": "la-masia-hotel",
+      "url": "https://la-masia-hotel.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento; criterio de hospedajes: suites tipo Booking, WOW de experiencia, consulta de noches por WhatsApp sin pagos)",
+      "hero": {
+        "arquetipo": "espejo-del-lago",
+        "detalle": "foto arriba (56% desktop / 52% celu) recortada con el borde inferior en la línea del horizonte y debajo la misma foto dada vuelta como agua (desenfoque, azul noche, ondas que corren y vaivén); LA MASIA en Cinzel enorme escrito sobre el agua con su eco reflejado; las fotos cambian cada 6,5 s con una onda circular que nace en el horizonte y un anillo",
+        "mascara_foto": "reflejo espejado",
+        "botones": 2,
+        "animado": true
+      },
+      "nav": "lauburu + LA MASIA en una placa azul arriba a la izquierda (se vuelve transparente fuera del hero) y una pestaña roja que cuelga del borde superior a la derecha ('Reservá directo'), como su etiqueta 'Punta del Este, Uruguay'",
+      "botones_estilo": "etiqueta roja recta que se llena de azul noche desde la izquierda; secundario subrayado que se recoge al pasar",
+      "firma": "onda: la intro deja caer una gota dorada que abre anillos y destapa el hero con un hueco circular; las fotos del hero entran como onda; el kayak deja estela de anillos; el lago del WOW se descubre en círculo",
+      "wow": "El lago y el kayak: lago grande dibujado (orilla verde, agua azul) con un kayak rojo que se arrastra desde cualquier punto del agua; 7 orillas (pileta, desayuno, kayak, bicis, huerta, parrilla, playa) con ícono; al llegar o tocar, ficha de tamaño fijo con foto, sello (Incluido / Con cargo / A 7 cuadras) y flechas; en desktop flota en el centro del agua, en el celu queda en un lugar reservado debajo",
+      "fuentes": {
+        "titulos": "Cinzel",
+        "cuerpo": "Jost"
+      },
+      "fondo": "#F5F1E8",
+      "familia_visual": "foto a pantalla completa con reflejo (espejo de agua)",
+      "piezas": "intro gota + anillos · hero espejo · suites tipo Booking (carrusel arrastrable de 12 fotos, visor, ficha con 9,6 de Booking, horarios) · el lago y el kayak · tus noches (calendario 2 meses / 1 en celu, suites y personas, total con [TARIFA], WhatsApp; barra fija en celu) · cómo llegar (mapa del kit con el lauburu anclado) · pie",
+      "secciones": [
+        "suites",
+        "lago",
+        "noches",
+        "llegar"
+      ],
+      "formularios_en_pagina": []
     }
   ]
 }

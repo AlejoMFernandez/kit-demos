@@ -1790,10 +1790,15 @@
       },
       "fondo": "#FBF8F3",
       "familia_visual": "tipográfico de diccionario + escena plana nocturna",
-      "piezas": "intro escudo trazado · hero diccionario · la cuenta (filtro ¿cuántos son?, 5 habitaciones + hotel completo tipo Booking con carrusel arrastrable y visor, calendario de dos toques, ticket con total, WhatsApp) · carpa (juego de pasos) · pie",
+      "piezas": {
+        "galeria": "galería por lugar (Pileta · La casa · Desayuno · Parque · De noche): chips + mosaico 2fr/1fr/1fr con marco trazado, en celu carril con scroll-snap; abre el visor de fotos",
+        "llegar": "Cómo llegar: mapa Leaflet/OSM con pin del escudo anclado en Ruta 104 km 7,8 + ficha con llegada/salida, desayuno y temporada"
+      },
       "secciones": [
         "cuenta",
-        "carpa"
+        "carpa",
+        "galeria",
+        "llegar"
       ],
       "formularios_en_pagina": []
     },

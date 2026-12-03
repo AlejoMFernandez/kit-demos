@@ -1859,6 +1859,38 @@
         "llegar"
       ],
       "wow": "La caracola: el logo gigante generado en SVG, 8 de sus hojas guardan un momento de la estadía; hover/toque/deslizar el dedo cambia la foto de la perla central (barrido cónico) y la ficha fija; botón 'Acercala al oído' suena el mar sintetizado con WebAudio"
+    },
+    {
+      "slug": "wanderlust-jose-ignacio",
+      "url": "https://wanderlust-jose-ignacio.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento: hero + reservas + habitaciones + WOW + galería + mapa; la reserva abre su motor RoomCloud con las fechas cargadas)",
+      "hero": {
+        "arquetipo": "la-palabra-en-banderas (patrón de marca a pantalla completa)",
+        "animado": true,
+        "botones": 2,
+        "detalle": "WANDERLUST escrito con las 10 banderas del código internacional de señales (las de su fachada), planas y flameando apenas; el cuadrado de la S, el centro de la W y la franja de la D son ventanas con fotos que cambian; frase y banderín 'Elegí tus fechas' con el 30 % a la vista. Desktop 5×2, celu 2×5",
+        "mascara_foto": "el motivo de la bandera (cuadrado, centro, franja)"
+      },
+      "nav": "celu: barra inferior tipo app con banderitas + Reservar; desktop: índice vertical de banderitas a la derecha y banderín Reservar fijo",
+      "botones_estilo": "banderín con cola de golondrina que se llena desde el mástil",
+      "firma": "flamear: todo entra girando desde el mástil y toma viento (rotateY + skew); intro con la driza y las 10 banderas que caen",
+      "fuentes": {
+        "titulos": "Montserrat 900 (la del logo)",
+        "cuerpo": "Albert Sans",
+        "acento": "Space Mono"
+      },
+      "fondo": "#F5ECDF (crema) + #2E58A8 (azul) + #D23C46 (rojo) + #EFC14F (amarillo) + #14213A (noche)",
+      "familia_visual": "código náutico de señales: banderas planas de su fachada",
+      "formularios_en_pagina": [],
+      "piezas": "intro driza con banderas · hero palabra en banderas · elegí tus fechas (calendario de dos toques + resumen noche, abre RoomCloud) · 5 habitaciones tipo Booking con filtro ¿Cuántos son? · WOW incluido · la casa (chips + mosaico) · mapa con pin-bandera W · pie",
+      "secciones": [
+        "reservas",
+        "habitaciones",
+        "incluido",
+        "galeria",
+        "llegar"
+      ],
+      "wow": "Todo esto, en Wanderlust: 8 banderas (D, P, F, N, C, J, B, S), una por cosa incluida en la estadía, que se dan vuelta con un toque o el mouse y muestran foto + una línea (versión simple pedida por Alejo en lugar de un mástil para izar planes)"
     }
   ]
 }

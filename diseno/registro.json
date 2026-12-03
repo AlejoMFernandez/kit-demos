@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
   "demos": [
     {
@@ -1765,6 +1765,35 @@
         "inicio",
         "anillos",
         "estadia"
+      ],
+      "formularios_en_pagina": []
+    },
+    {
+      "slug": "bereshit-chacra-hotel",
+      "url": "https://bereshit-chacra-hotel.vercel.app/",
+      "experimento": "A (demo liviana, alojamiento: hero + la cuenta + WOW; reserva solo por WhatsApp, sin pagos)",
+      "hero": {
+        "arquetipo": "diccionario",
+        "detalle": "«Bereshit» gigante en Cinzel colorado como entrada de diccionario («be·re·shit (del hebreo) — en el principio») y debajo 3 acepciones numeradas que son fotos con marco fino interior (03/07/50 en desktop; en celu 59 y 17 se alternan cada 6 s)",
+        "mascara_foto": "rectángulo con marco blanco fino adentro",
+        "botones": 2,
+        "animado": true
+      },
+      "nav": "pestañas de tela que cuelgan del borde superior (Noches · Eventos · WhatsApp) + logo chico; botón fijo «Reservar» que aparece pasando el hero",
+      "botones_estilo": "placa colorada recta con el marco blanco de las ventanas que se dibuja al pasar; link con subrayado que se acorta",
+      "firma": "trazo: el escudo del logo se dibuja con una línea colorada y se entinta; marcos de fotos, estructura de la carpa y floreos se trazan",
+      "wow": "Armá tu noche en la carpa: la carpa de cristal de noche en SVG con la foto real del evento adentro; 4 pasos con fichas redondas que se tocan o arrastran (qué festejan, cuántos, si duermen, mes); se prenden faroles por mesa, la guirnalda y las ventanas de la casa; cartel de tela con el resumen y consulta por WhatsApp",
+      "fuentes": {
+        "titulos": "Cinzel",
+        "cuerpo": "Schibsted Grotesk",
+        "acento": "Cormorant Garamond itálica"
+      },
+      "fondo": "#FBF8F3",
+      "familia_visual": "tipográfico de diccionario + escena plana nocturna",
+      "piezas": "intro escudo trazado · hero diccionario · la cuenta (filtro ¿cuántos son?, 5 habitaciones + hotel completo tipo Booking con carrusel arrastrable y visor, calendario de dos toques, ticket con total, WhatsApp) · carpa (juego de pasos) · pie",
+      "secciones": [
+        "cuenta",
+        "carpa"
       ],
       "formularios_en_pagina": []
     }

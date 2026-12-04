@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
   "demos": [
     {
@@ -1891,6 +1891,38 @@
         "llegar"
       ],
       "wow": "Todo esto, en Wanderlust: 8 banderas (D, P, F, N, C, J, B, S), una por cosa incluida en la estadía, que se dan vuelta con un toque o el mouse y muestran foto + una línea (versión simple pedida por Alejo en lugar de un mástil para izar planes)"
+    },
+    {
+      "slug": "bar-aleman",
+      "url": "https://bar-aleman.vercel.app/",
+      "hero": {
+        "arquetipo": "diario-o-carta-impresa (tapa de diario)",
+        "animado": true,
+        "botones": 2,
+        "detalle": "Tapa de 'El Alemán', diario de Devoto: cabezal gótico, 'Fundado en 1908 · Año 118', fecha de hoy y estado abierto/cerrado en vivo, titular 'Acá nadie se va con hambre' a lo ancho, tres columnas (prensa real, foto de la napolitana que se imprime de arriba abajo, 'Edición del día' con horarios y Reservá). En desktop el diario llega girando como en las películas",
+        "mascara_foto": "recuadro de foto de diario"
+      },
+      "nav": "nombre solo + 'Menú' a pantalla completa (bordó, links gigantes que se sirven) + cinta 'Reservá tu mesa' fija; la barra se tiñe según la sección",
+      "botones_estilo": "cinta de papel crema torcida con sombra dura (la de sus placas de destacadas); secundario subrayado que se recoge",
+      "firma": "servido: todo llega girando desde abajo a la izquierda y frena como el plato que apoya el mozo (intro con el logo servido y la bandeja que se retira, cubiertos, placas)",
+      "fuentes": {
+        "titulos": "Sora 800",
+        "cuerpo": "Be Vietnam Pro",
+        "acento": "UnifrakturMaguntia (gótica alemana)"
+      },
+      "fondo": "#EFE6D2 (papel) + #7A1F1F (bordó placa) + #5C1517 (bordó hondo) + #F2B531 (cerveza) + #C8262B (toldo)",
+      "familia_visual": "impreso de la casa + sus placas bordó/crema; toldo festoneado rojo",
+      "formularios_en_pagina": [],
+      "piezas": "intro logo servido · hero diario · WOW milanesómetro · reservas con toldo festoneado y foto enmarcada · carta 'Elegí tu jugador' (pestañas-cinta, plato estrella por capítulo, tamaños 1-4) · los días del Alemán (placas de rituales con 'lo próximo' calculado) · desde 1908 (cartel enlozado + fachada + hitos) · mapa con pin del isotipo · pie",
+      "secciones": [
+        "milanesometro",
+        "reservas",
+        "carta",
+        "dias",
+        "historia",
+        "llegar"
+      ],
+      "wow": "El milanesómetro: la milanesa real recortada (napolitana o fugazzeta) se estira con el dedo o el mouse de 1 a 4 personas, aparece un cubierto por persona, etiqueta de tamaño fijo con precio, Sumar al pedido (variante del kit) y Mesa para N (abre la reserva con N)"
     }
   ]
 }

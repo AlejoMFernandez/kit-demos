@@ -733,6 +733,10 @@
               "foto": {
                 "type": "string"
               },
+              "demoPedidos": {
+                "type": "boolean",
+                "description": "false = el plato no aparece en los pedidos de ejemplo del panel demo (ej. un plato que solo sale algunos días)."
+              },
               "etiquetas": {
                 "type": "array",
                 "items": {

@@ -410,7 +410,7 @@ export function initCarrito(ctx, opts = {}) {
     const manana = diaNum(op.fecha) - diaNum(ctx.hoy()) === 1;
     const nombreDia = op.esHoy ? t('rhHoy') : manana ? t('rhManana') : t('dias')[diaSemana(op.fecha)];
     return `<fieldset class="kit-retiro kit-rh"><legend>${esc(t('rhTitulo'))}<small>${esc(nombreDia)}</small></legend>
-      ${op.esHoy ? '' : `<p class="kit-hint">${esc(t('rhCerrado', { dia: String(nombreDia).toLowerCase() }))}</p>`}
+      ${op.esHoy ? '' : `<p class="kit-hint">${esc(t('rhCerrado', { dia: manana ? String(nombreDia).toLowerCase() : t('rhDiaOtro', { dia: String(nombreDia).toLowerCase() }) }))}</p>`}
       ${op.asap ? `<label class="kit-rh__asap${datos.retiroHora === 'asap' ? ' is-on' : ''}"><input type="radio" name="retiroHora" value="asap" ${datos.retiroHora === 'asap' ? 'checked' : ''}>
         <span><b>${esc(t('rhAsap'))}</b><small>${esc(t('rhAsapSub', { hora: op.asap.hora.replace(/^0/, '') }))}</small></span></label>` : ''}
       ${op.horas.length ? `<span class="kit-rh__lbl">${esc(t('rhOtraHora'))}</span><div class="kit-rh__horas" role="group" aria-label="${esc(t('rhOtraHora'))}">${op.horas.map(h => `<label class="kit-hora${datos.retiroHora === h ? ' is-on' : ''}"><input type="radio" name="retiroHora" value="${h}" ${datos.retiroHora === h ? 'checked' : ''}><span>${h.replace(/^0/, '')}</span></label>`).join('')}</div>` : ''}

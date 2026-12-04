@@ -1986,6 +1986,70 @@
         "llegar"
       ],
       "wow": "Tu torta, con tu nombre: la torta vista desde arriba en su caja con papel La Ideal; elegís entre 6 tortas reales (fichas en blonda), escribís el mensaje y aparece escrito con manga de chocolate con la corona de topper; etiqueta colgada con foto y descripción (tamaño fijo); al encargar se cierra el paquete con cinta y sello 'Encargada' y suma al carrito con porciones y mensaje"
+    },
+    {
+      "slug": "generosa-patisserie",
+      "url": "https://generosa-patisserie.vercel.app/",
+      "hero": {
+        "arquetipo": "el-wow-es-el-hero",
+        "animado": true,
+        "botones": 1,
+        "detalle": "La lupa del joyero: banda de camafeos ovalados con 9 piezas de la vitrina que corre de lado a lado; una lupa grande centrada (aro cobalto con puntillado de oro, como su vajilla) aumenta de verdad lo que pasa por debajo mientras se arrastra; nombre y precio grabados en el aro; ficha fija abajo con el + al carrito",
+        "mascara_foto": "óvalo de camafeo y círculo de lupa"
+      },
+      "nav": "monograma de laureles centrado con Carta a la izquierda y Encargar a la derecha; desde 1180 px, links en versalitas a los dos lados del monograma",
+      "botones_estilo": "borde de plato: rectángulo cobalto con filete de oro interior que se llena desde abajo + link en itálica con doble filete dorado",
+      "firma": "destello: brillo dorado que cruza en diagonal cada foto y cada pieza al entrar o cambiar; intro con el medallón de laureles que brota hoja por hoja, la g que se escribe y vuela a convertirse en la lupa",
+      "fuentes": {
+        "titulos": "Playfair Display (la de sus placas)",
+        "cuerpo": "Work Sans",
+        "acento": "Playfair Display SC + Pinyon Script (solo la g)"
+      },
+      "fondo": "#F7F4EE (porcelana) + #22408F (cobalto) + #B8964F (oro) + #E4ECE2 (menta casona)",
+      "familia_visual": "porcelana y joyería: aro de plato cobalto con puntillado de oro + medallón de laureles",
+      "formularios_en_pagina": [],
+      "piezas": "intro medallón → lupa · hero la lupa del joyero · De Paris à Devoto (secuencia con scroll en el medallón) · petit-déjeuner en 4 vajillas distintas + brunch · Pour emporter (caja) · carta vidriera estilo carta impresa con hojas de alto fijo y foto del plato al costado · L'atelier tira arrastrable · Venir con mapa y pin medallón · pie cobalto",
+      "secciones": [
+        "historia",
+        "mesa",
+        "llevar",
+        "carta",
+        "atelier",
+        "venir"
+      ],
+      "wow": "La lupa del joyero (\"bella como una joyería\", Clarín): la vitrina pasa por una lupa que aumenta en vivo; arrastre, flechas o tocar una pieza"
+    },
+    {
+      "slug": "generosa-patisserie",
+      "url": "https://generosa-patisserie.vercel.app/",
+      "hero": {
+        "arquetipo": "el-wow-es-el-hero",
+        "animado": true,
+        "botones": 1,
+        "detalle": "La lupa del joyero: banda de camafeos ovalados con 9 piezas de la vitrina que corre de lado a lado; una lupa grande centrada (aro cobalto con puntillado de oro, como su vajilla) aumenta de verdad lo que pasa por debajo mientras se arrastra; nombre y precio grabados en el aro; ficha fija abajo con el + al carrito",
+        "mascara_foto": "óvalo de camafeo y círculo de lupa"
+      },
+      "nav": "monograma de laureles centrado con Carta a la izquierda y Encargar a la derecha; desde 1180 px, links en versalitas a los dos lados del monograma",
+      "botones_estilo": "borde de plato: rectángulo cobalto con filete de oro interior que se llena desde abajo + link en itálica con doble filete dorado",
+      "firma": "destello: brillo dorado que cruza en diagonal cada foto y cada pieza al entrar o cambiar; intro con el medallón de laureles que brota hoja por hoja, la g que se escribe y vuela a convertirse en la lupa",
+      "fuentes": {
+        "titulos": "Playfair Display (la de sus placas)",
+        "cuerpo": "Work Sans",
+        "acento": "Playfair Display SC + Pinyon Script (solo la g)"
+      },
+      "fondo": "#F7F4EE (porcelana) + #22408F (cobalto) + #B8964F (oro) + #E4ECE2 (menta casona)",
+      "familia_visual": "porcelana y joyería: aro de plato cobalto con puntillado de oro + medallón de laureles",
+      "formularios_en_pagina": [],
+      "piezas": "intro medallón → lupa · hero la lupa del joyero · De Paris à Devoto (secuencia con scroll en el medallón) · petit-déjeuner en 4 vajillas distintas + brunch · Pour emporter (caja) · carta vidriera estilo carta impresa con hojas de alto fijo y foto del plato al costado · L'atelier tira arrastrable · Venir con mapa y pin medallón · pie cobalto",
+      "secciones": [
+        "historia",
+        "mesa",
+        "llevar",
+        "carta",
+        "atelier",
+        "venir"
+      ],
+      "wow": "La lupa del joyero (\"bella como una joyería\", Clarín): la vitrina pasa por una lupa que aumenta en vivo; arrastre, flechas o tocar una pieza"
     }
   ]
 }

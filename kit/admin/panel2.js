@@ -48,18 +48,34 @@ export async function sembrarDemo(ctx) {
       await store.updatePedido(p.id, { creado: cuando.toISOString(), estado, demo: true, ...(estado === 'entregado' ? { pagoEstado: 'cobrado' } : {}) });
     } catch (_) { /* sin stock o producto no pedible: ese pedido de ejemplo no entra */ }
   };
-  const ahora = new Date(); const horas = [9, 10, 11, 11, 12, 13, 15, 16, 17, 17, 17, 18, 19];
+  const ahora = new Date(); const HORAS = [9, 10, 11, 11, 12, 13, 15, 16, 17, 17, 17, 18, 19];
+  // los pedidos de ejemplo respetan los horarios del local: nada en días cerrados ni fuera de hora
+  const DS = ['dom', 'lun', 'mar', 'mie', 'jue', 'vie', 'sab']; const H = config.horarios;
+  const conHorario = H && DS.some(d => Array.isArray(H[d]) && H[d].length);
+  const horasDe = (f) => {
+    if (!conHorario) return HORAS;
+    const out = [];
+    for (const [a, c] of (H[DS[f.getDay()]] || [])) {
+      const ini = Number(String(a).split(':')[0]); let fin = Number(String(c).split(':')[0]); if (fin <= ini) fin += 24;
+      for (let h = ini; h < Math.min(fin, 24); h++) { out.push(h); if (h >= 12 && h <= 14) out.push(h); if (h >= 20 && h <= 22) out.push(h, h); }
+    }
+    return out;
+  };
+  const horaEn = (f, prefer) => { const hs = horasDe(f); return hs.includes(prefer) ? prefer : hs[Math.floor(hs.length / 2)]; };
   // un cliente que venía seguido y dejó de pedir (para el aviso de "no pide hace N semanas")
-  for (const d of [62, 52, 43, 36]) { const f = new Date(ahora); f.setDate(f.getDate() - d); f.setHours(17, 20, 0, 0); await crear({ nombre: 'Tomás L.', telefono: '+54 9 11 5550-0199' }, f, 'entregado'); }
+  for (const d of [62, 52, 43, 36]) { const f = new Date(ahora); f.setDate(f.getDate() - d); while (!horasDe(f).length) f.setDate(f.getDate() - 1); f.setHours(horaEn(f, 17), 20, 0, 0); await crear({ nombre: 'Tomás L.', telefono: '+54 9 11 5550-0199' }, f, 'entregado'); }
   for (let d = 27; d >= 1; d--) {
-    const f = new Date(ahora); f.setDate(f.getDate() - d); const finde = [0, 6].includes(f.getDay());
+    const f = new Date(ahora); f.setDate(f.getDate() - d); const finde = [0, 6].includes(f.getDay()); const horas = horasDe(f);
+    if (!horas.length) continue;
     for (let k = 0, n = (finde ? 7 : 5) + Math.floor(r() * 3); k < n; k++) { const c = new Date(f); c.setHours(elegir(horas, 1), Math.floor(r() * 60), 0, 0); await crear(elegir(clientes, 1.5), c, 'entregado'); }
   }
   const hace = (min) => new Date(ahora.getTime() - min * 60000);
+  const abierto = (t) => horasDe(t).includes(t.getHours());
   const pasados = Math.round(4 * Math.max(0.25, Math.min(1, (ahora.getHours() - 9) / 10)));   // lo ya entregado hoy, según la hora
-  for (let k = 0; k < pasados; k++) await crear(elegir(clientes, 1.5), hace(45 + k * 38 + Math.floor(r() * 20)), 'entregado');
+  for (let k = 0; k < pasados; k++) { const t = hace(45 + k * 38 + Math.floor(r() * 20)); if (abierto(t)) await crear(elegir(clientes, 1.5), t, 'entregado'); }
   if (store.cargarStock) { try { await store.cargarStock(); } catch (_) { /* sin stock diario */ } }
-  await crear(clientes[6], hace(21), 'listo'); await crear(clientes[7], hace(14), 'confirmado'); await crear(clientes[4], hace(6), 'pendiente'); await crear(clientes[5], hace(2), 'pendiente');
+  // los pedidos en curso solo si el local está abierto ahora (si no, el panel muestra el último día abierto)
+  if (abierto(ahora)) { await crear(clientes[6], hace(21), 'listo'); await crear(clientes[7], hace(14), 'confirmado'); await crear(clientes[4], hace(6), 'pendiente'); await crear(clientes[5], hace(2), 'pendiente'); }
   return true;
 }
 

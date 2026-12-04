@@ -1923,6 +1923,38 @@
         "llegar"
       ],
       "wow": "El milanesómetro: la milanesa real recortada (napolitana o fugazzeta) se estira con el dedo o el mouse de 1 a 4 personas, aparece un cubierto por persona, etiqueta de tamaño fijo con precio, Sumar al pedido (variante del kit) y Mesa para N (abre la reserva con N)"
+    },
+    {
+      "slug": "stylo-cafe",
+      "url": "https://stylo-cafe.vercel.app/",
+      "hero": {
+        "arquetipo": "el-dia-en-momentos (acordeón de fotos que arranca en la hora real)",
+        "animado": true,
+        "botones": 2,
+        "detalle": "Cuatro momentos del bar (8:00 desayuno, 13:00 menú del día, 17:00 merienda, 20:00 picadas) como acordeón de fotos a lo ancho en desktop y una foto por vez deslizable en el celu; abre en el momento de la hora real y pasa solo; hora gigante en Abril Fatface",
+        "mascara_foto": "paneles verticales"
+      },
+      "nav": "sin barra en el hero (cartel ovalado + placa Pedí); después baja una franja negra fina como el letrero TELEPHONE con links en Oswald espaciado; en el celu menú a pantalla completa",
+      "botones_estilo": "placa roja con filete crema del letrero de la cabina + texto con subrayado que se achica",
+      "firma": "el ring: todo llega y tiembla corto como un teléfono que suena; la cabina repica cada 3 s; intro con el cartel ovalado que se escribe y la boiserie que se abre como una puerta",
+      "fuentes": {
+        "titulos": "Abril Fatface",
+        "cuerpo": "Libre Franklin",
+        "acento": "Oswald + Yesteryear (cartel)"
+      },
+      "fondo": "#F1E6D2 (crema) + #C8202C (rojo cabina) + #15110E (negro cartel) + #3A2418 (boiserie) + #C9A24A (bronce)",
+      "familia_visual": "bar notable con pub británico: la cabina telefónica roja, el piso damero plano y el cartel ovalado",
+      "formularios_en_pagina": [],
+      "piezas": "intro cartel + puerta · hero el día en 4 momentos · la cabina del menú del día (WOW) · carta vidriera en 3 columnas con fotos en vidrios repartidos · cenas para dos como boletos troquelados · el salón en una puerta de vidrios repartidos con visor · la vereda a dos fotos · mapa con pin del cartel ovalado · pie con damero",
+      "secciones": [
+        "cabina",
+        "carta",
+        "cenas",
+        "salon",
+        "vereda",
+        "llegar"
+      ],
+      "wow": "La cabina roja gigante sobre el damero: repica, la atendés, se abre la puerta y sale la ficha del menú de hoy (tamaño fijo, suma a la comanda o pide por WhatsApp); el dial a disco marca LU a VI: llevás el agujero hasta el tope (tocar o arrastrar) y vuelve con resorte. El menú de cada día se carga desde /admin."
     }
   ]
 }

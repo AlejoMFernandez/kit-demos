@@ -1955,6 +1955,37 @@
         "llegar"
       ],
       "wow": "La cabina roja gigante sobre el damero: repica, la atendés, se abre la puerta y sale la ficha del menú de hoy (tamaño fijo, suma a la comanda o pide por WhatsApp); el dial a disco marca LU a VI: llevás el agujero hasta el tope (tocar o arrastrar) y vuelve con resorte. El menú de cada día se carga desde /admin."
+    },
+    {
+      "slug": "la-ideal-devoto",
+      "url": "https://la-ideal-devoto.vercel.app/",
+      "hero": {
+        "arquetipo": "tablero-en-vivo (la hora ideal)",
+        "animado": true,
+        "botones": 2,
+        "detalle": "Título gigante que cambia con la hora real de Buenos Aires (Hora del desayuno / del tostado / de merienda / del postre) sobre su papel de envoltorio con coronas; abajo 4 columnas de fotos verticales con borde de blonda, la del momento se agranda y una corona dorada marca la hora sobre una línea punteada. Celu: una foto grande y 4 botones",
+        "mascara_foto": "borde de blonda (festón) arriba de cada columna"
+      },
+      "nav": "sin barra: medallón azul con la corona (abre menú a pantalla completa que se desenvuelve como papel) + etiqueta dorada colgante 'Encargá tu torta'",
+      "botones_estilo": "etiqueta azul con filete dorado interior que se llena de oro desde el centro; secundario con la cinta dorada abajo",
+      "firma": "el envoltorio: intro del paquete cerrado con cinta y moño que se desata y abre en 4 solapas; fotos que se despliegan desde una esquina; el WOW cierra el paquete con cinta y sello",
+      "fuentes": {
+        "titulos": "Old Standard TT",
+        "cuerpo": "Libre Franklin",
+        "acento": "Yellowtail (manga de chocolate)"
+      },
+      "fondo": "#FBF8F2 (papel con coronas) + #1F2E4A (tinta) + #C9A04A (corona) + #F4EEE3 (crema) + #141414 (negro de la fábrica de pastas)",
+      "familia_visual": "papel de envoltorio de confitería con coronas + blondas + cinta dorada",
+      "formularios_en_pagina": [],
+      "piezas": "intro paquete · hero la hora ideal · WOW tu torta con tu nombre · la vitrina (carta vidriera en blondas, pestañas etiqueta) · las pastas (negro y oro, lista como la etiqueta de su caja) · merienda (fila de fotos con borde festoneado + visor) · cómo llegar (2 locales + mapa del kit) · pie",
+      "secciones": [
+        "tortas",
+        "vitrina",
+        "pastas",
+        "merienda",
+        "llegar"
+      ],
+      "wow": "Tu torta, con tu nombre: la torta vista desde arriba en su caja con papel La Ideal; elegís entre 6 tortas reales (fichas en blonda), escribís el mensaje y aparece escrito con manga de chocolate con la corona de topper; etiqueta colgada con foto y descripción (tamaño fijo); al encargar se cierra el paquete con cinta y sello 'Encargada' y suma al carrito con porciones y mensaje"
     }
   ]
 }

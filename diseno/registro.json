@@ -2113,6 +2113,39 @@
     "llegar"
    ],
    "wow": "«La torre» (comen 2, pican 3): torre de aluminio grande de 4 bandejas con fotos reales de cada tapa; banderitas en palillo eligen Pereza/Leiva/Madrid/Pintxos y las bandejas vuelan y caen apiladas; cada piso se toca y abre una ficha de tamaño fijo sobre la torre; «Reservá y pedila» abre la reserva del kit con la torre anotada"
+  },
+  {
+   "slug": "resto-sca",
+   "url": "https://resto-sca.vercel.app/",
+   "hero": {
+    "arquetipo": "lamina-acotada",
+    "animado": true,
+    "botones": 1,
+    "detalle": "La pantalla es una lámina de arquitectura (marco doble, papel cuadriculado, ejes bordó a sangre, cota 'planta · esc. 1:1'): el plato real recortado por su propio borde, en planta, al 40 %; cajetín de plano en la esquina con 'Lámina 01 · Obra', el título, chef, dirección y Reservar; notas ① Michelin ② 50 Best",
+    "mascara_foto": "círculo del propio plato (cenital sobre blanco)"
+   },
+   "nav": "índice de láminas (L.02 Platos, L.05 Maridajes…) en la barra; celu: botón Índice y menú a pantalla completa como lista de láminas; barra fija que baja al pasar el hero con Reservar",
+   "botones_estilo": "celda de cajetín grafito con una cota que se estira al pasar (relleno bordó desde la izquierda de apoyo) + link con cota",
+   "firma": "el compás: intro con un compás que traza el aro del plato y se abre como hueco circular; los platos entran con barrido cónico y los aros se trazan",
+   "fuentes": {
+    "titulos": "Bodoni Moda",
+    "cuerpo": "Inter Tight",
+    "acento": "IBM Plex Mono (cotas y números de lámina)"
+   },
+   "fondo": "#F4F1EA (papel) + #24211F (grafito) + #7A1F2B (bordó) + #DDB04F (rayas mostaza del salón)",
+   "familia_visual": "plano técnico sobre papel cuadriculado (cotas, ejes, cajetín)",
+   "formularios_en_pagina": [],
+   "piezas": "intro compás · hero lámina 01 · Planos de cocina (WOW) · cuadro de platos (vidriera circular 6×2, fila deslizable en celu) · la cocinera con cota vertical · menú de maridaje impreso + próxima noche desde el panel · eventos y tortas (popups) · el salón sobre las rayas mostaza (mosaico + visor) · cómo llegar con mapa del kit y pin R · pie grafito",
+   "secciones": [
+    "platos",
+    "carta",
+    "cocina",
+    "maridajes",
+    "encargos",
+    "salon",
+    "llegar"
+   ],
+   "wow": "Planos de cocina: una regla bordó cruza el plato y deja de un lado el dibujo en tinta (sacado de la foto) y del otro el plato servido; sigue al mouse o se arrastra; cajetín de alto fijo con 5 láminas"
   }
  ]
 }

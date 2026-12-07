@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-06",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -2146,6 +2146,38 @@
     "llegar"
    ],
    "wow": "«Te la alcanzamos»: el delantal de jean gigante con el logo bordado y las manos sosteniendo la base celeste (su foto de siempre hecha objeto); 14 tortas recortadas que se cambian arrastrando, con flechas o fichas de estilo; la info en el bolsillo de tamaño fijo; «Quiero una así» elige porciones y suma al encargo con seña"
+  },
+  {
+   "slug": "pellegrino-ba",
+   "url": "https://pellegrino-ba.vercel.app/",
+   "hero": {
+    "arquetipo": "ventana-al-local",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La fachada de Junín de noche: cornisa negra con el cartel PELLEGRINO dorado retroiluminado (los links viven a sus costados), vidriera de herrería negra con dintel 'Focaccia · cucina e caffè' y 3 paños que pasan fotos a destiempo (1 paño vertical en el celu), zócalo con 'Ti serviamo Napoli a tavola' y el sello rojo giratorio 'Pedir'",
+    "mascara_foto": "paños rectangulares de vidriera con reflejo"
+   },
+   "nav": "desktop: links a los costados del cartel en la cornisa del hero y barra noche que baja al salir del hero (logo dorado al centro, Pedir en píldora roja); celu: barra inferior con el sello rojo al centro",
+   "botones_estilo": "sello rojo redondo con texto girando en ronda (su sello real) + subrayado dorado que se estira; + rojos redondos con filete papel",
+   "firma": "encendido: las secciones se prenden con un parpadeo corto como el cartel retroiluminado; intro con el cartel que se enciende letra por letra (clip escalonado) y viaja a su lugar en la cornisa",
+   "fuentes": {
+    "titulos": "Limelight (art déco, como su carta)",
+    "cuerpo": "Instrument Sans",
+    "acento": "Courier Prime (la máquina de escribir de su carta)"
+   },
+   "fondo": "#2A0B0E (noche) + #5A1A1E (bordó fachada) + #C8202E (rojo sello) + #D4AE5C (oro cartel) + #EFE6D8 (papel)",
+   "familia_visual": "santuario de noche: marquesina dorada retroiluminada + sello rojo + estampitas de papel con esquinas escalonadas",
+   "formularios_en_pagina": [],
+   "piezas": "intro cartel que se prende → hero vidriera · ¿Qué venís a pedir hoy? (velas) · Cada focaccia, un destino (estampitas en un camino punteado) · carta vidriera en 4 pliegos con hojas de alto fijo y foto al costado · Il santuario (mosaico + visor) · take away 20% efectivo con sello · cómo llegar con mapa y pin sello · pie noche",
+   "secciones": [
+    "velas",
+    "camino",
+    "carta",
+    "santuario",
+    "llevar",
+    "llegar"
+   ],
+   "wow": "¿Qué venís a pedir hoy?: sus 8 pizzas se llaman como valores; aureola dorada grande con la pizza al centro y 8 velas votivas alrededor; prendés una vela, la luz nace desde ella y descubre la pizza; exvoto fijo con nombre, ingredientes, precio y + al carrito"
   }
  ]
 }

@@ -2082,6 +2082,37 @@
     "llegar"
    ],
    "wow": "«Te la alcanzamos»: el delantal de jean gigante con el logo bordado y las manos sosteniendo la base celeste (su foto de siempre hecha objeto); 14 tortas recortadas que se cambian arrastrando, con flechas o fichas de estilo; la info en el bolsillo de tamaño fijo; «Quiero una así» elige porciones y suma al encargo con seña"
+  },
+  {
+   "slug": "lady-madrid",
+   "url": "https://lady-madrid.vercel.app/",
+   "hero": {
+    "arquetipo": "tipografico-puro",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Servilleta crema con «Tapas & pintxos» gigante en guion rojo (Damion) y su propia ilustración de afiche: 7 manos en tinta roja que levantan pintxos, caña y botella desde el borde de abajo, bailan y al tocarlas suben y dicen qué pintxo es; en desktop las manos se reparten a todo el ancho",
+    "mascara_foto": "sin foto en el hero"
+   },
+   "nav": "palillo de madera con banderita roja «Menú» arriba a la derecha; menú a pantalla completa rojo con los links como fichas que caen y se apilan",
+   "botones_estilo": "subrayado de pincel rojo que se dibuja + placa roja rectangular atravesada por un palillo",
+   "firma": "apilar: la intro apila 4 bandejas de aluminio y un palillo pincha la banderita LADY MADRID; todo cae y se apila con rebote corto (hero, menú, pisos de la torre, entradas)",
+   "fuentes": {
+    "titulos": "League Spartan 900/800",
+    "cuerpo": "DM Sans",
+    "acento": "Damion"
+   },
+   "fondo": "#EFE9D9 (servilleta) + #A3262A (rojo Madrid) + #1C1A19 (mantel) + #B8BBBE (aluminio) + #D6B27A (palillo)",
+   "familia_visual": "el afiche de la casa: tinta roja de manos con pintxos sobre servilleta, aluminio de las torres y palillos",
+   "formularios_en_pagina": [],
+   "piezas": "intro torre que se apila → hero manos con pintxos · WOW la torre · menú del mediodía como comanda + bandeja de aluminio · carta vidriera sobre el mantel con hojas de alto fijo y foto en bandeja · eventos rojo con manos crema y popup a WhatsApp · cómo llegar mapa del kit con pin sello · pie mantel",
+   "secciones": [
+    "torre",
+    "mediodia",
+    "carta",
+    "eventos",
+    "llegar"
+   ],
+   "wow": "«La torre» (comen 2, pican 3): torre de aluminio grande de 4 bandejas con fotos reales de cada tapa; banderitas en palillo eligen Pereza/Leiva/Madrid/Pintxos y las bandejas vuelan y caen apiladas; cada piso se toca y abre una ficha de tamaño fijo sobre la torre; «Reservá y pedila» abre la reserva del kit con la torre anotada"
   }
  ]
 }

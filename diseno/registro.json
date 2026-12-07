@@ -2178,6 +2178,37 @@
     "llegar"
    ],
    "wow": "¿Qué venís a pedir hoy?: sus 8 pizzas se llaman como valores; aureola dorada grande con la pizza al centro y 8 velas votivas alrededor; prendés una vela, la luz nace desde ella y descubre la pizza; exvoto fijo con nombre, ingredientes, precio y + al carrito"
+  },
+  {
+   "slug": "andiamo-pizza",
+   "url": "https://andiamo-pizza.vercel.app/",
+   "hero": {
+    "arquetipo": "vidriera",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La vidriera azul: 10 napolitanas reales recortadas en su bandeja, girando lento cada una a su ritmo en una grilla 5×3 (3 columnas en el celu) alrededor del wordmark ANDIAMO entre reglas; dos stickers redondos del mismo tamaño (Rompé el vidrio → WOW, Las 13 de la casa → carta); tocar una pizza abre su ficha con precio y +",
+    "mascara_foto": "círculo de la bandeja y sector de porción"
+   },
+   "nav": "sin barra: el ícono de porción de su caja en un círculo blanco fijo arriba a la derecha abre el menú a pantalla completa azul con links grandes numerados y la margarita girando",
+   "botones_estilo": "la regla de la marca: rectángulo blanco con las dos reglas del wordmark adentro que se estiran y relleno pomodoro desde la izquierda; secundario texto entre reglas",
+   "firma": "la vuelta de pala: todo entra con un giro corto y rebote, como la pizza que se gira en el horno; intro con la masa que cae girando y vuela a ser la O de ANDIAMO",
+   "fuentes": {
+    "titulos": "Unbounded 800 (ancha como su wordmark)",
+    "cuerpo": "Red Hat Text",
+    "acento": "Kaushan Script"
+   },
+   "fondo": "#0465DA (azul Andiamo) + #0A2B7E (azul horno) + #F6F2EA (harina) + #D6362B (pomodoro) + #FFD23F (cartel)",
+   "familia_visual": "producto real sobre azul pleno de marca (su formato de IG) + azulejo blanco plano del local",
+   "formularios_en_pagina": [],
+   "piezas": "intro masa → O · hero vidriera de napolitanas · carta vidriera con plato giratorio al costado y hojas de alto fijo · WOW vitrina de emergencia · La casa mosaico + visor · reseñas como tickets · cómo llegar con mapa y pin porción · pie azul",
+   "secciones": [
+    "carta",
+    "emergencia",
+    "casa",
+    "resenas",
+    "llegar"
+   ],
+   "wow": "Rompé el vidrio: la vitrina roja con forma de porción que tienen colgada en el local (In caso di emergenza rompere il vetro); elegís la emergencia, el martillo raja el vidrio, caen las astillas y cuelga una receta de tamaño fijo con la pizza y el + al carrito"
   }
  ]
 }

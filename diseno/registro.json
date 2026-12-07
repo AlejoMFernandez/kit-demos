@@ -2052,38 +2052,6 @@
    "wow": "La lupa del joyero (\"bella como una joyería\", Clarín): la vitrina pasa por una lupa que aumenta en vivo; arrastre, flechas o tocar una pieza"
   },
   {
-   "slug": "andra-bakery",
-   "url": "https://andra-bakery.vercel.app/",
-   "hero": {
-    "arquetipo": "ventana-al-local",
-    "animado": true,
-    "botones": 2,
-    "detalle": "La ventana azul francia de su fachada a todo el ancho: 8 paneles con fotos reales (vidriera, tortas, panes) que se van «cosiendo» con otra foto cada 2,6 s y el vidrio del medio con su neón «enjoy life eat cake» que se prende titilando; h1 centrado abajo",
-    "mascara_foto": "paneles rectos de ventana con parteluces"
-   },
-   "nav": "etiqueta de tela del delantal colgando al centro (se balancea) con el logo bordado; desde 1100 px, links en parches crema a los dos lados; en el celu «Menú» a pantalla completa azul",
-   "botones_estilo": "parche bordado: relleno pleno con pespunte interior punteado + link con subrayado de puntadas",
-   "firma": "pespunte: el logo se borda con una aguja en la intro y vuela a la etiqueta colgante; costuras punteadas que corren; paneles que se cosen al cambiar",
-   "fuentes": {
-    "titulos": "Caprasimo",
-    "cuerpo": "Gabarito",
-    "acento": "Sacramento (solo el neón, convertido a trazo)"
-   },
-   "fondo": "#FBF3E6 (crema) + #1F2E9C (azul francia) + #3B5B8C (jean) + #8ED6D6 (base celeste) + #F5A8BC (rosa)",
-   "familia_visual": "el uniforme de la casa: delantal de jean, puntadas, base celeste",
-   "formularios_en_pagina": [],
-   "piezas": "intro bordado → etiqueta · hero ventana azul con neón · WOW delantal · vidriera de 3 estantes con stock · hoy al mediodía (2 platos editables) · clases con agenda e inscripción en popup · el local mosaico + sello Google · cómo llegar mapa del kit con pin isotipo · pie de jean con pespunte",
-   "secciones": [
-    "tortas",
-    "hoy",
-    "mediodia",
-    "clases",
-    "local",
-    "llegar"
-   ],
-   "wow": "«Te la alcanzamos»: el delantal de jean gigante con el logo bordado y las manos sosteniendo la base celeste (su foto de siempre hecha objeto); 14 tortas recortadas que se cambian arrastrando, con flechas o fichas de estilo; la info en el bolsillo de tamaño fijo; «Quiero una así» elige porciones y suma al encargo con seña"
-  },
-  {
    "slug": "lady-madrid",
    "url": "https://lady-madrid.vercel.app/",
    "hero": {
@@ -2146,6 +2114,38 @@
     "llegar"
    ],
    "wow": "Planos de cocina: una regla bordó cruza el plato y deja de un lado el dibujo en tinta (sacado de la foto) y del otro el plato servido; sigue al mouse o se arrastra; cajetín de alto fijo con 5 láminas"
+  },
+  {
+   "slug": "andra-bakery",
+   "url": "https://andra-bakery-recoleta.vercel.app/",
+   "hero": {
+    "arquetipo": "ventana-al-local",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La ventana azul francia de su fachada a todo el ancho: 8 paneles con fotos reales (vidriera, tortas, panes) que cambian de a uno cada 2,6 s y el vidrio del medio con su neón «enjoy life eat cake» que se prende titilando; h1 centrado abajo",
+    "mascara_foto": "paneles rectos de ventana con parteluces"
+   },
+   "nav": "etiqueta de tela del delantal colgando al centro (se balancea) con el logo bordado; desde 1100 px, links en parches crema a los dos lados; al bajar, tira crema con pespunte; en el celu «Menú» a pantalla completa de jean",
+   "botones_estilo": "parche bordado: relleno pleno con pespunte interior punteado + link con subrayado de puntadas",
+   "firma": "pespunte: el logo se borda con una aguja en la intro y vuela a la etiqueta colgante; el bolsillo del WOW se cose al cambiar de torta; subrayados de puntadas",
+   "fuentes": {
+    "titulos": "Caprasimo",
+    "cuerpo": "Gabarito",
+    "acento": "Sacramento (solo el neón, convertido a trazo)"
+   },
+   "fondo": "#FBF3E6 (crema) + #1F2E9C (azul francia) + #3B5B8C (jean) + #8ED6D6 (base celeste) + #F5A8BC (rosa)",
+   "familia_visual": "el uniforme de la casa: delantal de jean, puntadas, base celeste",
+   "formularios_en_pagina": [],
+   "piezas": "intro bordado → etiqueta · hero ventana azul con neón · WOW delantal · vidriera de 3 estantes con stock · hoy al mediodía (2 platos editables) · clases con agenda e inscripción en popup · el local mosaico + sello Google · cómo llegar mapa del kit con pin isotipo · pie de jean con pespunte",
+   "secciones": [
+    "tortas",
+    "hoy",
+    "mediodia",
+    "clases",
+    "local",
+    "llegar"
+   ],
+   "wow": "«Te la alcanzamos»: el delantal de jean gigante con el logo bordado y las manos sosteniendo la base celeste (su foto de siempre hecha objeto); 14 tortas recortadas que se cambian arrastrando, con flechas o fichas de estilo; la info en el bolsillo de tamaño fijo; «Quiero una así» elige porciones y suma al encargo con seña"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-11",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -2209,6 +2209,38 @@
     "llegar"
    ],
    "wow": "Rompé el vidrio: la vitrina roja con forma de porción que tienen colgada en el local (In caso di emergenza rompere il vetro); elegís la emergencia, el martillo raja el vidrio, caen las astillas y cuelga una receta de tamaño fijo con la pizza y el + al carrito"
+  },
+  {
+   "slug": "pueblo-barrancas",
+   "url": "https://pueblo-barrancas.vercel.app/",
+   "experimento": "A",
+   "hero": {
+    "arquetipo": "partido-color-foto",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Las capas del logo: foto de la pileta/cabaña arriba (cambia cada 6,5 s entrando con fleco de paja) y abajo la loma verde del logo, lisa, con las tres olas del logo que fluyen sin fin detrás; título centrado en tinta sobre la loma; sticker de link de IG + link con línea ondulada",
+    "mascara_foto": "ninguna (la foto se corta con la curva de la loma)"
+   },
+   "nav": "sin barra: placa papel con el logo arriba a la izquierda + sticker de link 'Reservar directo' arriba a la derecha; pasado el hero y la reserva, sticker fijo abajo a la derecha",
+   "botones_estilo": "el sticker de link de las historias de Instagram (blanco, cadenita, Oswald mayúscula); secundario: link con la línea ondulada de sus historias que se estira",
+   "firma": "quinchado: las fotos y secciones entran de arriba abajo con un borde de fleco de paja; intro con el logo que se quincha hilera por hilera y un telón de papel que sube con fleco de paja",
+   "fuentes": {
+    "titulos": "Belleza (la de sus placas)",
+    "cuerpo": "Instrument Sans",
+    "acento": "Oswald 300/400 (la de sus historias)"
+   },
+   "fondo": "#F6F3EC (papel) + #78AD96 (barranca) + #1F7B76 (quincho) + #0F7F9C/#6B8591/#9AB5B8 (olas) + #C9B48E (paja)",
+   "familia_visual": "el logo hecho paisaje: formas planas y lisas de su logo (loma, techo cónico a bandas, olas) a pantalla",
+   "formularios_en_pagina": [],
+   "piezas": "intro logo quinchado → telón con fleco · hero capas del logo · reserva cabaña/glamping con calendario pintado por temporada y cuenta en vivo (popup + WhatsApp) · unidades tipo Booking con carrusel y visor · WOW el pueblo de perfil · galería por lugares (chips + mosaico) · cómo llegar con mapa del kit y pin del techo de paja · pie quincho con loma",
+   "secciones": [
+    "reservar",
+    "unidades",
+    "pueblo",
+    "galeria",
+    "llegar"
+   ],
+   "wow": "El pueblo, de perfil: el logo extendido a todo el pueblo en vista lateral (huerta, cabañas con techo quinchado sobre pilotes, yurta del glamping, pileta, restó, pasarelas que bajan la barranca, playa y olas que fluyen); 7 lugares numerados que laten y al tocarlos se levantan y abren una postal de tamaño fijo con fotos arrastrables, línea y sello; en el celu el pueblo se arrastra de costado y la postal queda fija abajo"
   }
  ]
 }

@@ -2241,6 +2241,38 @@
     "llegar"
    ],
    "wow": "El pueblo, de perfil: el logo extendido a todo el pueblo en vista lateral (huerta, cabañas con techo quinchado sobre pilotes, yurta del glamping, pileta, restó, pasarelas que bajan la barranca, playa y olas que fluyen); 7 lugares numerados que laten y al tocarlos se levantan y abren una postal de tamaño fijo con fotos arrastrables, línea y sello; en el celu el pueblo se arrastra de costado y la postal queda fija abajo"
+  },
+  {
+   "slug": "posada-de-la-viuda",
+   "url": "https://posada-de-la-viuda.vercel.app/",
+   "experimento": "A",
+   "hero": {
+    "arquetipo": "partido-foto-papel",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La pileta arriba (60 % desktop, 54 % celu) cortada abajo por una ola que ondula sin fin; el logo de olas y gaviotas asoma del agua sobre el papel; nombre en Castoro (con itálica) + 'Reservá directo, sin comisiones' + 4,9 con 547 reseñas; gaviotas del logo planeando sobre la foto",
+    "mascara_foto": "borde inferior en ola animada"
+   },
+   "nav": "sin barra en el hero: botón redondo bordó de menú (pantalla completa bordó); pasado el hero, barra papel con logo, links y 'Ver fechas'; botón fijo 'Reservar' con ola abajo a la derecha",
+   "botones_estilo": "rectángulo bordó con el borde de abajo festoneado como ola, que se llena de turquesa; link con subrayado de ola que se dibuja",
+   "firma": "la ola: las fotos entran con un borde de ola que sube; intro con las tres olas que se dibujan + gaviotas que llegan volando y la cortina crema que sube con borde de ola",
+   "fuentes": {
+    "titulos": "Castoro (regular + itálica, como sus placas)",
+    "cuerpo": "Familjen Grotesk",
+    "acento": "versalitas espaciadas en Familjen Grotesk"
+   },
+   "fondo": "#FFF8DE (papel) + #FFF2BB (crema del logo) + #5A0B0A (bordó del logo) + #2AA8AA/#13706F (turquesa pileta) + #E2725B (coral de las colchas)",
+   "familia_visual": "foto grande con borde de ola + logo de trazo ondulado; papel crema y bordó",
+   "formularios_en_pagina": [],
+   "piezas": "intro logo que se arma (olas + gaviotas) → cortina con ola · hero la ola · reserva con calendario de 2 meses, tipo de habitación con miniatura, cantidad y popup a WhatsApp (sin tarifas: se piden) · habitaciones tipo Booking con carrusel arrastrable y visor · WOW la casa de arriba a abajo · galería por lugares (chips + mosaico 1+4) · cómo llegar con mapa del kit y pin gota con el logo · pie bordó",
+   "secciones": [
+    "reservar",
+    "habitaciones",
+    "la-casa",
+    "fotos",
+    "llegar"
+   ],
+   "wow": "La casa, de arriba a abajo: la torre mirador de madera de la casa dibujada con el trazo bordó del logo como columna de la sección; en cada piso (el mar, el mirador, tu balcón, pileta/jacuzzi/deck) sus fotos grandes ya a la vista, alternadas a cada lado en desktop; la gaviota del logo baja por la torre con el scroll; tocar una foto la abre completa (opcional). Pedido de Alejo: en alojamientos, ver todo sin tocar ni entender nada"
   }
  ]
 }

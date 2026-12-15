@@ -2253,7 +2253,7 @@
     "detalle": "La pileta arriba (60 % desktop, 54 % celu) cortada abajo por una ola que ondula sin fin; el logo de olas y gaviotas asoma del agua sobre el papel; nombre en Castoro (con itálica) + 'Reservá directo, sin comisiones' + 4,9 con 547 reseñas; gaviotas del logo planeando sobre la foto",
     "mascara_foto": "borde inferior en ola animada"
    },
-   "nav": "sin barra en el hero: botón redondo bordó de menú (pantalla completa bordó); pasado el hero, barra papel con logo, links y 'Ver fechas'; botón fijo 'Reservar' con ola abajo a la derecha",
+   "nav": "sin barra en el hero: botón redondo bordó de menú (pantalla completa bordó); pasado el hero, barra papel fija con logo, links (desktop) y botón 'Reservar' siempre a mano; sin botón flotante",
    "botones_estilo": "rectángulo bordó con el borde de abajo festoneado como ola, que se llena de turquesa; link con subrayado de ola que se dibuja",
    "firma": "la ola: las fotos entran con un borde de ola que sube; intro con las tres olas que se dibujan + gaviotas que llegan volando y la cortina crema que sube con borde de ola",
    "fuentes": {
@@ -2272,7 +2272,7 @@
     "fotos",
     "llegar"
    ],
-   "wow": "La casa, de arriba a abajo: la torre mirador de madera de la casa dibujada con el trazo bordó del logo como columna de la sección; en cada piso (el mar, el mirador, tu balcón, pileta/jacuzzi/deck) sus fotos grandes ya a la vista, alternadas a cada lado en desktop; la gaviota del logo baja por la torre con el scroll; tocar una foto la abre completa (opcional). Pedido de Alejo: en alojamientos, ver todo sin tocar ni entender nada"
+   "wow": "La casa, de arriba a abajo: la torre mirador de madera de la casa dibujada con el trazo bordó del logo como columna de la sección; en cada piso (el mar, el mirador, tu balcón, pileta/jacuzzi/deck) sus fotos grandes ya a la vista, en desktop la torre queda a la izquierda y cada piso es una franja entera (texto + 1 foto grande + 2 chicas); la gaviota del logo baja por la torre con el scroll; tocar una foto la abre completa (opcional). Pedido de Alejo: en alojamientos, ver todo sin tocar ni entender nada"
   },
   {
    "slug": "zen-boutique-apart-hotel",

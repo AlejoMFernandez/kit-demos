@@ -2305,6 +2305,38 @@
     "llegar"
    ],
    "wow": "Todo esto, sin salir de Zen: las 8 cosas de la estadía (desayuno en la suite, parrillero, pileta climatizada, servicio de playa, balcón, fogón, jacuzzi, masajes) con fotos recortadas como pinceladas de tinta, etiqueta, nombre y una línea, todo visible sin tocar; se pintan al bajar. 4 columnas escalonadas en desktop, 2 en el celu"
+  },
+  {
+   "slug": "bella-bungalows",
+   "url": "https://bella-bungalows.vercel.app/",
+   "experimento": "A",
+   "hero": {
+    "arquetipo": "cartel-o-marquesina",
+    "animado": true,
+    "botones": 1,
+    "detalle": "Su cartel turquesa con el logo cuelga de dos sogas desde el borde superior y se mece sobre fondo menta (el papel del logo); título centrado en IM Fell; abajo la cabaña de noche en papel rasgado a todo el ancho",
+    "mascara_foto": "borde superior rasgado"
+   },
+   "nav": "etiquetas de papel que cuelgan del borde superior y se mecen (Cabañas / Boutique / Reservar; en el celu Menú + Reservar, menú a pantalla completa menta); se esconden al bajar",
+   "botones_estilo": "etiqueta de la Boutique con punta y ojal (flor honda) + subrayado que se retira",
+   "firma": "colgar: el cartel cae colgado y rebota, títulos y secciones bajan desde un hilo y se mecen hasta quedar quietos; las tarjetas de la Boutique se mecen colgadas de broches",
+   "fuentes": {
+    "titulos": "IM Fell English (libro de cuentos)",
+    "cuerpo": "Nunito",
+    "acento": "el logo manuscrito como imagen"
+   },
+   "fondo": "#9FD9C9 (menta) + #2F8F86 (cartel) + #1E3B33 (bosque) + #FBF8F1 (lino) + #A3405F (flor honda) + #F2B65A (guirnalda)",
+   "familia_visual": "cuento en el bosque: menta del logo, cartel turquesa pintado, flores rosas y luces cálidas",
+   "formularios_en_pagina": [],
+   "piezas": "intro: el ramo de flores del logo florece, sube el telón y cae el cartel · elegí tus fechas (2 tipos de cabaña con miniatura + calendario + cuenta) → popup del kit a WhatsApp, tarifas de ejemplo · cabañas tipo Airbnb con carrusel arrastrable, chips de equipamiento y visor · WOW Boutique con carrito del kit · galería por lugares (chips + mosaico 1+4) · cómo llegar con el mapa del kit y el pin-cartel anclado · pie bosque",
+   "secciones": [
+    "fechas",
+    "cabanas",
+    "boutique",
+    "casa",
+    "llegar"
+   ],
+   "wow": "La Boutique colgada de la guirnalda: los 8 productos hechos a mano cuelgan con broches de madera de una guirnalda de luces que se dibuja de broche en broche (focos que titilan); foto grande, nombre, precio y '+' a la vista sin tocar; 2 filas de 4 en desktop, fila deslizable en el celu; suma a 'Tu bolsita' (carrito del kit, salida WhatsApp)"
   }
  ]
 }

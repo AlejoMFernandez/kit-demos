@@ -2337,6 +2337,38 @@
     "llegar"
    ],
    "wow": "La Boutique colgada de la guirnalda: los 8 productos hechos a mano cuelgan con broches de madera de una guirnalda de luces que se dibuja de broche en broche (focos que titilan); foto grande, nombre, precio y '+' a la vista sin tocar; 2 filas de 4 en desktop, fila deslizable en el celu; suma a 'Tu bolsita' (carrito del kit, salida WhatsApp)"
+  },
+  {
+   "slug": "audencia-del-mar",
+   "url": "https://audencia-del-mar.vercel.app/",
+   "experimento": "A",
+   "hero": {
+    "arquetipo": "foto-real-pantalla-completa",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Una sola foto a pantalla completa (los chicos en el balcón mirando la piscina y el mar) que se acerca despacio; título centrado en Forum sobre degradé azul hondo; abajo la ola arena del logo y un borde de espuma ondulado",
+    "mascara_foto": "borde inferior de ola"
+   },
+   "nav": "sin barra en el hero; al pasarlo baja una barra crema (desktop) y en el celu una barra inferior tipo app (Reservar · El depto · El hotel · Llegar)",
+   "botones_estilo": "rectángulo con el borde de abajo en ola que se llena de azul hondo desde abajo como el agua + link con subrayado de olitas",
+   "firma": "marea: la intro arma el logo (el sol sale de atrás de las olas) y el panel sube como una ola para destapar la foto; las fotos entran con borde de ola",
+   "fuentes": {
+    "titulos": "Forum (romana, como el AUDENCIA del logo)",
+    "cuerpo": "Fira Sans",
+    "acento": "el isotipo del sol y las olas vectorizado"
+   },
+   "fondo": "#F7F3EC (espuma) + #16304F (hondo) + #2F5C9A (océano) + #A97D5A (arena del logo) + #3FB6CF (pileta)",
+   "familia_visual": "playa familiar: arena del logo, azul de sus placas y la ola como borde de todo",
+   "formularios_en_pagina": [],
+   "piezas": "intro: el logo se arma y el panel sube como ola · reservas (barra de 3 campos que abre el popup de estadías del kit, solo WhatsApp) · el departamento como en Booking (carrusel arrastrable con 12 fotos, miniaturas, visor) · WOW olas de fotos · galería por lugares (chips + mosaico 1+4) · mapa del kit con pin del sol anclado · pie hondo",
+   "secciones": [
+    "fechas",
+    "depto",
+    "hotel",
+    "galeria",
+    "llegar"
+   ],
+   "wow": "Dos olas de fotos: dos cintas grandes con forma de ola (bordes ondulados) que corren solas en sentidos opuestos, 'En el hotel' y 'Afuera, la playa', cada foto con su nombre; se arrastran con dedo o mouse y van más lento al pasar el mouse. Pensado para alojamientos: se ve todo sin tocar ni entender nada"
   }
  ]
 }

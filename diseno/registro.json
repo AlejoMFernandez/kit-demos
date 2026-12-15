@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -2273,6 +2273,38 @@
     "llegar"
    ],
    "wow": "La casa, de arriba a abajo: la torre mirador de madera de la casa dibujada con el trazo bordó del logo como columna de la sección; en cada piso (el mar, el mirador, tu balcón, pileta/jacuzzi/deck) sus fotos grandes ya a la vista, alternadas a cada lado en desktop; la gaviota del logo baja por la torre con el scroll; tocar una foto la abre completa (opcional). Pedido de Alejo: en alojamientos, ver todo sin tocar ni entender nada"
+  },
+  {
+   "slug": "zen-boutique-apart-hotel",
+   "url": "https://zen-boutique-apart-hotel.vercel.app/",
+   "experimento": "A",
+   "hero": {
+    "arquetipo": "objeto-grafico-propio",
+    "animado": true,
+    "botones": 1,
+    "detalle": "Ensō (círculo zen de un trazo de pincel) grande y centrado como ventana: adentro rotan fotos del mar con barrido de pincel; el logo Zen manuscrito con borde espuma cruza el borde inferior; sello rojo hanko con la promo vigente (editable desde el panel) que abre el detalle; título abajo a la izquierda y botón abajo a la derecha en desktop",
+    "mascara_foto": "círculo dentro del ensō"
+   },
+   "nav": "dock: botón con el ensō (Menú) + 'Reservar' en pincelada; abajo al centro en el celu (aparece pasado el hero y la reserva), arriba a la derecha en desktop; menú a pantalla completa que entra con el pincel",
+   "botones_estilo": "pincelada de tinta seca como fondo del botón (se estira y pasa a azul mar al hover); versión clara sobre fondo tinta",
+   "firma": "barrido de pincel seco: fotos, títulos e intro se descubren con un borde de pincel que barre de izquierda a derecha; el ensō se pinta en un trazo",
+   "fuentes": {
+    "titulos": "Shippori Mincho",
+    "cuerpo": "Poppins (la de sus placas de IG)",
+    "acento": "versalitas espaciadas en Poppins"
+   },
+   "fondo": "#F4F2EC (espuma) + #161616 (tinta) + #2E6A8A (mar) + #A63D23 (sello) + #DCE6E9 (bruma)",
+   "familia_visual": "tinta zen sobre espuma: blanco cálido, trazos negros planos y un solo acento rojo (sello hanko)",
+   "formularios_en_pagina": [],
+   "piezas": "intro: el ensō y el logo se pintan en el propio hero · reserva en dos toques (suites con miniatura + calendario de 2 meses + barra tinta con resumen y promo) → popup del kit a WhatsApp, sin tarifas · suites tipo Booking con carrusel arrastrable y visor · WOW todo a la vista · galería por lugares (chips + mosaico 1+4) · cómo llegar con Google Maps · pie tinta",
+   "secciones": [
+    "reservas",
+    "suites",
+    "incluye",
+    "casa",
+    "llegar"
+   ],
+   "wow": "Todo esto, sin salir de Zen: las 8 cosas de la estadía (desayuno en la suite, parrillero, pileta climatizada, servicio de playa, balcón, fogón, jacuzzi, masajes) con fotos recortadas como pinceladas de tinta, etiqueta, nombre y una línea, todo visible sin tocar; se pintan al bajar. 4 columnas escalonadas en desktop, 2 en el celu"
   }
  ]
 }

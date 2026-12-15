@@ -2369,6 +2369,38 @@
     "llegar"
    ],
    "wow": "Dos olas de fotos: dos cintas grandes con forma de ola (bordes ondulados) que corren solas en sentidos opuestos, 'En el hotel' y 'Afuera, la playa', cada foto con su nombre; se arrastran con dedo o mouse y van más lento al pasar el mouse. Pensado para alojamientos: se ve todo sin tocar ni entender nada"
+  },
+  {
+   "slug": "villa-juana",
+   "url": "https://villa-juana-uy.vercel.app/",
+   "experimento": "A",
+   "hero": {
+    "arquetipo": "logo-gigante-como-ventana",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La casa del logo (una sola línea que forma una casa con una espiral adentro) grande y centrada, funcionando como ventana: adentro las fotos de la pileta cambian con fundido y afuera la misma foto desenfocada bajo un velo arena; VILLA y JUANA a los costados en Josefin Sans light (arriba de la casa en el celu)",
+    "mascara_foto": "silueta de la casa del logo"
+   },
+   "nav": "sin barra en el hero; al pasarlo baja una tira arena con la casita del logo y links (desktop) o menú a pantalla completa (celu) + botón fijo Ver fechas (arriba a la derecha en desktop, abajo a la derecha en el celu)",
+   "botones_estilo": "rectángulo salvia oscuro, recto, con el ícono de la casita-espiral, que se llena de verde monte desde la izquierda + link con línea salvia que se recoge",
+   "firma": "un solo trazo: la intro dibuja la línea del logo y la casa viaja a su lugar en el hero; en el WOW la misma línea se dibuja con el scroll uniendo las fotos y termina dibujando la casa",
+   "fuentes": {
+    "titulos": "Josefin Sans 300/400/600 (como el wordmark)",
+    "cuerpo": "Manrope",
+    "acento": "la línea del logo redibujada como un solo trazo SVG"
+   },
+   "fondo": "#F4F1E8 (arena) + #FBFAF5 (cal) + #B8B790 (salvia del logo) + #55543A (salvia oscura) + #A3D2DE/#2E6F82 (celeste) + #263126 (monte)",
+   "familia_visual": "casa de playa serena: arena, salvia y celeste del logo, fotos grandes y líneas rectas",
+   "formularios_en_pagina": [],
+   "piezas": "intro de un trazo · reservas (CTA + 6 minis con desde U$S que abren el popup de estadías del kit, solo WhatsApp) · las 6 casas como Booking (carrusel arrastrable, visor, Ver detalle sobre la foto, filtro ¿Cuántos son?) · WOW Un día en Villa Juana · galería por lugares (chips + mosaico 1+4) · mapa Leaflet con pin de la casita anclado · pie monte",
+   "secciones": [
+    "fechas",
+    "casas",
+    "un-dia",
+    "galeria",
+    "llegar"
+   ],
+   "wow": "Un día en Villa Juana: 8 fotos grandes de la mañana a la noche alternadas, unidas por la línea del logo que se dibuja con el scroll en ángulos rectos; al final la línea dibuja la casa del logo y adentro aparece la habitación con vista al mar (Tu casa + Ver fechas). Sin tocar nada (Alejo pidió algo fácil y visual tras rechazar un recorrido arrastrable por la espiral)"
   }
  ]
 }

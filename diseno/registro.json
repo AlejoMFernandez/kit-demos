@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -2401,6 +2401,41 @@
     "llegar"
    ],
    "wow": "Un día en Villa Juana: 8 fotos grandes de la mañana a la noche alternadas, unidas por la línea del logo que se dibuja con el scroll en ángulos rectos; al final la línea dibuja la casa del logo y adentro aparece la habitación con vista al mar (Tu casa + Ver fechas). Sin tocar nada (Alejo pidió algo fácil y visual tras rechazar un recorrido arrastrable por la espiral)"
+  },
+  {
+   "slug": "rita-specialty-coffee",
+   "url": "https://ritaspecialtycoffee.vercel.app/",
+   "experimento": "completa",
+   "hero": {
+    "arquetipo": "pared-de-listones",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Pared de listones de madera como la del local: 4 franjas de fotos que rotan en serie (latte, croissant, fachada, mostrador) y un listón ancho con el cartel blanco RITA; abajo la frase grande 'Hay lugares a los que no se va. Se vuelve.' centrada. En el celu, marco de madera con 4 listones de una misma foto y el cartel abajo",
+    "mascara_foto": "listones verticales con separación de madera"
+   },
+   "nav": "barra mínima: cartel RITA a la izquierda, Reservar (nogal, aparece fuera del hero) + Menú a la derecha; índice numerado 01-06 fijo a la derecha en desktop",
+   "botones_estilo": "rectángulo espresso recto en mayúsculas espaciadas + link subrayado con flecha",
+   "firma": "listones: cada sección entra descubriéndose en franjas verticales (máscara con @property --lv), la intro mueve el cartel con FLIP hasta su lugar en la pared",
+   "fuentes": {
+    "titulos": "Outfit 300/400",
+    "cuerpo": "Figtree",
+    "acento": "DM Mono para datos, precios y etiquetas"
+   },
+   "fondo": "#EFE8DC (papel) + #FBF6EC (luz) + #7A4A2A (nogal) + #241A14 (espresso) + madera en franjas planas",
+   "familia_visual": "cafetería nórdica cálida: madera en listones, papel crema, nogal y espresso, mono para los datos",
+   "formularios_en_pagina": [],
+   "piezas": "intro con el cartel · Tu RITA (cajas grandes) · En tolva (WOW) · carta vidriera por momentos del día · Brunch Club armable en 4 pasos con fichas y tablero de madera · galería Se vuelve con persiana + visor · 8 tiendas con lista + mapa del kit · Join us",
+   "secciones": [
+    "hero",
+    "tu-rita",
+    "tolva",
+    "carta",
+    "brunch",
+    "se-vuelve",
+    "tiendas",
+    "joinus"
+   ],
+   "wow": "En tolva: un molino dibujado grande y centrado; las bolsas de café de cada origen se arrastran (o tocan) hasta la tolva, que se llena con el color del origen, y la ficha del café (país, finca, notas, altura, proceso, molienda, precio, Sumar) aparece dentro del propio molino con tamaño fijo; Sumar agrega la bolsa al carrito del kit con la molienda elegida"
   }
  ]
 }

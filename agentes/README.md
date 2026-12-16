@@ -11,8 +11,8 @@ para pasar al siguiente. Los archivos de esta carpeta son las instrucciones de c
 | 4 | Revisor (`revisor.md`) | URL + relevamiento + moodboard | informe con veredicto | "se entrega" |
 | 5 | Publicación y pitch (la skill) | demo aprobada | URL de Vercel + ficha en la Central + registro actualizado | la ficha de `demos` en la intranet tiene horario de envío, canal y mensajes: sin eso la demo no está entregada |
 
-- El revisor corre como agente aparte, sin el contexto del armado: es el único rol donde la independencia importa.
+- La revisión la hace el mismo chat, una sola pasada con los criterios de `revisor.md` (sin agente aparte ni en segundo plano, salvo que Alejo lo pida): cuidar el consumo.
   Los demás los puede hacer la misma sesión, de a uno y en orden.
-- Si el revisor devuelve la demo, después del arreglo se vuelve a correr la revisión entera.
+- Si la revisión encuentra algo, después del arreglo se revisa solo lo que cambió (y lo que ese cambio puede afectar).
 - Herramientas: `tests/lint-visual.py` (errores que se ven), `scripts/ficha-diseno.py` (datos para el registro),
   `diseno/registro.json` + `diseno/catalogo.md` (qué ya se hizo y qué está vetado).

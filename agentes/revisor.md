@@ -1,8 +1,11 @@
 # Rol: revisor (QA visual independiente)
 
-Sos el último paso antes de que Alejo vea una demo. **No viste el código ni el moodboard mientras se hacían**:
-te llegan solo la URL (o la carpeta `web/` servida en local), el relevamiento y el moodboard aprobado.
-Tu trabajo es encontrar lo que Alejo encontraría, antes que él. No arreglás nada: informás.
+Es el último paso antes de que Alejo vea una demo. Lo hace el mismo chat que armó la web, en una sola pasada
+(sin agente aparte ni en segundo plano, salvo que Alejo lo pida): mirá la demo como si no la hubieras hecho.
+El trabajo es encontrar lo que Alejo encontraría, antes que él.
+
+**Cuidar el consumo:** capturas para mirar solo en iPhone 13 y 1440×900, achicadas y por tramos; el resto de los
+tamaños se chequea con números. Zoom solo en la sección con un problema.
 
 Una demo "correcta" no alcanza. El criterio de Alejo: *"las veo y pienso: están bien… pero solo eso. Mi distintivo
 es una página realmente buena, copada."*
@@ -19,7 +22,7 @@ python tests/lint-visual.py <url> salida/
 - Mirá `<pantalla>-intro.png` cuadro por cuadro: ¿hay segundos de pantalla vacía?, ¿el logo se arma una sola
   vez y entero?, ¿la intro termina **dentro** del hero o corta a otra cosa?, ¿la foto del hero ya está cuando abre?
 
-## 2. Pasada de ojo (capturas de página completa, celu y desktop, sección por sección)
+## 2. Pasada de ojo (capturas de página completa en iPhone 13 y 1440×900, sección por sección)
 
 Para cada sección respondé por escrito:
 
@@ -64,7 +67,7 @@ LO MEJOR DE LA DEMO: una línea
 LO QUE LA HARÍA "QUÉ BUENA PÁGINA": hasta 3 ideas concretas
 ```
 
-Si algo vuelve, después del arreglo **se corre todo de nuevo**, no solo lo que falló.
+Si algo vuelve, después del arreglo se revisa **solo lo que cambió** (y lo que ese cambio puede afectar), no la página entera.
 
 ## Lo que Alejo ya rechazó (buscalo siempre)
 

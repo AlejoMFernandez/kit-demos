@@ -2507,6 +2507,29 @@
     "acento": "Great Vibes"
    },
    "wow": "Armá tu caja de 20: 5 petits Invierno 2026 ilustrados en SVG; cada toque en un sabor hace volar un petit al próximo lugar libre (que late), tocar un petit lo saca; caja de tamaño fijo con rótulo y etiqueta colgante 'x de 20'; Selección de la casa / Vaciar; CTA abre popup de día + franja con cupos y lleva a la seña del 50 % por Mercado Pago"
+  },
+  {
+   "slug": "barine-cafe",
+   "nombre": "Barine Café",
+   "url": "https://barine-cafe.vercel.app",
+   "fecha": "2026-12-16",
+   "hero": {
+    "arquetipo": "tablero-en-vivo",
+    "animado": true,
+    "botones": 1,
+    "detalle": "«Dos casas, la misma taza.»: las fachadas de Soler y Juncal grandes, recortadas en su plato de borde ondulado, cada una con rótulo (barrio, dirección y abierto/cerrado en vivo con la hora de Buenos Aires); sello girando en desktop y '¿Qué mojás hoy?' como invitación a bajar. Celu: los dos platos escalonados con el rótulo angosto al costado",
+    "mascara_foto": "plato de cerámica con borde ondulado (sus tazas de @torito.ceramica)"
+   },
+   "familia": "cerámica artesanal azul: esmalte que chorrea, platos ondulados, el sello redondo con la ola y las montañas de su carta",
+   "navegacion": "el sello redondo de la marca es el botón del menú (a la izquierda) + 'Ver la carta'; desde 1024 px links visibles; menú a pantalla completa que se vierte como esmalte, con el estado en vivo de cada casa",
+   "botones": "plato redondeado que se llena de esmalte azul al pasar el mouse + '+' redondo",
+   "firma": "esmalte: fotos y bloques se cubren de una capa azul que escurre hacia abajo con goteo (clip-path animado con @property); intro de una gota que cae, se abre en el sello y el sello viaja a la barra",
+   "tipografia": {
+    "titulos": "Bricolage Grotesque",
+    "cuerpo": "Nunito Sans",
+    "acento": "el logo script vectorizado de su carta"
+   },
+   "wow": "¿Qué mojás hoy?: la taza azul grande al centro y 8 piezas reales de su vitrina (roll de canela, cookies, pan de chocolate, croissant, danesa, crumble) que se arrastran o tocan; se mojan en el café con salpicadura y aparece la ficha de tamaño fijo colgada de la taza con nombre, precio ('A confirmar' hasta cargarlo) y + a la bandeja"
   }
  ]
 }

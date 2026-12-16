@@ -2461,6 +2461,29 @@
    "familia_visual": "patrón de marca a pantalla completa: banco de baldosas de cuadritos + la gráfica de su carta impresa (cajas negras, banda FUEL THE SOUL)",
    "formularios_en_pagina": [],
    "wow": "El reloj de arena (su logo): foto del café en el triángulo de arriba y la ficha grabada en la arena de abajo; elegís café y en cuánto pasás, lo das vuelta arrastrando (o con el botón), la arena cae destapando el café y aparece 'SALE 14:08 · Retirás en Puerto Madero'; suma al carrito del kit con hora de retiro"
+  },
+  {
+   "slug": "rad-kaffee",
+   "nombre": "Rad Kaffee",
+   "url": "https://rad-kaffee.vercel.app",
+   "fecha": "2026-12-16",
+   "hero": {
+    "arquetipo": "video-o-loop",
+    "animado": true,
+    "botones": 1,
+    "detalle": "Fondo espresso con CAFÉ / banda de 3 fotos reales (shot, Victoria Arduino, latte art, pour) que se cortan de a una al ritmo del rayo con un destello crema / CON MOTOR + el rayo del logo en miel, la tipografía gigante pisa la banda; en el celu una sola foto",
+    "mascara_foto": "cuadros redondeados con degradé espresso arriba y abajo"
+   },
+   "familia": "impreso de la casa: su carta de PDF hecha web (tarjeta blanca con marco tostado, vasos planos con capas, cintas tostadas con flechitas)",
+   "navegacion": "cintas tostadas que cuelgan del borde superior (compu) + barra tipo app abajo (celu), las dos aparecen al pasar el hero; Tu vaso con contador",
+   "botones": "la cinta de su carta (rectángulo tostado con flechitas y borde irregular) + '+' redondo espresso",
+   "firma": "se sirve: el logo se llena de crema de abajo arriba en la intro, destella el rayo y la pantalla se vacía hacia abajo; las secciones suben como un nivel; en la guía cada capa cae con su chorro",
+   "tipografia": {
+    "titulos": "Big Shoulders Display 900",
+    "cuerpo": "Barlow",
+    "acento": "Barlow Condensed 600/700 (la Myriad condensada de su guía)"
+   },
+   "wow": "La guía de cafés servida: su guía dibujada (14 vasos planos: vaso, taza con asa, copa balón y take away) se juega; un vaso grande al centro se llena capa por capa con los colores y etiquetas reales (2 shots, gin, miel, whisky, leche…) con un chorro del color de cada capa; ficha de tamaño fijo colgada con receta, leche regular/vegetal o tamaño, precio y + al carrito; estante con los 14 vasos, flechas y deslizar"
   }
  ]
 }

@@ -2484,6 +2484,29 @@
     "acento": "Barlow Condensed 600/700 (la Myriad condensada de su guía)"
    },
    "wow": "La guía de cafés servida: su guía dibujada (14 vasos planos: vaso, taza con asa, copa balón y take away) se juega; un vaso grande al centro se llena capa por capa con los colores y etiquetas reales (2 shots, gin, miel, whisky, leche…) con un chorro del color de cada capa; ficha de tamaño fijo colgada con receta, leche regular/vegetal o tamaño, precio y + al carrito; estante con los 14 vasos, flechas y deslizar"
+  },
+  {
+   "slug": "monami-patisserie",
+   "nombre": "Monami Patisserie",
+   "url": "https://monami-patisserie.vercel.app",
+   "fecha": "2026-12-16",
+   "hero": {
+    "arquetipo": "placas-de-producto",
+    "animado": true,
+    "botones": 1,
+    "detalle": "Placas celestes de la casa (como sus posts) con foto de petit y banda de sabor: 3 en fila en la compu, 1 deslizable con puntitos en el celu; las fotos rotan entre 5 sabores. Título 'Veinte bocados, cinco sabores, muy Monami.'",
+    "mascara_foto": "placa rectangular celeste con banda hueso abajo"
+   },
+   "familia": "packaging de la casa: caja celeste, cinta chocolate, etiqueta colgante redonda con rama",
+   "navegacion": "Menú a la izquierda + etiqueta redonda 'Tu caja' con rama a la derecha; al bajar, barra celeste con wordmark centrado y píldora (ícono de caja de regalo + contador chocolate)",
+   "botones": "cinta chocolate con cola cortada en V + links subrayados en versalitas; '+' hueso con cruz frambuesa",
+   "firma": "la tapa: paneles celestes que se levantan y una cinta que se desata en la intro; la etiqueta vuela al contador del header",
+   "tipografia": {
+    "titulos": "Prata",
+    "cuerpo": "Jost",
+    "acento": "Great Vibes"
+   },
+   "wow": "Armá tu caja de 20: 5 petits Invierno 2026 ilustrados en SVG; cada toque en un sabor hace volar un petit al próximo lugar libre (que late), tocar un petit lo saca; caja de tamaño fijo con rótulo y etiqueta colgante 'x de 20'; Selección de la casa / Vaciar; CTA abre popup de día + franja con cupos y lleva a la seña del 50 % por Mercado Pago"
   }
  ]
 }

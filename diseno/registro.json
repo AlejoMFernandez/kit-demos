@@ -2439,8 +2439,8 @@
   },
   {
    "slug": "jisu",
-   "estado": "en curso",
-   "url": "",
+   "estado": "publicada",
+   "url": "https://jisu-cafe.vercel.app",
    "experimento": "completa",
    "hero": {
     "arquetipo": "patron-de-marca",

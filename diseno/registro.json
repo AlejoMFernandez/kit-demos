@@ -2690,6 +2690,33 @@
     "cuerpo": "Hanken Grotesk"
    },
    "formularios_en_pagina": 0
+  },
+  {
+   "slug": "mucho-cafe",
+   "nombre": "MUCHO ® Coffee & Kindness",
+   "url": "https://mucho-cafe.vercel.app",
+   "fecha": "2026-12-17",
+   "hero": {
+    "arquetipo": "la pared del local (arquitectura como forma plana)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "pared beige de microcemento a pantalla completa con su corte curvo iluminado por una tira LED; las fotos rotan dentro del corte; el perrito de línea de la marca sentado sobre la luz mira el logo MU/CHO vectorizado; los dos locales con estado en vivo",
+    "mascara_foto": "el corte curvo de la pared (clip-path con la curva)"
+   },
+   "familia": "pared beige plana con línea de luz cálida, ilustración de línea fina y fotos recortadas como canto rodado (la forma del cartel del local)",
+   "navegacion": "sello de piedra con el logo como botón de menú a pantalla completa + 'Tu MUCHO' arriba a la derecha; en desktop ancho, links que aparecen al pasar el hero",
+   "botones": "canto rodado irregular que se llena de luz ámbar desde la izquierda + link con subrayado que brilla",
+   "firma": "la luz que corre: una línea cálida se traza por un borde curvo y enciende lo que toca (intro, hero, títulos, vitrina, pie)",
+   "tipografia": {
+    "titulos": "Sofia Sans Extra Condensed",
+    "cuerpo": "Mulish"
+   },
+   "wow": "¿Cuánta hambre es MUCHO?: la palabra del logo grande y centrada se estira con el dedo o el mouse (MUCHO → MUUUUCHO); cada U nueva cambia el plan (antojo, merienda, desayuno, brunch), los platos aparecen como cantos rodados arriba de la palabra y una ficha fija suma el plan entero al carrito",
+   "fuentes": {
+    "titulos": "Sofia Sans Extra Condensed",
+    "cuerpo": "Mulish"
+   },
+   "formularios_en_pagina": 0
   }
  ]
 }

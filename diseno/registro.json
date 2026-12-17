@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
   "demos": [
     {
@@ -2601,6 +2601,40 @@
       },
       "wow": "¿A qué tenés ganas de que huela?: plato grande al centro con 8 aromas flotando en ronda (masa madre, queso llanero, café recién molido…); al tocar uno la palabra se inhala hacia el plato, entra el plato real girando con tres hilos de vapor y una ficha fija colgada del plato con '+' al carrito",
       "otras": "platos venezolanos que giran con el scroll; promos como tickets troquelados; tortas por encargo en carrusel de medallones + popup elegí torta y tamaño; mapa con dos sedes y estado en vivo; ES/EN"
+    },
+    {
+      "slug": "rodi-bar",
+      "nombre": "Rodi Bar",
+      "url": "https://rodi-bar-recoleta.vercel.app",
+      "fecha": "2026-12-17",
+      "hero": {
+        "arquetipo": "objeto-grafico-propio",
+        "animado": true,
+        "botones": 2,
+        "detalle": "Su cartel reconstruido: el cocinero del logo gigante en rojo detrás de la firma 'Rodi Bar' en crema, sobre bordó con los rombos del cartel; a los costados marcos de placa (doble línea crema + naranja, corchetes en las esquinas) con bife, tortilla y flan y su etiqueta de nombre/inglés/precio; el cocinero y los marcos se mueven apenas con el mouse",
+        "mascara_foto": "marco de placa con corchetes dobles"
+      },
+      "familia": "personaje de la marca en línea roja gigante + marcos de la placa del local con fotos y etiquetas (a lo Malcriada, sobre bordó)",
+      "navegacion": "celu: barra inferior tipo app (Carta · Pedir · Reservar · Llamar); desktop: la franja naranja del cartel como barra fija, con la firma que aparece al pegarse",
+      "botones": "etiqueta con los corchetes de la placa que se cierran al pasar el mouse + '+' redondo bordó",
+      "firma": "corchetes: las cuatro esquinas del cartel se cierran sobre cada foto y bloque (atado al scroll); intro del cocinero que se dibuja en rojo y la firma que se escribe, y los dos viajan al hero",
+      "tipografia": {
+        "titulos": "Libre Baskerville",
+        "cuerpo": "Source Serif 4",
+        "acento": "logo cursivo como imagen"
+      },
+      "wow": "¿Qué pido?: el cocinero grande en su círculo crema y 8 clásicos en la franja naranja; arrastrás o tocás un plato, vuela a su boca, lo prueba, '¡Muá!', y un globo de tamaño fijo con corchetes dice qué tal + nombre ES/EN + precio + '+'",
+      "fondo": "#7A1F24",
+      "piezas": "carta bilingüe ES/EN con buscador (164 platos, una sección por vez, índice + foto fija en desktop) · pedir/reservar · la esquina · mapa con pin rombo",
+      "secciones": [
+        "cartel",
+        "que-pido",
+        "carta",
+        "pedir-reservar",
+        "esquina",
+        "llegar"
+      ],
+      "formularios_en_pagina": []
     }
   ]
 }

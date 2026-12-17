@@ -2717,6 +2717,33 @@
     "cuerpo": "Mulish"
    },
    "formularios_en_pagina": 0
+  },
+  {
+   "slug": "demone-pizza",
+   "nombre": "Demone Pizza",
+   "url": "https://demone-pizza.vercel.app",
+   "fecha": "2026-12-17",
+   "hero": {
+    "arquetipo": "la pila es el menú (cajas de pizza apiladas como navegación)",
+    "animado": true,
+    "botones": 5,
+    "detalle": "rojo de afiche a pantalla completa, 'demone' gigante; la pila de cajas kraft con sello negro cae en la intro y cada caja es un link; la caja de arriba está abierta con la pizza real en perspectiva; en desktop dos fotos reales pegadas con cinta en la pared roja y el diablito como sticker",
+    "mascara_foto": "base de caja de pizza abierta en trapecio (clip-path) + polaroids con cinta"
+   },
+   "familia": "packaging apilado: cajas kraft con sello negro espaciado sobre rojo de afiche, damero y diablito vintage",
+   "navegacion": "barra fija que es una caja kraft con 'Tu caja (n)'; en el celu el menú se abre como la pila de cajas a pantalla completa",
+   "botones": "caja kraft con lomo y muesca (la negra para la acción principal) + '+' redondo rojo",
+   "firma": "peso: todo cae y se apila como las cajas (intro, menú, pasos de 'para llevar')",
+   "tipografia": {
+    "titulos": "Schibsted Grotesk 900",
+    "cuerpo": "Schibsted Grotesk + Oswald 600 (afiche)"
+   },
+   "wow": "La tirada del Demone: las 9 pizzas son un mazo de tarot en abanico; tocás o arrastrás una carta, vuela al centro, se da vuelta y muestra arcano, foto, lectura, ingredientes, precio y '+' al carrito (tamaño fijo)",
+   "fuentes": {
+    "titulos": "Schibsted Grotesk",
+    "cuerpo": "Schibsted Grotesk / Oswald"
+   },
+   "formularios_en_pagina": 0
   }
  ]
 }

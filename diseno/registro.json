@@ -2554,6 +2554,29 @@
    },
    "wow": "De café a bistró: la cápsula del isotipo gigante al centro; se arrastra la barra cobre de 7:00 a 00:00 y cambian la foto y una ficha fija con 3 platos de ese momento (desayuno, ejecutivo, merienda, bistró) con '+' al pedido; arranca en la hora real del local",
    "carta": "tarjeta crema con índice a la izquierda, subsecciones, hojas de alto fijo y foto en cápsula al costado (celu: pestañas + miniaturas redondas)"
+  },
+  {
+   "slug": "el-porta-cafe",
+   "nombre": "El Porta · Café de Especialidad",
+   "url": "https://el-porta-cafe.vercel.app",
+   "fecha": "2026-12-16",
+   "hero": {
+    "arquetipo": "ventana-al-local",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Toldo verde dibujado con festón y el logo; debajo la vidriera: tres vidrios con marco salvia (vitrina, puerta con mesitas menta, chipas) y el título como vinilo pegado al vidrio. Celu: toldo + un vidrio grande",
+    "mascara_foto": "vidrios con marco salvia"
+   },
+   "familia": "toldo y vidrieras del local + patrón de siluetas de café de su carta (crema, tinta verde, toldo, menta, mostaza)",
+   "navegacion": "sin barra en el hero; barra crema con borde que baja al pasar la primera pantalla, 'Tu pedido' con contador; links desde 1100 px; menú a pantalla completa verde con patrón",
+   "botones": "recuadro de borde 2 px como las cajas de su carta, se llena de verde desde abajo como una taza + link subrayado con flecha; '+' redondo en la carta",
+   "firma": "el toldo que sube: cada foto se descubre con un toldo de festón que se enrolla hacia arriba; la intro es el toldo que arma el logo y se enrolla hasta quedar como el toldo del hero",
+   "tipografia": {
+    "titulos": "Asap 800 itálica",
+    "cuerpo": "Inter Tight"
+   },
+   "wow": "Pasalo por el porta: portafiltro plano gigante sobre un vaso; tocás una de 12 bebidas, el porta da el golpe, cae el chorro y el vaso se llena capa por capa; Caliente 65° / Frío cambia taza por vaso con hielo; ficha fija con foto, receta, precio y Sumar",
+   "carta": "pestañas con hojas de alto fijo (Anterior / Siguiente), botón ES/EN, foto del plato al costado en compu y miniaturas en celu"
   }
  ]
 }

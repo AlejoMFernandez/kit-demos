@@ -2744,6 +2744,33 @@
     "cuerpo": "Schibsted Grotesk / Oswald"
    },
    "formularios_en_pagina": 0
+  },
+  {
+   "slug": "el-antojo",
+   "nombre": "El Antojo",
+   "url": "https://el-antojo.vercel.app",
+   "fecha": "2026-12-17",
+   "hero": {
+    "arquetipo": "diario-o-carta-impresa (tapa de diario)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "cabecera de diario con el logo, fecha de hoy y estado real; titular Anton 'Nadie pudo terminar la XL'; la napolitana XL con el sello rojo estampado; en desktop tres columnas de diario (bajada + botón-sello, foto, 'También en esta edición'); 100svh exacto en 5 pantallas",
+    "mascara_foto": "sin máscara: foto rectangular de diario con el sello ovalado pegado encima"
+   },
+   "familia": "impreso de la casa: diario popular (papel crema, tinta, doble filete, volantas rojas) + sello ovalado rojo y damero rojo/blanco del salón",
+   "navegacion": "sin barra en la tapa; cintillo negro de diario con secciones y 'Reservar' que aparece al pasar la tapa",
+   "botones": "botón-sello ovalado rojo con borde punteado interno + texto subrayado con flecha; '+' redondo del kit",
+   "firma": "sello: las cosas se estampan (escala + giro corto + onda de tinta): intro, sello del hero, botones",
+   "tipografia": {
+    "titulos": "Anton",
+    "cuerpo": "Source Serif 4 (texto de diario) + Archivo (UI); logo Archivo Black"
+   },
+   "wow": "Escribí un nombre, lo hacemos mila: milanesa grande sobre fuente con damero; escribís un texto o tocás una ficha, 'Freír' la dora con burbujas y el texto queda grabado en relieve sobre el empanado; la comanda de abajo se da vuelta (tamaño fijo) con 'Pedila para tu cumple' (reserva con 6 personas, cumple y texto cargados) y 'Sumala al pedido'",
+   "fuentes": {
+    "titulos": "Anton",
+    "cuerpo": "Source Serif 4 / Archivo"
+   },
+   "formularios_en_pagina": 0
   }
  ]
 }

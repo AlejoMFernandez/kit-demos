@@ -2663,6 +2663,33 @@
     "cuerpo": "Barlow"
    },
    "formularios_en_pagina": 0
+  },
+  {
+   "slug": "bicho-cafe",
+   "nombre": "Bicho · Café de Especialidad",
+   "url": "https://bicho-cafe-especialidad.vercel.app",
+   "fecha": "2026-12-17",
+   "hero": {
+    "arquetipo": "tipografico (nombre gigante, la taza es el punto de la i)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "'bicho' gigante vectorizado de Young Serif; el punto de la i es un latte en taza de terracota visto desde arriba que gira; un bichito propio camina por la línea de base dejando huellas y se sube a la h (salta y saluda al pasar); celu en dos renglones bi/cho; sello giratorio de nominados Top 100",
+    "mascara_foto": "círculo (la taza como punto de la i)"
+   },
+   "familia": "círculos de terracota sobre crema plano y salvia plano, con un bichito dibujado que camina",
+   "navegacion": "nombre solo + 'Menú' a pantalla completa con los 3 locales y su estado; en desktop ancho, links que aparecen al pasar el hero",
+   "botones": "caja redondeada de 'especiales' de su carta que se llena de terracota desde la izquierda",
+   "firma": "el bicho camina: rastro de huellitas punteadas (intro, debajo de cada título, en la escena del WOW)",
+   "tipografia": {
+    "titulos": "Young Serif",
+    "cuerpo": "Hanken Grotesk"
+   },
+   "wow": "Este bicho es un brunch: su combo Bicho brunch como oruga de 7 platos vistos desde arriba con la cabeza del bichito; camina sola, se arrastra con dedo o mouse, cada plato abre una ficha de tamaño fijo con chips para elegir y la foto cambia en el bicho; suma al carrito con las opciones",
+   "fuentes": {
+    "titulos": "Young Serif",
+    "cuerpo": "Hanken Grotesk"
+   },
+   "formularios_en_pagina": 0
   }
  ]
 }

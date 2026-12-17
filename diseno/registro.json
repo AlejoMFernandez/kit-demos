@@ -2530,6 +2530,30 @@
     "acento": "el logo script vectorizado de su carta"
    },
    "wow": "¿Qué mojás hoy?: la taza azul grande al centro y 8 piezas reales de su vitrina (roll de canela, cookies, pan de chocolate, croissant, danesa, crumble) que se arrastran o tocan; se mojan en el café con salpicadura y aparece la ficha de tamaño fijo colgada de la taza con nombre, precio ('A confirmar' hasta cargarlo) y + a la bandeja"
+  },
+  {
+   "slug": "debra-cafe",
+   "nombre": "Debra Café & Bistró",
+   "url": "https://debra-cafe.vercel.app",
+   "fecha": "2026-12-16",
+   "hero": {
+    "arquetipo": "logo-gigante-como-ventana",
+    "animado": true,
+    "botones": 2,
+    "detalle": "DEBRA vectorizado a pantalla, cada letra recorta un plato (café, avocado toast, pasta, salmón, chajá); la barra del Đ cruza la pantalla con 'Café desde las 7:00 · Bistró hasta las 00:00'. Celu: wordmark a todo el ancho con las dos horas debajo",
+    "mascara_foto": "las letras del wordmark"
+   },
+   "familia": "art déco de su carta: violeta plano, crema, cobre, cajas de títulos y fleco de líneas con curvas en U",
+   "navegacion": "sin barra en la portada; tira violeta que baja al pasarla con el isotipo cápsula + Reservar; links visibles desde 1100 px; menú a pantalla completa que se despliega desde arriba",
+   "botones": "la caja cobre doble de los títulos de su carta, que se llena de cobre desde abajo + link subrayado con flecha; '+' redondo en la carta",
+   "firma": "la barra cruzada: una línea cobre se traza de lado a lado y la intro abre la página en dos por esa línea; las letras de DEBRA suben desde la barra",
+   "tipografia": {
+    "titulos": "Smooch Sans",
+    "cuerpo": "Archivo",
+    "acento": "Montserrat espaciada (la de CAFE & BISTRO)"
+   },
+   "wow": "De café a bistró: la cápsula del isotipo gigante al centro; se arrastra la barra cobre de 7:00 a 00:00 y cambian la foto y una ficha fija con 3 platos de ese momento (desayuno, ejecutivo, merienda, bistró) con '+' al pedido; arranca en la hora real del local",
+   "carta": "tarjeta crema con índice a la izquierda, subsecciones, hojas de alto fijo y foto en cápsula al costado (celu: pestañas + miniaturas redondas)"
   }
  ]
 }

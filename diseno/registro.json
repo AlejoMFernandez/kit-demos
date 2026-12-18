@@ -2825,6 +2825,29 @@
     "footer"
    ],
    "formularios_en_pagina": 0
+  },
+  {
+   "slug": "kuarto-cafe",
+   "url": "https://kuarto-cafe.vercel.app/",
+   "estado": "publicada",
+   "hero": {
+    "arquetipo": "plano-del-local",
+    "animado": true,
+    "botones": 2,
+    "detalle": "El Nuevo Kuarto como plano de arquitectura: tres cuartos con fotos (el frente con el cartel, la barra roja, la vereda con mesa de mosaico), muros oliva que se dibujan, puerta con su arco, cotas a mano ('café de especialidad', 'y cosas ricas') y el título 'Nos mudamos. El café, igual.' en el rótulo del plano con estado en vivo. Celu: frente arriba, barra y vereda abajo, rótulo debajo",
+    "mascara_foto": "cuartos del plano (rectángulos entre muros)"
+   },
+   "navegacion": "la banda vertical terracota de su carta (KUARTO de abajo hacia arriba) fija a la izquierda en desktop, con Menú y Tu pedido en vertical; tira terracota arriba en el celu; menú a pantalla completa terracota",
+   "botones": "rótulo terracota con doble trazo a mano (el recuadro 'comunidad Kuarto' de su carta) + link 'cota de plano' que se estira; '+' redondo oliva con globito de cantidad",
+   "firma": "a mano: los muros del plano, las cotas y las anotaciones de su carta se dibujan; en el juego, las teselas del mosaico se levantan y aparece la foto",
+   "tipografia": {
+    "titulos": "Ubuntu 700 (la de su carta)",
+    "cuerpo": "Ubuntu",
+    "acento": "Patrick Hand (sus notas a mano)"
+   },
+   "wow": "Completá tu Kuarto: su mesa de mosaico grande y al centro partida en 4 cuartos (tu café, algo dulce, algo salado, ¼ kg de grano para casa); tocás o arrastrás un producto, las teselas del cuarto se levantan y aparece la foto; plato del centro de tamaño fijo con nombre, precio y Sumar; con los 4: '¡Kuarto completo!' y Sumar los 4 al carrito del kit (el grano con molienda)",
+   "familia": "impreso de la casa + plano: banda vertical de su carta (oliva/terracota), plano de obra con muros oliva sobre crema, mosaico blanco y negro de sus mesas",
+   "secciones": "hero plano · completá tu Kuarto (wow) · carta como sus dos hojas (para tomar / para acompañar, pestañas de alto fijo, caliente/frío) · café en grano por 250 g en bolsas con molienda · comunidad Kuarto (tarjeta de 4 cuartos + popup a WhatsApp) · ustedes (perros en galería separada + 3 reseñas 5/5) · cómo llegar (mapa del kit con pin del grano) · pie con la banda"
   }
  ]
 }

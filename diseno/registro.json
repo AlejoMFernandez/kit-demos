@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-23",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -2872,6 +2872,29 @@
    "wow": "El atelier de pastas: un paquete grande con la etiqueta ovalada de la casa (SOMA + manos + nombre + gramos + precio); se arrastra para pasar entre las 12 pastas del mostrador, en desktop la lista escrita a mano a cada lado con círculo sobre la elegida; se elige la salsa y 'Sumar al encargo' suma pasta + salsa al carrito del kit",
    "familia": "impreso de la casa: rosa de su carta, rojo SOMA a mano, etiqueta de paquete, afiches ilustrados propios",
    "secciones": "hero manos + plato · el atelier (wow) + para completar (lasagnas, salsas grandes, postres) · la trattoria (carta vidriera entre corchetes como su menú, 3 hojas, Cocina/Barra) · las noches (cartelera de sus afiches que se dan vuelta) · hecho a mano (mosaico + visor) · reservá tu mesa (amarillo yema, popup del kit) · lo que dicen (5 reseñas con 5/5) · cómo llegar (mapa del kit con pin de las manos) · pie bordó"
+  },
+  {
+   "slug": "krop-cafe",
+   "url": "https://krop-cafe.vercel.app/",
+   "estado": "publicada",
+   "hero": {
+    "arquetipo": "video-o-loop",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Fondo carbón con KROP gigante (Syncopate) a lo ancho y, encima, una ventana con la silueta de su vaso de barro donde pasan 10 tazas reales en stop motion cada 0,7 s con contador vertical 'Taza 03 / 10'; abajo 'Una taza. Dos barrios.' a la izquierda y las dos sedes con estado en vivo + botones a la derecha. Celu apilado: KROP, taza, frase, sedes, botones",
+    "mascara_foto": "silueta del vaso de barro de la casa (sale de su vajilla)"
+   },
+   "navegacion": "sin barra: una credencial negra colgada de un cordón arriba a la derecha que se balancea ('KROP · Menú') y abre el menú a pantalla completa carbón con círculo que se expande",
+   "botones": "botón grabado (píldora que se hunde con sombra interior como el logo grabado en la taza) + link con flecha que se estira; sin '+' (carrito apagado)",
+   "firma": "grabado: una punta de luz recorre y deja las letras grabadas en la arcilla (intro, títulos y cada cambio de socio); la arcilla de la intro se achica hasta la ventana de la taza",
+   "tipografia": {
+    "titulos": "Fira Sans Extra Condensed 900 itálica (sus placas CHIPÁ / TEAM SALADO)",
+    "cuerpo": "Onest",
+    "acento": "Syncopate 700 (el logo ancho)"
+   },
+   "wow": "God is a dog: credencial de socio de los perros del local (6 fotos reales); chapitas redondas con número a los lados (desktop zigzag, celu en fila), la credencial se graba al cambiar, se da vuelta con un toque y atrás aparece 'el pedido de la casa' con foto que salta a ese producto en la carta; se desliza para pasar de socio",
+   "familia": "carnet de club: carbón y arcilla planos, campos de credencial, chapitas, muro de stickers de su vidriera",
+   "secciones": "hero taza en loop · la carta de vuelta en línea (vidriera con índice grande en itálica, selector de sede y tarjeta QR por sede; celu fila deslizable) · God is a dog (wow, arcilla) · los dos KROP (dos credenciales de sede con horarios y estado) · el club (muro de stickers con borde blanco y visor) · cómo llegar (mapa del kit con pin K, cambia de sede) · pie con KROP gigante"
   }
  ]
 }

@@ -2895,6 +2895,28 @@
    "wow": "God is a dog: credencial de socio de los perros del local (6 fotos reales); chapitas redondas con número a los lados (desktop zigzag, celu en fila), la credencial se graba al cambiar, se da vuelta con un toque y atrás aparece 'el pedido de la casa' con foto que salta a ese producto en la carta; se desliza para pasar de socio",
    "familia": "carnet de club: carbón y arcilla planos, campos de credencial, chapitas, muro de stickers de su vidriera",
    "secciones": "hero taza en loop · la carta de vuelta en línea (vidriera con índice grande en itálica, selector de sede y tarjeta QR por sede; celu fila deslizable) · God is a dog (wow, arcilla) · los dos KROP (dos credenciales de sede con horarios y estado) · el club (muro de stickers con borde blanco y visor) · cómo llegar (mapa del kit con pin K, cambia de sede) · pie con KROP gigante"
+  },
+  {
+   "slug": "paf-pastas-a-mano",
+   "url": "https://paf-pastas-a-mano.vercel.app/",
+   "estado": "publicada",
+   "hero": {
+    "arquetipo": "video-o-loop",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Stop-motion del amasado (estirar, rellenar, doblar, cerrar y 6 pastas terminadas) dentro de un raviolón con borde de carretilla y costura punteada, con la carretilla de bronce en la esquina; 'Pastas hechas / a la vista.' partido a los dos lados en desktop, 'vista.' sobre una banda yema dentada; rótulo negro con el paso; pie con bajada, ticket y estado en vivo. Celu apilado en 2 renglones",
+    "mascara_foto": "borde dentado de la carretilla (el corte del raviolón)"
+   },
+   "navegacion": "nombre solo (monograma PAF con palote) + ticket 'Tu encargo'; barra que se esconde al bajar y vuelve al subir; links con subrayado en zigzag desde 1180 px; menú a pantalla completa como lámina cortada en tiras yema y tinta",
+   "botones": "ticket con bordes de carretilla y costura punteada + link con subrayado en zigzag; '+' redondo negro",
+   "firma": "el corte de la carretilla: la intro dibuja el monograma, la rueda cruza y la pantalla se abre en dos por el zigzag; fotos y bloques entran barridos por un borde dentado",
+   "tipografia": {
+    "titulos": "Big Shoulders Display 800 (las letras altas del monograma)",
+    "cuerpo": "Jost (el 'PASTAS A MANO' geométrico)"
+   },
+   "wow": "Pasala por la carretilla: lámina yema 3x3 con los rellenos marcados; se arrastra la carretilla (o se toca un cuadrado), corta en zigzag y salta la pasta; ficha de tamaño fijo sobre la lámina con relleno, precio, ‹ › y + al encargo del kit; con las 9 cortadas queda el mostrador",
+   "familia": "taller de pasta: yema, tinta de calamar y harina planas, borde de carretilla, laminado bicolor",
+   "secciones": "hero raviolón stop-motion · pasala por la carretilla (wow) · No fabricamos. Hacemos pastas. (tira de laminado con 6 fotos de la gran mesa, fondo tinta) · el mostrador (carta vidriera con índice, una sección por vez, foto dentada al costado) · encargá y pasá a buscar (banda yema dentada) · almorzá en la esquina (menú de mesa + reservas + mosaico) · 6 reseñas 5/5 en tickets dentados · cómo llegar (mapa del kit con pin del monograma) · pie tinta"
   }
  ]
 }

@@ -2929,6 +2929,28 @@
    "familia": "cartel de electricidad: azul pleno, línea desplazada del cartel, cable y ficha amarilla",
    "firma": "prender: todo pasa de apagado a encendido, seco, con parpadeo de tubo",
    "wow": "La casa que se prende: seis ambientes a oscuras, tocás uno, se enciende y arma la lista de materiales"
+  },
+  {
+   "slug": "hojaldre-recoleta",
+   "url": "https://hojaldre-recoleta.vercel.app/",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "logo-en-capas (el logo apilado, una sílaba por capa de foto)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "HO / JAL / DRE gigantes en papel, cada sílaba sobre una franja de foto a todo el ancho; entre franjas, cintas de masa onduladas con la frase y la dirección; las fotos se deslizan de costado de a una, alternando el lado",
+    "mascara_foto": "franjas con cintas onduladas"
+   },
+   "navegacion": "sin barra en el hero; al pasarlo baja una tira de masa con borde ondulado; menú del celu en capas que entran de los dos lados",
+   "botones": "tira de masa con borde ondulado (su placa de horarios) que se mueve al pasar o tocar; '+' redondo petróleo",
+   "firma": "capas que se deslizan de costado: la intro apila la masa y las tiras corren a los lados; secciones, menú y cambios de carta entran lateral",
+   "tipografia": {
+    "titulos": "Bebas Neue (la condensada de sus posters)",
+    "cuerpo": "Archivo Narrow (la de su carta)"
+   },
+   "wow": "Abrilo: el sándwich 360 dibujado con el trazo de los grabados de su carta se abre capa por capa con cada ingrediente rotulado; tres versiones (Parma, Benny, Terra), foto real, precio y '+' al pedido; alto fijo",
+   "familia": "capas onduladas: petróleo, papel y masa, fotos en franjas",
+   "secciones": "hero en capas · abrilo (wow) · hoy en la vitrina (fila deslizable) · la carta (índice, una sección por vez) · el mediodía pide Hojaldre (viandas con filtro vegetariano) · quedate un rato (mosaico + visor) · encargos (CTA + popup) · cómo llegar (mapa del kit con pin de la H) · pie petróleo"
   }
  ]
 }

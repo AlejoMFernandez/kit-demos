@@ -2921,14 +2921,28 @@
   {
    "slug": "greco-electricidad",
    "nombre": "Greco Materiales Eléctricos",
-   "estado": "en curso",
+   "url": "https://greco-electricidad.vercel.app/",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "escena-interactiva",
-    "detalle": "GRECO gigante; la O es un tomacorriente argentino y la barra del cartel es un cable amarillo con ficha que se enchufa"
+    "detalle": "GRECO gigante; la O es un tomacorriente argentino y la barra del cartel es un cable amarillo con ficha que se enchufa",
+    "animado": true,
+    "botones": 2
    },
+   "navegacion": "sin barra en la portada; barra blanca con filo amarillo que baja al pasarla, con 'Mi lista' y contador; links desde 1100 px; menú azul a pantalla completa",
+   "botones": "rectos con la línea desplazada del cartel + link subrayado grueso; '+' redondo azul que se abre en amarillo",
    "familia": "cartel de electricidad: azul pleno, línea desplazada del cartel, cable y ficha amarilla",
    "firma": "prender: todo pasa de apagado a encendido, seco, con parpadeo de tubo",
-   "wow": "La casa que se prende: seis ambientes a oscuras, tocás uno, se enciende y arma la lista de materiales"
+   "tipografia": {
+    "titulos": "Red Hat Display 900",
+    "cuerpo": "Red Hat Text"
+   },
+   "wow": "La casa que se prende: seis ambientes a oscuras, tocás uno, se enciende y arma la lista de materiales",
+   "fuentes": {
+    "titulos": "Red Hat Display",
+    "cuerpo": "Red Hat Text"
+   },
+   "secciones": "portada · la casa que se prende · armá tu lista (rubros como teclas de luz con foto, buscador, 36 dibujos propios) · la lista en un papel (depósito) · el mostrador y 7 reseñas · estacioná y cargá · mapa y horarios · pie azul"
   },
   {
    "slug": "hojaldre-recoleta",

@@ -2917,6 +2917,18 @@
    "wow": "Pasala por la carretilla: lámina yema 3x3 con los rellenos marcados; se arrastra la carretilla (o se toca un cuadrado), corta en zigzag y salta la pasta; ficha de tamaño fijo sobre la lámina con relleno, precio, ‹ › y + al encargo del kit; con las 9 cortadas queda el mostrador",
    "familia": "taller de pasta: yema, tinta de calamar y harina planas, borde de carretilla, laminado bicolor",
    "secciones": "hero raviolón stop-motion · pasala por la carretilla (wow) · No fabricamos. Hacemos pastas. (tira de laminado con 6 fotos de la gran mesa, fondo tinta) · el mostrador (carta vidriera con índice, una sección por vez, foto dentada al costado) · encargá y pasá a buscar (banda yema dentada) · almorzá en la esquina (menú de mesa + reservas + mosaico) · 6 reseñas 5/5 en tickets dentados · cómo llegar (mapa del kit con pin del monograma) · pie tinta"
+  },
+  {
+   "slug": "greco-electricidad",
+   "nombre": "Greco Materiales Eléctricos",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "escena-interactiva",
+    "detalle": "GRECO gigante; la O es un tomacorriente argentino y la barra del cartel es un cable amarillo con ficha que se enchufa"
+   },
+   "familia": "cartel de electricidad: azul pleno, línea desplazada del cartel, cable y ficha amarilla",
+   "firma": "prender: todo pasa de apagado a encendido, seco, con parpadeo de tubo",
+   "wow": "La casa que se prende: seis ambientes a oscuras, tocás uno, se enciende y arma la lista de materiales"
   }
  ]
 }

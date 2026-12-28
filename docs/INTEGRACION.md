@@ -564,3 +564,17 @@ Nunca dibujar un pin encima de un iframe de Google: se queda quieto y deja de ma
   en el celu un dedo sigue scrolleando la página y con dos se mueve el mapa. Botón "volver al local".
 - Varias sedes: `el.__kitMapa.irA({ lat, lng, nombre, direccion, destino })` (o el evento `kit:mapa`, que trae la API).
 - Si Leaflet no carga, cae al iframe de Google con su propio marcador (sin nada encima).
+
+
+## Carta en dos idiomas (kit 1.26)
+
+```json
+"carta": { "idiomas": ["es", "en"],
+  "campos": [{ "id": "nombreEn", "label": "Nombre en inglés" }, { "id": "descripcionEn", "label": "Descripción en inglés", "tipo": "textarea" }],
+  "traducciones": { "en": { "categorias": { "entradas": "Starters" }, "variantes": { "porcion": "Single" } } } }
+```
+
+- Cada producto lleva `nombreEn` y `descripcionEn`; el dueño los edita en el panel (usa los `campos` propios). Sin traducción, se ve el idioma base.
+- `/carta/` muestra Español / English, recuerda la elección y `?lang=en` abre directo en inglés (sirve para un QR aparte).
+- En la web: `import { traducirCarta } from './kit/core/idiomas.js'` y `traducirCarta(config, cats, prods, 'en')`.
+- Producción: los campos van en `productos.extra` (`supabase/migracion-campos.sql`).

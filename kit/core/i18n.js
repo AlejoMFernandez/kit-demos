@@ -324,6 +324,15 @@ const DICT = {
 let lang = 'es';
 let overrides = {};
 
+// Carta del QR en inglés (kit 1.26): solo los textos que ve quien mira la carta; el resto sigue en el idioma del negocio.
+const CARTA_EN = {
+  carta: 'Menu', menuSecciones: 'Menu sections', buscarCarta: 'Search the menu', borrarBusqueda: 'Clear search', escribinos: 'Message us', verWeb: 'Visit the website',
+  abiertoCierra: 'Open · closes at {h}', cerradoAbre: 'Closed · opens at {h}', cerradoAhora: 'Closed now', desdePrecio: 'from {precio}', aConfirmar: 'To be confirmed',
+  sinPrecio: 'Ask us', noDisponible: 'Not available today', siguienteSeccion: 'Next: {cat}', nResultado1: '1 result', nResultados: '{n} results', sinResultados: 'Nothing on the menu for “{q}”.',
+};
+let enCarta = false;
+export function setCartaEnIngles(on) { enCarta = !!on; }
+
 export function setLang(l, extra = {}) {
   lang = DICT[l] ? l : (String(l).startsWith('pt') ? 'pt-BR' : 'es');
   overrides = extra || {};
@@ -331,7 +340,7 @@ export function setLang(l, extra = {}) {
 export const getLang = () => lang;
 
 export function t(key, vars) {
-  let s = overrides[key] ?? DICT[lang][key] ?? DICT.es[key] ?? key;
+  let s = (enCarta ? CARTA_EN[key] : undefined) ?? overrides[key] ?? DICT[lang][key] ?? DICT.es[key] ?? key;
   if (vars && typeof s === 'string') s = s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
   return s;
 }

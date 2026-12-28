@@ -3197,6 +3197,7 @@
         "cuerpo": "IBM Plex Sans Condensed (la de su carta)"
       },
       "wow": "Revolvé el cajón: cajón gigante de punta a punta con ojos, se arrastran los discos (platos y noches con afiche); se abre el sobre, el plato sale girando como vinilo y la contratapa lista los ingredientes como temas"
-    }
-  ]
+    },
+  {"slug": "fraga-bodegon", "nombre": "Fraga Bodegón", "estado": "en curso", "hero": {"arquetipo": "mancha-ventana (la salpicadura es la ventana a la comida)", "animado": true, "botones": 2, "detalle": "'Mantel blanco. / Suerte.' gigante en rojo sobre el mantel plano; cae una gota y la salpicadura se llena con el plato; la mancha cambia de plato sola", "mascara_foto": "salpicadura con gotas"}, "familia": "mantel blanco plano con manchas de comida (tuco, yema, malbec, migas, cacao) y rojo del logo", "navegacion": "sin barra en el hero; dobladillo blanco con puntada roja que baja al pasarlo, con Reservar fijo; menú a pantalla completa rojo", "botones": "bloque rojo recto + link con puntada de bordado", "firma": "cae y marca: gota, golpe seco y huella que queda", "tipografia": {"titulos": "Archivo condensada 800 (la más cercana a la Trade Gothic de su carta)", "cuerpo": "Libre Franklin"}, "wow": "El mantel no miente: comés un plato por vez y cada uno deja su mancha en el mantel; al final, 'Así se ve una buena noche'. Además 'Sale así / Vuelve así': el mismo plato lleno y vacío con un corte que se arrastra"}
+ ]
 }

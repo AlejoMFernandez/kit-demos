@@ -8,11 +8,13 @@
 //     initMenu({ config: '../cliente.json', sitio: '../' });
 //   </script>
 //
+// Más de un idioma (kit 1.26, core/idiomas.js): botones Español / English; ?lang=en abre directo en inglés.
 // URL: ?sede=<id> (cadenas: muestra esa sede y su horario) · #<id de sección> abre esa sección.
 // cliente.json → "cartaQR": { "pedir": true } suma el botón Agregar y el carrito (si el módulo carrito está activo).
 import { cargarConfig, crearContexto } from '../kit.js';
 import { esc, $, $$, debounce } from '../core/util.js';
-import { t } from '../core/i18n.js';
+import { t, setCartaEnIngles } from '../core/i18n.js';
+import { idiomasCarta, nombreIdioma, traducirCarta } from '../core/idiomas.js';
 import { tieneVariantes, precioDesde } from '../core/variantes.js';
 import { filtrarCarta, soloCarta } from '../core/temporadas.js';
 import { sucursalPorId, sucursales, preciosPorSucursal, conPreciosSede } from '../core/sucursales.js';
@@ -50,8 +52,15 @@ export async function initMenu(opts = {}) {
     const base = store.getProductos.bind(store);
     store.getProductos = async (...a) => conPreciosSede(await base(...a), sedeP);
   }
+  const IDS = idiomasCarta(config), LKEY = `kit:${config.id}:lang`;
+  let idioma = null;
+  if (IDS) {
+    let g = ''; try { g = localStorage.getItem(LKEY) || ''; } catch (_) { /* sin storage */ }
+    idioma = [params.get('lang'), g].find(x => IDS.includes(x)) || IDS[0];
+    setCartaEnIngles(idioma === 'en');
+  }
   const horarios = sede ? sede.horarios : config.horarios;
-  document.documentElement.lang = ctx.lang;
+  document.documentElement.lang = idioma || ctx.lang;
   document.documentElement.classList.add('kit-on', `kit-${store.modo}`);
   document.title = `${t('carta')} · ${config.nombre}${sede ? ` · ${sede.nombre}` : ''}`;
   const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.content = config.marca?.colores?.fondo || '#fff';
@@ -70,6 +79,7 @@ export async function initMenu(opts = {}) {
       </a>
       ${sede ? `<p class="kmn-sede">${esc(sede.nombre)}${sede.direccion ? ` · ${esc(sede.direccion)}` : ''}</p>` : ''}
       <p class="kmn-estado" data-estado hidden></p>
+      ${IDS ? `<div class="kmn-idiomas" role="group" aria-label="Idioma / Language">${IDS.map(l => `<button type="button" lang="${esc(l)}" data-idioma="${esc(l)}" aria-pressed="${l === idioma}">${esc(nombreIdioma(l))}</button>`).join('')}</div>` : ''}
     </header>
     <div class="kmn-bar">
       <div class="kmn-bar__in">
@@ -185,6 +195,10 @@ export async function initMenu(opts = {}) {
   }
 
   root.addEventListener('click', (e) => {
+    // cambiar de idioma recarga la página ya traducida, en la misma sección
+    const li = e.target.closest('[data-idioma]');
+    if (li) { if (li.dataset.idioma === idioma) return; try { localStorage.setItem(LKEY, li.dataset.idioma); } catch (_) { /* sin storage */ }
+      const u = new URL(location.href); u.searchParams.set('lang', li.dataset.idioma); u.hash = actual || ''; location.replace(u.href); return; }
     const c = e.target.closest('[data-cat]'); if (c) { irA(c.dataset.cat); return; }
     if (e.target.closest('[data-lupa]')) { root.classList.add('buscando'); input.focus(); return; }
     if (e.target.closest('[data-cerrar-busqueda]')) { q = ''; input.value = ''; root.classList.remove('buscando'); render(); }
@@ -214,6 +228,7 @@ export async function initMenu(opts = {}) {
       const [c, p, tmp] = await Promise.all([store.getCategorias(), store.getProductos(), store.getTemporada ? store.getTemporada() : null]);
       ({ cats, prods } = filtrarCarta(c, p, tmp));
       ({ cats, prods } = soloCarta(cats, prods));   // la tienda online no va en la carta del QR
+      if (IDS) ({ cats, prods } = traducirCarta(config, cats, prods, idioma));
       root.removeAttribute('aria-busy');
       render();
     } catch (err) { console.error('[kit] carta', err); main.innerHTML = `<p class="kit-error">${esc(t('error'))}</p>`; }

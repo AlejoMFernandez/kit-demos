@@ -38,7 +38,7 @@ import { initCanchas } from './modules/canchas.js';
 import { tieneEventos, aplicarEventos, proximos } from './core/eventos.js';
 import { sucursales, preciosPorSucursal, precioEnSede, conPreciosSede } from './core/sucursales.js';
 
-export const VERSION = '1.25.0';
+export const VERSION = '1.26.0';
 
 export { stockDe };
 

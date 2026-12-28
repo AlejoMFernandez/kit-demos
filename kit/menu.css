@@ -102,3 +102,8 @@ html:has(.kit-fab) .kmn-pie { padding-bottom: max(96px, env(safe-area-inset-bott
   .kit-menu .kmn-logo, .kit-menu .kmn-sede, .kit-menu .kmn-estado, .kit-menu .kmn-bar__in { opacity: 1; animation: none !important; }
   .kmn-sec.is-in .kmn-item, .kmn-sec.is-in .kmn-sec__h, .kmn-estado.is-abierto i { animation: none; }
 }
+
+/* idiomas de la carta (kit 1.26) */
+.kmn-idiomas { display: inline-flex; gap: 4px; }
+.kmn-idiomas button { min-height: 44px; padding: 0 18px; border: 0; border-radius: var(--kit-radius-btn); font: 700 .95rem/1 var(--kit-font-body); background: color-mix(in srgb, var(--kit-text) 8%, var(--kit-bg)); color: var(--kit-text); cursor: pointer; }
+.kmn-idiomas button[aria-pressed="true"] { background: var(--kit-primary); color: var(--kit-on-primary); }

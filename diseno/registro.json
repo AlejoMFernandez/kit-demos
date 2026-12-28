@@ -3182,7 +3182,6 @@
   {
    "slug": "dieztreinta",
    "nombre": "Dieztreinta",
-   "estado": "en curso",
    "hero": {
     "arquetipo": "mascota-en-marcha (el cajón del logo corre en el lugar, el título pasa por detrás)",
     "animado": true,
@@ -3196,7 +3195,19 @@
     "titulos": "Archivo 900 expandida (como su placa DICIEMBRE)",
     "cuerpo": "IBM Plex Sans Condensed (la de su carta)"
    },
-   "wow": "Revolvé el cajón: cajón gigante de punta a punta con ojos, se arrastran los discos (platos y noches con afiche); se abre el sobre, el plato sale girando como vinilo y la contratapa lista los ingredientes como temas"
+   "wow": "Revolvé el cajón: cajón gigante de punta a punta con ojos, se arrastran los discos (platos y noches con afiche); se abre el sobre, el plato sale girando como vinilo y la contratapa lista los ingredientes como temas",
+   "url": "https://dieztreinta.vercel.app",
+   "fecha": "2026-12-28",
+   "secciones": [
+    "hero",
+    "cajón (wow)",
+    "carta como contratapa a 3 columnas",
+    "vinos",
+    "pared de afiches",
+    "garaje",
+    "cómo llegar"
+   ],
+   "nota": "Reservas en su Meitre, sin carrito. Las noches con afiche se cargan desde el panel y entran solas al cajón."
   },
   {
    "slug": "fraga-bodegon",

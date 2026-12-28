@@ -3261,6 +3261,24 @@
     "cuerpo": "Cabin"
    },
    "wow": "¿Qué calco le pegás?: 16 ingredientes dibujados como calcos; hasta tres, vuelan a la pizza y se despegan; el pizzero dice cuál pizza real de la carta es, con precio y extras; ficha de tamaño fijo y '+' al carrito"
+  },
+  {
+   "slug": "w-bar-de-tapas",
+   "nombre": "W · Bar de Tapas y Vinos",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "objeto-grafico-propio (la venda de la cata a ciegas)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La venda dorada sale de los ojos del sommelier (foto de su placa), crece en perspectiva y cruza la pantalla con 'Probá sin mirar.' encima, por detrás de la mano con la copa; la intro es la misma venda tapando toda la pantalla"
+   },
+   "familia": "negro cava, oro pleno y rojo neón: la venda como cinta y los listones de la W",
+   "firma": "la venda: una banda de oro se corre de costado y descubre lo que hay debajo",
+   "wow": "La cata a ciegas: botella gigante con la etiqueta tapada por tres vendas (vista, nariz, boca); cada toque arranca una, la pantalla toma el color del vino y aparece un vino real con su tapa (16 finales)",
+   "tipografia": {
+    "titulos": "Girassol (las cuñas de la W)",
+    "cuerpo": "Albert Sans"
+   }
   }
  ]
 }

@@ -3233,27 +3233,6 @@
    "wow": "El mantel no miente: comés un plato por vez y cada uno deja su mancha en el mantel; al final, 'Así se ve una buena noche'. Además 'Sale así / Vuelve así': el mismo plato lleno y vacío con un corte que se arrastra"
   },
   {
-   "slug": "agape-cafe-vermut",
-   "nombre": "Ágape Café y Vermut",
-   "estado": "en curso",
-   "fecha": "2026-12-28",
-   "hero": {
-    "arquetipo": "el-wow-es-el-hero (el brindis del mural)",
-    "animado": true,
-    "botones": 2,
-    "detalle": "Las dos manos pintadas del mural del local, recortadas, a todo el ancho; brindan y la web pasa de café (pared marfil) a vermut (pared ámbar)"
-   },
-   "familia": "mural pintado del local sobre pared plana: marfil de día, ámbar de noche, verde del logo",
-   "navegacion": "dos mitades (Menú / Talleres) que al bajar se juntan en el centro como un brindis",
-   "botones": "bloque recto con la sombra corrida del logo + link subrayado",
-   "firma": "el choque: todo entra de a dos, uno por lado, se toca y rebota",
-   "tipografia": {
-    "titulos": "Hammersmith One (la de su carta)",
-    "cuerpo": "Figtree"
-   },
-   "wow": "Fulano, Mengano y vos: la tercera etiqueta de vermut con tu nombre y lo que se ve en tu espejo; de ahí al taller"
-  },
-  {
    "slug": "callaci-pizza",
    "nombre": "Callaci Pizza",
    "estado": "lista, falta deploy",
@@ -3358,6 +3337,40 @@
     "cuerpo": "DM Mono"
    },
    "wow": "Nueve cosas, un plato: nueve cuencos reales se cierran en el centro y se vuelven el plato terminado; se arrastra o se toca"
+  },
+  {
+   "slug": "agape-cafe-vermut",
+   "nombre": "Ágape Café y Vermut",
+   "estado": "publicada",
+   "fecha": "2026-12-28",
+   "hero": {
+    "arquetipo": "el-wow-es-el-hero (el brindis del mural)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Las dos manos pintadas del mural del local, recortadas, a todo el ancho; brindan y la web pasa de café (pared marfil) a vermut (pared ámbar)"
+   },
+   "familia": "mural pintado del local sobre pared plana: marfil de día, ámbar de noche, verde del logo",
+   "navegacion": "dos mitades (Menú / Talleres) que al bajar se juntan en el centro como un brindis",
+   "botones": "bloque recto con la sombra corrida del logo + link subrayado",
+   "firma": "el choque: todo entra de a dos, uno por lado, se toca y rebota",
+   "tipografia": {
+    "titulos": "Hammersmith One (la de su carta)",
+    "cuerpo": "Figtree"
+   },
+   "wow": "Fulano, Mengano y vos: la tercera etiqueta de vermut con tu nombre y lo que se ve en tu espejo; de ahí al taller",
+   "url": "https://agape-cafe-vermut.vercel.app/",
+   "secciones": [
+    "portada: el brindis",
+    "la mesa larga (talleres con sillas)",
+    "la carta (mañana / tarde)",
+    "Fulano, Mengano y vos (wow)",
+    "una pared, dos luces",
+    "dónde estamos"
+   ],
+   "fuentes": {
+    "titulos": "Hammersmith One",
+    "cuerpo": "Figtree"
+   }
   }
  ]
 }

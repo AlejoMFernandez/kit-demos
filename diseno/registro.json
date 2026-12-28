@@ -3062,7 +3062,7 @@
   {
    "slug": "the-slow-kale",
    "nombre": "The Slow Kale (TSK)",
-   "estado": "en curso",
+   "estado": "publicada",
    "fecha": "2026-12-27",
    "hero": {
     "arquetipo": "tríptico de campaña (EAT WELL. / MOVE. / REPEAT.)",
@@ -3079,7 +3079,8 @@
     "cuerpo": "Figtree + Cardo itálica",
     "acento": "títulos de su carta vectorizados"
    },
-   "wow": "Armá tu plato: bowl negro visto desde arriba en 4 o 6 porciones que se llena con 37 ingredientes con foto; tocás o arrastrás, la pantalla cambia de color por paso, el caracol da la vuelta al borde y el aderezo se sirve encima; precio en vivo y al carrito"
+   "wow": "Armá tu plato: bowl negro visto desde arriba en 4 o 6 porciones que se llena con 37 ingredientes con foto; tocás o arrastrás, la pantalla cambia de color por paso, el caracol da la vuelta al borde y el aderezo se sirve encima; precio en vivo y al carrito",
+   "url": "https://the-slow-kale.vercel.app"
   },
   {
    "slug": "cafe-nunez",

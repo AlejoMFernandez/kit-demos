@@ -2965,6 +2965,26 @@
    "wow": "Abrilo: el sándwich 360 dibujado con el trazo de los grabados de su carta se abre capa por capa con cada ingrediente rotulado; tres versiones (Parma, Benny, Terra), foto real, precio y '+' al pedido; alto fijo",
    "familia": "capas onduladas: petróleo, papel y masa, fotos en franjas",
    "secciones": "hero en capas · abrilo (wow) · hoy en la vitrina (fila deslizable) · la carta (índice, una sección por vez) · el mediodía pide Hojaldre (viandas con filtro vegetariano) · quedate un rato (mosaico + visor) · encargos (CTA + popup) · cómo llegar (mapa del kit con pin de la H) · pie petróleo"
+  },
+  {
+   "slug": "rustica-pasteleria",
+   "nombre": "Rústica · La Pastelería",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "afiche-cambiante (tipografía gigante + un producto y un color por vez)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "'tortaholik' gigante (su chiste de Instagram) con una porción recortada enorme encima; cada torta trae su color, que entra como mancha que crece; la intro corta esa misma porción"
+   },
+   "navegacion": "sin barra: el ícono del menú es una torta de tres pisos + 'Tu caja' a la derecha; menú a pantalla completa",
+   "botones": "mancha amarilla de borde irregular que cambia de forma",
+   "firma": "la mancha que crece: color, secciones y menú entran como una mancha de glaseado",
+   "familia": "packaging de la casa: lila, rosa y cereza planos con sus manchas orgánicas y tortas recortadas gigantes",
+   "tipografia": {
+    "titulos": "Chonburi",
+    "cuerpo": "Prompt (la de su carta)"
+   },
+   "wow": "No elijas una sola: torta de tres pisos hecha con fotos reales; cada piso se desliza y cambia de torta, suma el precio por porción y con tres iguales se encarga entera"
   }
  ]
 }

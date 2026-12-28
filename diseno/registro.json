@@ -3299,8 +3299,8 @@
    "wow": "La cava arma la tabla: ocho piezas colgadas de la cava, ocho pétalos de la flor del logo; cada pieza que descolgás cae como feta real en su pétalo, con precio al centro, y la flor completa es la degustación"
   },
   {
-   "slug": "sunday-coffee",
-   "estado": "en curso",
+   "slug": "sunday-coffee-brunch",
+   "estado": "publicada",
    "nombre": "Sunday Coffee & Brunch",
    "fecha": "2026-12-28",
    "hero": {
@@ -3317,7 +3317,9 @@
     "titulos": "Inter 700 muy apretada (la del logo)",
     "cuerpo": "Inter"
    },
-   "wow": "El rodillo que siempre cae en domingo: elegís tu día, la palabra gira y te toca un domingo con plato, precio por sede y '+'"
+   "wow": "El rodillo que siempre cae en domingo: elegís tu día, la palabra gira y te toca un domingo con plato, precio por sede y '+'",
+   "url": "https://sunday-coffee-brunch.vercel.app/",
+   "secciones": "hero rodillo (wow) · café en grano (tres bolsas grandes + molienda) · la carta (índice, una sección por vez, ficha fija; celu de a 8 con ficha abajo) · Stayday: cinco tiras tragamonedas que giran fotos + visor · Everyday: mapa del kit con pin logo y dos sedes · pie con logo gigante"
   },
   {
    "slug": "lardo-y-rosemary",

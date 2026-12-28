@@ -259,6 +259,8 @@ Para catas, pop-ups o shows que cambian seguido (primer uso: El Pastificio de Pa
 - En la web: `kit.eventos.proximos()` / `kit.eventos.lista()` y el evento `kit:eventos` (`detail.proximos`) para dibujar la agenda con el diseño de la demo; `kit.reservas.turnos(fecha, 1)` da los lugares libres y `kit.reservas.abrir({ fecha, hora, personas })` abre la inscripción con el evento ya elegido.
 - Producción: `crear_reserva` valida el cupo contra la config del negocio; antes de un cliente real, verificar que lea `config.eventos` (hoy valida con `reservas.servicios`).
 
+- **Afiche (kit 1.25)**: cada evento puede llevar `"foto"` (el afiche). En el panel se sube desde el mismo formulario y la web lo recibe en `ev.foto` (`kit.asset(ev.foto)`). Sin el módulo `reservas` el panel no pide cupo ni inscripción.
+
 ## Gift cards (1.4)
 
 ```json

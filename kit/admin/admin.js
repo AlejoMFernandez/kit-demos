@@ -320,10 +320,11 @@ export async function initAdmin(opts = {}) {
 
   function editarEvento(ev, tipos) {
     const e0 = ev || { tipo: tipos[0].id, nombre: '', fecha: '', hora: '21:00', cupo: 20, precio: null, descripcion: '', reserva: true };
+    let afiche = e0.foto || '';                              // afiche del evento (kit 1.25)
     const f = h(`<form class="kit-root kad-form" novalidate>
       <div class="kit-field-row">
         <label class="kit-field"><span>${esc(t('eventoTipo'))}</span><select name="tipo">${tipos.map(x => `<option value="${esc(x.id)}" ${x.id === e0.tipo ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select></label>
-        <label class="kit-field"><span>${esc(t('eventoCupo'))}</span><input type="number" name="cupo" min="1" max="999" inputmode="numeric" value="${esc(e0.cupo)}"></label>
+        ${config.modulos.reservas ? `<label class="kit-field"><span>${esc(t('eventoCupo'))}</span><input type="number" name="cupo" min="1" max="999" inputmode="numeric" value="${esc(e0.cupo)}"></label>` : `<input type="hidden" name="cupo" value="${esc(e0.cupo)}">`}
       </div>
       <label class="kit-field"><span>${esc(t('nombre'))}</span><input name="nombre" maxlength="90" required value="${esc(e0.nombre)}"></label>
       <div class="kit-field-row">
@@ -332,15 +333,34 @@ export async function initAdmin(opts = {}) {
       </div>
       <label class="kit-field"><span>${esc(t('eventoPrecioLbl'))}</span><input type="number" name="precio" min="0" step="500" inputmode="numeric" value="${e0.precio == null ? '' : esc(e0.precio)}" placeholder="${esc(t('eventoPrecioPh'))}"></label>
       <label class="kit-field"><span>${esc(t('eventoDesc'))}</span><textarea name="descripcion" rows="3" maxlength="400">${esc(e0.descripcion)}</textarea></label>
-      <label class="kit-check"><input type="checkbox" name="reserva" ${e0.reserva ? 'checked' : ''}><span>${esc(t('eventoConReserva'))}</span></label>
+      <div class="kad-editor__foto">
+        <div class="kad-editor__prev kad-editor__prev--afiche">${afiche ? `<img src="${esc(ctx.asset(afiche))}" alt="">` : '<span aria-hidden="true">+</span>'}</div>
+        <div class="kit-row">
+          <label class="kit-btn kit-btn--ghost kit-btn--sm kad-file"><input type="file" accept="image/*" data-file hidden><span>${esc(afiche ? t('cambiarAfiche') : t('subirAfiche'))}</span></label>
+          <button type="button" class="kit-btn kit-btn--ghost kit-btn--sm" data-sin-foto ${afiche ? '' : 'hidden'}>${esc(t('quitarFoto'))}</button>
+        </div>
+      </div>
+      ${config.modulos.reservas ? `<label class="kit-check"><input type="checkbox" name="reserva" ${e0.reserva ? 'checked' : ''}><span>${esc(t('eventoConReserva'))}</span></label>` : `<input type="checkbox" name="reserva" hidden ${ev && e0.reserva ? 'checked' : ''}>`}
       <p class="kit-msg" role="alert" hidden></p>
       <div class="kit-row kit-row--end"><button type="button" class="kit-btn kit-btn--ghost" data-close>${esc(t('cancelar'))}</button><button class="kit-btn">${esc(t('guardar'))}</button></div></form>`);
     const pop = popup({ titulo: ev ? ev.nombre : t('eventoNuevo'), contenido: f, clase: 'kit-pop--sm' });
     f.querySelector('[data-close]').addEventListener('click', () => pop.close());
+    const prevA = $('.kad-editor__prev', f);
+    $('[data-file]', f).addEventListener('change', async (e) => {
+      const file = e.target.files[0]; if (!file) return;
+      prevA.classList.add('is-loading');
+      try {
+        afiche = await store.uploadFoto(file);
+        prevA.innerHTML = `<img src="${esc(ctx.asset(afiche))}" alt="">`; $('[data-sin-foto]', f).hidden = false;
+        $('.kad-file span', f).textContent = t('cambiarAfiche');
+      } catch (_) { toast(t('fotoGrande'), 'warn'); }
+      prevA.classList.remove('is-loading');
+    });
+    $('[data-sin-foto]', f).addEventListener('click', (e) => { afiche = ''; prevA.innerHTML = '<span aria-hidden="true">+</span>'; e.target.hidden = true; });
     setTimeout(() => f.nombre.focus(), 80);
     f.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const nuevo = limpiarEvento({ id: ev?.id, tipo: f.tipo.value, nombre: f.nombre.value, fecha: f.fecha.value, hora: f.hora.value, cupo: f.cupo.value, precio: f.precio.value, descripcion: f.descripcion.value, reserva: f.reserva.checked });
+      const nuevo = limpiarEvento({ id: ev?.id, tipo: f.tipo.value, nombre: f.nombre.value, fecha: f.fecha.value, hora: f.hora.value, cupo: f.cupo.value, precio: f.precio.value, descripcion: f.descripcion.value, reserva: f.reserva.checked, foto: afiche });
       const faltan = validarEvento(nuevo); const msg = $('.kit-msg', f);
       if (faltan.length) { msg.textContent = t('faltan', { campos: faltan.map(k => t(k === 'fecha' ? 'dia' : k).toLowerCase()).join(', ') }); msg.hidden = false; return; }
       try { await store.saveEvento(nuevo); pop.close(); toast(t('guardado')); render(); }

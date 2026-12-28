@@ -3178,6 +3178,25 @@
     "cuerpo": "Urbanist (por Cocomat)"
    },
    "wow": "¿Qué te traigo?: la nena sostiene una bandeja de frente; elegís uno de sus 8 combos y la bebida y cambia lo que lleva; ficha fija con precio y precio por separado; suma al pedido"
-  }
- ]
+  },
+    {
+      "slug": "dieztreinta",
+      "nombre": "Dieztreinta",
+      "estado": "en curso",
+      "hero": {
+        "arquetipo": "mascota-en-marcha (el cajón del logo corre en el lugar, el título pasa por detrás)",
+        "animado": true,
+        "botones": 2
+      },
+      "familia": "ilustración del logo: verde cajón, rosa camarón y tinta planos, línea gruesa, reja de cajón",
+      "navegacion": "separadores de disquería que asoman abajo al pasar el hero",
+      "botones": "solapa de separador (trapecio)",
+      "firma": "pasar discos: todo se levanta desde su borde de abajo y se asienta",
+      "tipografia": {
+        "titulos": "Archivo 900 expandida (como su placa DICIEMBRE)",
+        "cuerpo": "IBM Plex Sans Condensed (la de su carta)"
+      },
+      "wow": "Revolvé el cajón: cajón gigante de punta a punta con ojos, se arrastran los discos (platos y noches con afiche); se abre el sobre, el plato sale girando como vinilo y la contratapa lista los ingredientes como temas"
+    }
+  ]
 }

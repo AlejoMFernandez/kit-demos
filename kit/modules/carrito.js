@@ -215,7 +215,7 @@ export function initCarrito(ctx, opts = {}) {
       return `<li class="kit-line">
         ${p.foto ? `<img src="${esc(ctx.asset(p.foto))}" alt="" class="kit-line__img">` : '<span class="kit-line__img kit-line__img--na"></span>'}
         <div class="kit-line__body"><b>${esc(i.nombre)}</b>${i.detalle ? `<em class="kit-line__det">${esc(i.detalle)}</em>` : ''}${i.nota ? `<em class="kit-line__nota">${esc(i.nota)}</em>` : ''}<span>${i.precio != null ? ctx.money(i.precio) : `<span class="kit-price--na">${esc(t('aConfirmar'))}</span>`}${i.sena ? ` <small class="kit-line__sena">${esc(t('senaDe', { pct: Math.round(i.sena * 100) }))}</small>` : ''}</span></div>
-        <div class="kit-qty">${i.nota || i.variante || i.extras || i.opc ? lineaQtyHTML(i) : qtyHTML(i.id)}</div>
+        <div class="kit-qty">${i.nota || i.variante || i.extras || i.opc || c.items.filter(x => x.id === i.id).length > 1 ? lineaQtyHTML(i) : qtyHTML(i.id)}</div>
       </li>`;
     }).join('')}</ul>`;
   }

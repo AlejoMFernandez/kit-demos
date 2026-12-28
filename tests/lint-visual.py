@@ -178,7 +178,7 @@ async ([vw, vh, raizSel]) => {
 }
 """
 
-SIN_TEXTO = "*,*::before,*::after{-webkit-text-fill-color:transparent!important;text-shadow:none!important;transition:none!important;caret-color:transparent!important}"
+SIN_TEXTO = "*,*::before,*::after{-webkit-text-fill-color:transparent!important;text-shadow:none!important;transition:none!important;caret-color:transparent!important}svg text,svg tspan{fill:transparent!important}"
 
 TAPA = """() => { if (!document.body) return null;
   for (const [fx, fy] of [[.5,.5],[.1,.1],[.9,.9],[.5,.15],[.5,.85]]) { const e = document.elementFromPoint(innerWidth * fx, innerHeight * fy); if (!e) return false;

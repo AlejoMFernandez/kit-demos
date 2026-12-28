@@ -3046,6 +3046,28 @@
    "cuerpo": "Hanken Grotesk"
   },
   "wow": "Un racimo para el medio de la mesa: cada uva es la foto de un plato, colgado de una parra; tocás una y se abre la puerta del logo con el plato, qué lleva y el precio, siempre del mismo tamaño"
- }
+ },
+  {
+   "slug": "the-slow-kale",
+   "nombre": "The Slow Kale (TSK)",
+   "estado": "en curso",
+   "fecha": "2026-12-27",
+   "hero": {
+    "arquetipo": "tríptico de campaña (EAT WELL. / MOVE. / REPEAT.)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "desktop: tres columnas con las fotos de campaña en duotono de los colores de la carta; la activa se descubre a todo color de abajo arriba; celu: una foto a pantalla completa por vez y las tres palabras apiladas"
+   },
+   "familia": "carta impresa a color pleno: lima, remolacha, cielo y sal con las ondas de la marca",
+   "navegacion": "El camino: línea con el caracol del logo que avanza con el scroll y paradas por sección; abre menú a pantalla completa",
+   "botones": "globo con una punta y rastro ondulado que se corre al pasar; '+' redondo",
+   "firma": "el rastro: una línea gruesa avanza y deja puesto lo que toca (intro del caracol de un trazo, títulos, fotos, vuelta al plato)",
+   "tipografia": {
+    "titulos": "Figtree 800",
+    "cuerpo": "Figtree + Cardo itálica",
+    "acento": "títulos de su carta vectorizados"
+   },
+   "wow": "Armá tu plato: bowl negro visto desde arriba en 4 o 6 porciones que se llena con 37 ingredientes con foto; tocás o arrastrás, la pantalla cambia de color por paso, el caracol da la vuelta al borde y el aderezo se sirve encima; precio en vivo y al carrito"
+  }
  ]
 }

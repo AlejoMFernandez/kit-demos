@@ -2969,7 +2969,9 @@
   {
    "slug": "rustica-pasteleria",
    "nombre": "Rústica · La Pastelería",
-   "estado": "en curso",
+   "estado": "publicada",
+   "url": "https://rustica-pasteleria.vercel.app",
+   "secciones": ["hero tortaholik", "torta de tres pisos", "tortas por encargo", "brunch para dos", "carta", "cajas y mayorista", "cómo llegar"],
    "hero": {
     "arquetipo": "afiche-cambiante (tipografía gigante + un producto y un color por vez)",
     "animado": true,

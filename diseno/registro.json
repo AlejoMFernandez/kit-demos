@@ -3323,6 +3323,25 @@
     "cuerpo": "Inter"
    },
    "wow": "El rodillo que siempre cae en domingo: elegís tu día, la palabra gira y te toca un domingo con plato, precio por sede y '+'"
+  },
+  {
+   "slug": "lardo-y-rosemary",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "tablero-en-vivo (la grilla de su avatar con cuencos en las celdas)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "papel blanco, líneas hechas con las palabras COMIDA (NO TAN) CALLEJERA y Lardo & Rosemary, logo negro gigante y cuencos reales recortados que cambian de celda"
+   },
+   "familia": "papel blanco con grilla de texto de la marca y cuencos reales recortados",
+   "navegacion": "nueve puntos que abren un menú de nueve celdas",
+   "botones": "una celda entera de la grilla",
+   "firma": "la grilla se abre y se cierra: todo sale del centro y vuelve al centro",
+   "tipografia": {
+    "titulos": "Source Serif 4 Black",
+    "cuerpo": "DM Mono"
+   },
+   "wow": "Nueve cosas, un plato: nueve cuencos reales se cierran en el centro y se vuelven el plato terminado; se arrastra o se toca"
   }
  ]
 }

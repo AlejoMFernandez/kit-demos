@@ -2971,7 +2971,15 @@
    "nombre": "Rústica · La Pastelería",
    "estado": "publicada",
    "url": "https://rustica-pasteleria.vercel.app",
-   "secciones": ["hero tortaholik", "torta de tres pisos", "tortas por encargo", "brunch para dos", "carta", "cajas y mayorista", "cómo llegar"],
+   "secciones": [
+    "hero tortaholik",
+    "torta de tres pisos",
+    "tortas por encargo",
+    "brunch para dos",
+    "carta",
+    "cajas y mayorista",
+    "cómo llegar"
+   ],
    "hero": {
     "arquetipo": "afiche-cambiante (tipografía gigante + un producto y un color por vez)",
     "animado": true,
@@ -3109,7 +3117,7 @@
   },
   {
    "slug": "vatta-cafe",
-   "estado": "en curso",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "marca-centrada-objetos-alrededor (manos)",
     "animado": true,
@@ -3125,7 +3133,10 @@
     "titulos": "DM Serif Display",
     "cuerpo": "Poppins (la de su carta)"
    },
-   "wow": "La tarjeta que se llena de café: cada café de su Coffee Guide se sirve con su receta en una taza de la tarjeta, la sombra de la mano la sella y con cinco se da vuelta ('Este lo pagamos nosotros')"
+   "wow": "La tarjeta que se llena de café: cada café de su Coffee Guide se sirve con su receta en una taza de la tarjeta, la sombra de la mano la sella y con cinco se da vuelta ('Este lo pagamos nosotros')",
+   "url": "https://vatta-cafe.vercel.app/",
+   "secciones": "hero de manos · la tarjeta (wow) · la carta entera (lámina de 4 columnas con líneas cruzadas, foto redonda al pasar; pestañas en celu) · la vitrina (escena azul con la sombra + fila de fotos donde la sombra va por la que mirás) · el local (mosaico + visor + reseñas 5/5) · cómo llegar (mapa del kit con el grano) · pie azul noche",
+   "nota": "Suma /mostrador: tarjeta de sellos funcionando en localStorage (crear, QR, sumar, canjear)"
   }
  ]
 }

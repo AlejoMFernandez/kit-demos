@@ -29,10 +29,16 @@ export function createLocalStore(config) {
     return {
       categorias: (c.categorias || []).map((x, i) => ({ orden: i + 1, ...x })),
       productos: (c.productos || []).map((x, i) => ({ disponible: true, etiquetas: [], descripcion: '', orden: i + 1, ...x })),
-      temporada: temporadaValida(config, null), reservas: [], pedidos: [], giftcards: [], sembrado: new Date().toISOString(),
+      temporada: temporadaValida(config, null), reservas: semillaLugares(), pedidos: [], giftcards: [], sembrado: new Date().toISOString(),
       ...(config.modulos?.estadias ? semillaEstadias() : {}),
       ...(config.modulos?.canchas ? semillaCanchas() : {}),
     };
+  }
+  // Mesa de ejemplo (kit 1.27): evento.demoLugares = [{ nombre, lugares: [1, 2], senado: true, comentario }]
+  function semillaLugares() {
+    return (config.eventos || []).filter(e => e.lugares && Array.isArray(e.demoLugares)).flatMap(e => e.demoLugares.map((d, i) => ({
+      id: `r-ej-${e.id}-${i}`, fecha: e.fecha, hora: e.hora, personas: d.lugares.length, nombre: d.nombre, telefono: '', email: '', comentario: d.comentario || '',
+      servicio: `ev-${e.id}`, lugares: d.lugares, nombres: [], pago: 'mercadopago', senado: d.senado !== false, estado: d.senado === false ? 'pendiente' : 'confirmada', creado: new Date().toISOString() })));
   }
   function semillaEstadias() {
     const E = configEstadias(config);
@@ -104,7 +110,8 @@ export function createLocalStore(config) {
     async saveEvento(ev) {
       return mut(db => {
         const lista = eventosDe(config, db.eventos ?? null);
-        const e = limpiarEvento(ev);
+        const antes = lista.find(x => x.id === ev.id);
+        const e = limpiarEvento({ ...(antes?.lugares ? { lugares: true, sena: antes.sena } : {}), ...ev });
         if (!e.id) e.id = idEvento(e, lista.map(x => x.id));
         const i = lista.findIndex(x => x.id === e.id);
         if (i >= 0) lista[i] = e; else lista.push(e);
@@ -145,9 +152,15 @@ export function createLocalStore(config) {
         const ocup = {};
         db.reservas.filter(r => r.fecha === data.fecha && !['cancelada', 'no_vino'].includes(r.estado)).forEach(r => { ocup[r.hora] = (ocup[r.hora] || 0) + r.personas; });
         if (usadosEn(cfg, data.hora, ocup) + pers > capacidadEn(cfg, data.hora)) throw Object.assign(new Error('sin_lugar'), { code: 'sin_lugar' });
+        // lugares numerados (kit 1.27): dos personas no pueden elegir el mismo
+        const lugares = Array.isArray(data.lugares) ? [...new Set(data.lugares.map(Number))].filter(n => n >= 1).sort((a, b) => a - b) : [];
+        if (lugares.length) {
+          const tomados = new Set(db.reservas.filter(r => r.servicio === data.servicio && !['cancelada', 'no_vino'].includes(r.estado)).flatMap(r => r.lugares || []));
+          if (lugares.length !== pers || lugares.some(n => tomados.has(n) || n > (td?.capacidad ?? 999))) throw Object.assign(new Error('lugar_tomado'), { code: 'lugar_tomado' });
+        }
         const extras = Array.isArray(data.extras) ? data.extras.filter(x => (cfg.extras || []).some(e => e.id === x)) : [];
         const r = { id: uid('r-'), fecha: data.fecha, hora: data.hora, personas: pers, nombre: data.nombre, telefono: data.telefono, email: data.email || '', comentario: data.comentario || '',
-          ...(td ? { servicio: td.servicio.id } : {}), ...(extras.length ? { extras } : {}), estado: 'pendiente', creado: new Date().toISOString() };
+          ...(td ? { servicio: td.servicio.id } : {}), ...(extras.length ? { extras } : {}), ...(lugares.length ? { lugares, nombres: (data.nombres || []).map(String), pago: data.pago || '', senado: !!data.senado } : {}), estado: data.senado ? 'confirmada' : 'pendiente', creado: new Date().toISOString() };
         db.reservas.push(r); return r;
       });
     },

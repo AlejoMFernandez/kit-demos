@@ -714,3 +714,17 @@ body { margin: 0; background: var(--kit-bg); color: var(--kit-text); font-family
 /* kit 1.23: en qué sedes se sirve un plato */
 .kad-sedes{border:0;padding:0;margin:0}
 .kad-sedes__ops{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:6px}
+
+/* mesa con lugares numerados (kit 1.27) */
+.kad-ev:has(.kad-lugs){grid-template-columns:minmax(0,1fr) auto}
+.kad-lugs{grid-column:1/-1;min-width:0;padding:6px 0}
+.kad-lugs__f{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:5px;margin-bottom:5px}
+.kad-lug{display:grid;place-items:center;height:38px;border:1px solid var(--kit-borde,#ccc);border-radius:4px;background:#fff;color:#1d1d1b;font-weight:700;font-size:15px}
+.kad-lug.is-ok,.kad-lugs__r i.is-ok{background:var(--kit-primario,#333);color:var(--kit-sobre-primario,#fff);border-color:transparent}
+.kad-lug.is-falta,.kad-lugs__r i.is-falta{background:#ffb27a;color:#1d1d1b;border-color:transparent}
+.kad-lugs__r{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 6px;font-size:14px}
+.kad-lugs__r i{display:inline-block;width:12px;height:12px;border:1px solid #999;margin-right:7px;vertical-align:-1px}
+.kad-lugs__l{list-style:none;margin:0;padding:0}
+.kad-lugs__l li{display:grid;grid-template-columns:150px minmax(0,1fr) auto auto;gap:14px;align-items:center;min-height:52px;border-top:1px solid var(--kit-borde,#ddd);font-size:15px}
+.kad-lugs__l small{display:block;opacity:.75}.kad-lugs__l em{font-style:normal;font-weight:700;color:var(--kit-primario,#333)}
+@media(max-width:700px){.kad-ev:has(.kad-lugs){grid-template-columns:minmax(0,1fr)}.kad-lugs__f{grid-template-columns:repeat(8,minmax(0,1fr))}.kad-lugs__l li{grid-template-columns:minmax(0,1fr) auto;padding:10px 0;gap:4px 10px}.kad-lugs__l li>span{grid-row:2}}

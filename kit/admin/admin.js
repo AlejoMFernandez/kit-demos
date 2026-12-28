@@ -24,7 +24,7 @@ import { FORMATOS, ESTILOS, PX_MM_IMPRESION, dibujarTarjeta, paletaTarjeta, jpgD
 import { paginasCarta, HOJA } from '../core/carta-impresa.js';
 import { filtrarCarta, soloCarta, esTienda } from '../core/temporadas.js';
 import { destacadosDe } from '../core/destacados.js';
-import { tieneEventos, aplicarEventos, PREFIJO_SERVICIO, validarEvento, limpiarEvento } from '../core/eventos.js';
+import { tieneEventos, aplicarEventos, PREFIJO_SERVICIO, mapaLugares, textoLugares, validarEvento, limpiarEvento } from '../core/eventos.js';
 import { panelEstadias } from './estadias.js';
 import { panelCanchas } from './canchas.js';
 import { VISTAS2, panel2, sembrarDemo } from './panel2.js';
@@ -288,6 +288,17 @@ export async function initAdmin(opts = {}) {
     const tipos = Array.isArray(config.eventosTipos) && config.eventosTipos.length ? config.eventosTipos : [{ id: 'evento', nombre: t('evento') }];
     const tipoNombre = (id) => (tipos.find(x => x.id === id) || {}).nombre || id;
     const anotados = (ev) => ress.filter(r => r.servicio === PREFIJO_SERVICIO + ev.id && !['cancelada', 'no_vino'].includes(r.estado)).reduce((n, r) => n + (Number(r.personas) || 0), 0);
+    // mesa con lugares numerados (kit 1.27)
+    const mesaHTML = (ev) => {
+      const m = mapaLugares(ev, ress); const medio = Math.ceil(ev.cupo / 2);
+      const uno = (n) => `<span class="kad-lug${m[n] ? (m[n].senado ? ' is-ok' : ' is-falta') : ''}" title="${m[n] ? esc(`${m[n].nombre} · ${m[n].senado ? 'señado' : 'falta la seña'}`) : 'Libre'}">${n}</span>`;
+      const fl = (a, b) => `<div class="kad-lugs__f" style="--n:${medio}">${Array.from({ length: b - a + 1 }, (_, i) => uno(a + i)).join('')}</div>`;
+      const rs = [...new Set(Object.values(m))].sort((a, b) => a.lugares[0] - b.lugares[0]);
+      return `<div class="kad-lugs">${fl(medio + 1, ev.cupo)}${fl(1, medio)}
+        <p class="kad-lugs__r"><span><i class="is-ok"></i>Señado</span><span><i class="is-falta"></i>Falta la seña</span><span><i></i>Libre</span></p>
+        <ul class="kad-lugs__l">${rs.map(r => { const wa = waCliente(r.telefono, r.senado ? `Hola ${r.nombre}! Te esperamos en ${ev.nombre}. ${textoLugares(r.lugares)}.` : `Hola ${r.nombre}! Te guardamos ${textoLugares(r.lugares).toLowerCase()} en ${ev.nombre}. Falta la seña para confirmarlo.`);
+          return `<li><b>${esc(textoLugares(r.lugares))}</b><span>${esc([r.nombre, ...(r.nombres || []).filter(x => x && x !== r.nombre)].join(', '))}${r.comentario ? `<small>${esc(r.comentario)}</small>` : ''}</span>${r.senado ? '<em class="is-ok">Señado</em>' : `<button type="button" class="kad-mini" data-senar="${esc(r.id)}">Marcar señado</button>`}${wa ? `<a class="kad-mini kad-mini--ghost" href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp</a>` : ''}</li>`; }).join('')}</ul></div>`;
+    };
     const fila = (ev) => {
       const n = anotados(ev); const pct = Math.min(100, Math.round(n / ev.cupo * 100));
       return `<article class="kad-ev${ev.fecha < hoy() ? ' is-pasado' : ''}" data-ev="${esc(ev.id)}">
@@ -295,6 +306,7 @@ export async function initAdmin(opts = {}) {
         <div class="kad-ev__n"><h2>${esc(ev.nombre)}</h2>${ev.descripcion ? `<p class="kad-muted">${esc(ev.descripcion)}</p>` : ''}
           <span class="kad-muted">${ev.precio != null ? esc(t('eventoPrecio', { monto: ctx.money(ev.precio) })) : ''}${ev.reserva ? '' : `${ev.precio != null ? ' · ' : ''}${esc(t('eventoSinReserva'))}`}</span></div>
         ${ev.reserva ? `<div class="kad-ev__cupo"><span>${esc(t('eventoAnotados', { n, cupo: ev.cupo }))}</span><i style="--p:${pct}%"></i></div>` : '<div class="kad-ev__cupo"></div>'}
+        ${ev.lugares ? mesaHTML(ev) : ''}
         <div class="kad-ev__acc">${ev.reserva && config.modulos.reservas ? `<button type="button" class="kit-btn kit-btn--ghost" data-ev-ver="${esc(ev.fecha)}">${esc(t('eventoVerLista'))}</button>` : ''}
           <button type="button" class="kit-btn kit-btn--ghost" data-ev-editar="${esc(ev.id)}">${esc(t('editar'))}</button>
           <button type="button" class="kad-link kad-link--peligro" data-ev-borrar="${esc(ev.id)}">${esc(t('borrar'))}</button></div>
@@ -307,6 +319,7 @@ export async function initAdmin(opts = {}) {
       ${pas.length ? `<h2 class="kad-evs__t">${esc(t('eventosPasados'))}</h2><div class="kad-evs">${pas.map(fila).join('')}</div>` : ''}`;
     main.onclick = async (e) => {
       if (e.target.closest('[data-ev-nuevo]')) return editarEvento(null, tipos);
+      const se = e.target.closest('[data-senar]'); if (se) { await store.updateReserva(se.dataset.senar, { senado: true, estado: 'confirmada' }); toast(t('guardado')); return render(); }
       const ed = e.target.closest('[data-ev-editar]'); if (ed) return editarEvento(evs.find(x => x.id === ed.dataset.evEditar), tipos);
       const ver = e.target.closest('[data-ev-ver]'); if (ver) { st.fecha = ver.dataset.evVer; st.mes = st.fecha.slice(0, 7); st.resVista = 'lista'; location.hash = 'reservas'; vista = 'reservas'; return render(); }
       const bo = e.target.closest('[data-ev-borrar]');
@@ -573,7 +586,7 @@ export async function initAdmin(opts = {}) {
       <b class="kad-res__hora">${esc(hora)}</b>
       <span class="kad-res__nombre"><b>${esc(r.nombre)}</b><small>${esc(r.telefono || '')}</small></span>
       <b class="kad-res__pers" title="${esc(t('personas'))}">${r.personas}<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg></b>
-      <span class="kad-res__nota">${(r.extras || []).map(x => `<i class="kad-extra">${esc(extraLabel(x))}</i>`).join('')}${esc(r.comentario || '')}</span>
+      <span class="kad-res__nota">${(r.extras || []).map(x => `<i class="kad-extra">${esc(extraLabel(x))}</i>`).join('')}${esc([r.lugares?.length ? textoLugares(r.lugares) : '', r.comentario].filter(Boolean).join(' · '))}</span>
       <span class="kad-est kad-est--${r.estado}">${esc(t(r.estado))}</span>
       <span class="kad-res__acc">${acciones}${menu}</span>
     </div>`;

@@ -261,6 +261,14 @@ Para catas, pop-ups o shows que cambian seguido (primer uso: El Pastificio de Pa
 
 - **Afiche (kit 1.25)**: cada evento puede llevar `"foto"` (el afiche). En el panel se sube desde el mismo formulario y la web lo recibe en `ev.foto` (`kit.asset(ev.foto)`). Sin el módulo `reservas` el panel no pide cupo ni inscripción.
 
+## Mesa con lugares numerados y seña (kit 1.27)
+
+Primer uso: las noches Una Sera de La Buena Vida Café. En el evento: `"lugares": true` y, si se sabe, `"sena": 15000` (monto por persona; sin monto la demo dice "a confirmar"). `"aConfirmar": true` = la fecha es de ejemplo (se borra al editar el evento en el panel). `"demoLugares": [{ "nombre": "Sofía", "lugares": [1, 2], "senado": true }]` llena la mesa de ejemplo.
+
+- La demo dibuja la mesa con `mapaLugares(ev, await store.getReservas())` (de `kit/core/eventos.js`) y guarda con `store.createReserva({ fecha, hora, servicio: 'ev-' + ev.id, personas, lugares: [7, 8], nombres: ['Ana', 'Leo'], nombre, telefono, comentario, pago, senado })`. Si alguien ganó el lugar, tira `code: 'lugar_tomado'`.
+- Panel → Eventos: mapa de la mesa (señado / falta la seña / libre) con "Marcar señado" y WhatsApp.
+- Producción: solo modo demo por ahora. Antes de un cliente real hay que sumar `lugares` y la seña a `crear_reserva` en Supabase.
+
 ## Gift cards (1.4)
 
 ```json

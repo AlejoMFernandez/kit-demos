@@ -28,6 +28,10 @@ export function limpiarEvento(ev = {}) {
     descripcion: String(ev.descripcion || '').trim().slice(0, 400),
     reserva: ev.reserva !== false,
     ...(ev.foto ? { foto: String(ev.foto) } : {}),
+    // mesa con lugares numerados (kit 1.27): cada inscripto elige su lugar del 1 al cupo
+    ...(ev.lugares ? { lugares: true } : {}),
+    ...(ev.sena != null && ev.sena !== '' && !isNaN(Number(ev.sena)) ? { sena: Math.max(0, Number(ev.sena)) } : {}),
+    ...(ev.aConfirmar ? { aConfirmar: true } : {}),
   };
 }
 
@@ -68,6 +72,15 @@ export function aplicarEventos(config, eventos) {
   if (maxCupo && !(config.reservas.capacidad >= maxCupo)) config.reservas.capacidad = maxCupo;
   return config.reservas.servicios;
 }
+
+// Lugares numerados (kit 1.27): { 7: reserva, 8: reserva } de un evento, sin las canceladas.
+export function mapaLugares(ev, reservas = []) {
+  const m = {};
+  reservas.filter(r => r.servicio === PREFIJO_SERVICIO + ev.id && !['cancelada', 'no_vino'].includes(r.estado))
+    .forEach(r => (r.lugares || []).forEach(n => { m[n] = r; }));
+  return m;
+}
+export const textoLugares = (ls = []) => ls.length < 2 ? `Lugar ${ls[0] ?? ''}` : `Lugares ${ls.slice(0, -1).join(', ')} y ${ls[ls.length - 1]}`;
 
 // id corto y legible a partir del nombre y la fecha
 export function idEvento(ev, existentes = []) {

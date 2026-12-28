@@ -3030,7 +3030,8 @@
   {
    "slug": "casa-parra",
    "nombre": "Casa Parra",
-   "estado": "en curso",
+   "url": "https://casa-parra.vercel.app",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "objeto-grafico-propio (la lámpara del salón, enorme)",
     "animado": true,
@@ -3045,6 +3046,7 @@
     "titulos": "Belleza (la más parecida a sus placas)",
     "cuerpo": "Hanken Grotesk"
    },
+   "secciones": ["portada lámpara", "racimo", "carta en puertas", "horno", "noches con bodega", "al fondo hay lugar", "cómo llegar"],
    "wow": "Un racimo para el medio de la mesa: cada uva es la foto de un plato, colgado de una parra; tocás una y se abre la puerta del logo con el plato, qué lleva y el precio, siempre del mismo tamaño"
   },
   {

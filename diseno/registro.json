@@ -3159,6 +3159,25 @@
     "acento": "Borel"
    },
    "wow": "El brindis: la mesa de Una Sera de frente, 30 lugares; tocás un número, sube tu brazo en verde y toda la mesa contesta; se seña el lugar"
+  },
+  {
+   "slug": "emilia-cafe",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "mascota-gigante (la nena abraza el producto)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "la nena de línea de su carta, gigante sobre cuadrícula salvia, abraza un producto real recortado que va cambiando; 'ESTÁS EN BUENAS MANOS' en arco como sus placas"
+   },
+   "familia": "cuadrícula salvia con mascota de línea y producto real recortado",
+   "navegacion": "etiquetas de cinta cortada que cuelgan del borde; en celu, barra inferior de cuatro",
+   "botones": "cinta cortada en zigzag",
+   "firma": "se asoma: todo aparece desde atrás de un borde, con las tres rayitas de sus placas",
+   "tipografia": {
+    "titulos": "Shantell Sans itálica 800 (casi la de sus placas)",
+    "cuerpo": "Urbanist (por Cocomat)"
+   },
+   "wow": "¿Qué te traigo?: la nena sostiene una bandeja de frente; elegís uno de sus 8 combos y la bebida y cambia lo que lleva; ficha fija con precio y precio por separado; suma al pedido"
   }
  ]
 }

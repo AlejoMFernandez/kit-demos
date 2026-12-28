@@ -3333,25 +3333,6 @@
    "secciones": "hero rodillo (wow) · café en grano (tres bolsas grandes + molienda) · la carta (índice, una sección por vez, ficha fija; celu de a 8 con ficha abajo) · Stayday: cinco tiras tragamonedas que giran fotos + visor · Everyday: mapa del kit con pin logo y dos sedes · pie con logo gigante"
   },
   {
-   "slug": "lardo-y-rosemary",
-   "estado": "en curso",
-   "hero": {
-    "arquetipo": "tablero-en-vivo (la grilla de su avatar con cuencos en las celdas)",
-    "animado": true,
-    "botones": 2,
-    "detalle": "papel blanco, líneas hechas con las palabras COMIDA (NO TAN) CALLEJERA y Lardo & Rosemary, logo negro gigante y cuencos reales recortados que cambian de celda"
-   },
-   "familia": "papel blanco con grilla de texto de la marca y cuencos reales recortados",
-   "navegacion": "nueve puntos que abren un menú de nueve celdas",
-   "botones": "una celda entera de la grilla",
-   "firma": "la grilla se abre y se cierra: todo sale del centro y vuelve al centro",
-   "tipografia": {
-    "titulos": "Source Serif 4 Black",
-    "cuerpo": "DM Mono"
-   },
-   "wow": "Nueve cosas, un plato: nueve cuencos reales se cierran en el centro y se vuelven el plato terminado; se arrastra o se toca"
-  },
-  {
    "slug": "agape-cafe-vermut",
    "nombre": "Ágape Café y Vermut",
    "estado": "publicada",
@@ -3384,6 +3365,28 @@
     "titulos": "Hammersmith One",
     "cuerpo": "Figtree"
    }
+  },
+  {
+   "slug": "lardo-y-rosemary",
+   "estado": "publicada",
+   "hero": {
+    "arquetipo": "tablero-en-vivo (la grilla de su avatar con cuencos en las celdas)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "papel blanco, líneas hechas con las palabras COMIDA (NO TAN) CALLEJERA y Lardo & Rosemary, logo negro gigante y cuencos reales recortados que cambian de celda"
+   },
+   "familia": "papel blanco con grilla de texto de la marca y cuencos reales recortados",
+   "navegacion": "nueve puntos que abren un menú de nueve celdas",
+   "botones": "una celda entera de la grilla",
+   "firma": "la grilla se abre y se cierra: todo sale del centro y vuelve al centro",
+   "tipografia": {
+    "titulos": "Source Serif 4 Black",
+    "cuerpo": "DM Mono"
+   },
+   "wow": "Nueve cosas, un plato: nueve cuencos reales se cierran en el centro y se vuelven el plato terminado; se arrastra o se toca",
+   "url": "https://lardo-y-rosemary.vercel.app/",
+   "secciones": "hero (intro: un taco se abre en su grilla) · nueve cosas, un plato (wow) · carta de 12 celdas (lista en celu) · portadas a pantalla completa que cambian en nueve partes · pop-ups · el lugar (mosaico, visor, reseñas 5/5) · cómo llegar (mapa del kit con un cuenco) · pie",
+   "nota": "Suma js/plato-nuevo.js en /admin: el dueño sube la foto 3x3 de los cuencos y se recorta sola, arma la animación y la portada"
   }
  ]
 }

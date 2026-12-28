@@ -3005,6 +3005,27 @@
     "cuerpo": "Montserrat"
    },
    "wow": "¿Qué hay debajo?: bandeja tapada con el paño; se tira con el dedo o el mouse y aparece el plato con precio y el vino de la sommelier; el último es el corte secreto"
-  }
- ]
+  },
+ {
+  "slug": "helka-wine-bar",
+  "nombre": "Helka Wine Bar",
+  "estado": "en curso",
+  "hero": {
+   "arquetipo": "ventana-al-local (la copa escondida en la H del logo)",
+   "animado": true,
+   "botones": 2,
+   "detalle": "La intro prende la H del cartel de la puerta y la cámara entra por la copa del hueco: la copa queda a pantalla completa sobre bordó y adentro pasan los ambientes; 'Una copa más. Una vez más.' a los dos lados",
+   "mascara_foto": "la copa del isotipo"
+  },
+  "navegacion": "sin barra: logo + Menú; el menú es vino que sube y tapa la pantalla; cápsula de reserva fija",
+  "botones": "cápsula de fecha de sus placas partida en dos (día y hora | acción)",
+  "familia": "bordó pleno con la copa del logo gigante como ventana",
+  "firma": "el vino sube, tapa y al bajar deja ver lo que sigue",
+  "tipografia": {
+   "titulos": "Bodoni Moda (la de sus placas)",
+   "cuerpo": "Jost"
+  },
+  "wow": "La semana, servida: la botella sirve una noche por copa (cata, arte, bingo, tarot); el vino sube, cambia la foto, el color y la cápsula para anotarse"
+ }
+]
 }

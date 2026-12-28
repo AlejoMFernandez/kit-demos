@@ -3279,6 +3279,29 @@
     "titulos": "Girassol (las cuñas de la W)",
     "cuerpo": "Albert Sans"
    }
+  },
+  {
+   "slug": "abreboca",
+   "nombre": "Abreboca",
+   "estado": "en curso",
+   "fecha": "2026-12-28",
+   "hero": {
+    "arquetipo": "mural-de-azulejos (la foto del patio partida en azulejos dentro del muro de la casa)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "el muro de azulejos del patio a pantalla completa, la foto como mural que cambia pieza por pieza y el nombre en ocho placas de calle",
+    "mascara_foto": "grilla de azulejos"
+   },
+   "familia": "muro de azulejos andaluz con flores de ocho pétalos, moldura esmalte y zócalo azul",
+   "navegacion": "un azulejo suelto con la flor abre el menú; al bajar, el zócalo azul con Reservar fijo",
+   "botones": "placa de calle esmaltada con doble filete azul",
+   "firma": "el azulejo: todo se coloca pieza por pieza desde el centro",
+   "tipografia": {
+    "titulos": "Instrument Serif",
+    "cuerpo": "Manrope (la de su carta)",
+    "acento": "Cedarville Cursive"
+   },
+   "wow": "La cava arma la tabla: ocho piezas colgadas de la cava, ocho pétalos de la flor del logo; cada pieza que descolgás cae como feta real en su pétalo, con precio al centro, y la flor completa es la degustación"
   }
  ]
 }

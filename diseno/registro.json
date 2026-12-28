@@ -3239,6 +3239,28 @@
     "cuerpo": "Figtree"
    },
    "wow": "Fulano, Mengano y vos: la tercera etiqueta de vermut con tu nombre y lo que se ve en tu espejo; de ahí al taller"
+  },
+  {
+   "slug": "callaci-pizza",
+   "nombre": "Callaci Pizza",
+   "estado": "en curso",
+   "fecha": "2026-12-28",
+   "hero": {
+    "arquetipo": "personaje-a-pantalla-completa (el torso del pizzero, el delantal es el cartel)",
+    "animado": true,
+    "botones": 4,
+    "detalle": "el pizzero del logo vectorizado y ampliado hasta llenar la pantalla; 'La pizza se lleva en la piel.' en el delantal; los tatuajes dorados del brazo son los links; en celu entra entero, de la gorra a los brazos",
+    "mascara_foto": "sin foto"
+   },
+   "familia": "pizzero tatuado en línea roja sobre verde botella pleno; planchas de tatuaje de papel con borde punteado y damero rojo",
+   "navegacion": "los tatuajes del brazo son el menú; al pasar la portada baja una tira de papel con los cuatro tatuajes",
+   "botones": "etiqueta recta con doble borde (la de la caja) + '+' redondo rojo",
+   "firma": "calcomanía: el papel se apoya y se despega en diagonal, dejando el dibujo o la foto",
+   "tipografia": {
+    "titulos": "Suez One",
+    "cuerpo": "Cabin"
+   },
+   "wow": "¿Qué calco le pegás?: 16 ingredientes dibujados como calcos; hasta tres, vuelan a la pizza y se despegan; el pizzero dice cuál pizza real de la carta es, con precio y extras; ficha de tamaño fijo y '+' al carrito"
   }
  ]
 }

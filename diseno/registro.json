@@ -3021,7 +3021,9 @@
   {
    "slug": "helka-wine-bar",
    "nombre": "Helka Wine Bar",
-   "estado": "en curso",
+   "url": "https://helka-wine-bar.vercel.app/",
+  "estado": "publicada",
+  "fecha": "2026-12-28",
    "hero": {
     "arquetipo": "ventana-al-local (la copa escondida en la H del logo)",
     "animado": true,
@@ -3037,7 +3039,7 @@
     "titulos": "Bodoni Moda (la de sus placas)",
     "cuerpo": "Jost"
    },
-   "wow": "La semana, servida: la botella sirve una noche por copa (cata, arte, bingo, tarot); el vino sube, cambia la foto, el color y la cápsula para anotarse"
+   "wow": "La semana, servida: la botella sirve una noche por copa (cata, arte, bingo, tarot); el vino sube, cambia la foto, el color y la cápsula para anotarse. Además, «Quién fue Helka»: la historia del mural con dos hilos que se cruzan tres veces con el scroll («Una vez más.»), se separan y uno sigue solo hasta el bar"
   },
   {
    "slug": "casa-parra",

@@ -3026,6 +3026,26 @@
    "cuerpo": "Jost"
   },
   "wow": "La semana, servida: la botella sirve una noche por copa (cata, arte, bingo, tarot); el vino sube, cambia la foto, el color y la cápsula para anotarse"
+ },
+ {
+  "slug": "casa-parra",
+  "nombre": "Casa Parra",
+  "estado": "en curso",
+  "hero": {
+   "arquetipo": "objeto-grafico-propio (la lámpara del salón, enorme)",
+   "animado": true,
+   "botones": 1,
+   "detalle": "La lámpara negra y cobre del salón cuelga gigante y su cono de luz ocupa la pantalla; adentro 'A las ocho se prende la casa.' y el plato que sube desde abajo. En la intro la luz parpadea y se prende"
+  },
+  "navegacion": "dintel: franja oscura arriba como el borde plano del logo, aparece al pasar el hero con Reservar siempre a mano; menú en forma de puerta",
+  "botones": "umbral: redondeado arriba como la puerta y apoyado en una línea de piso",
+  "familia": "arcos concéntricos del logo y lámpara plana: verdes, tinto y luz ocre",
+  "firma": "la puerta: todo se abre creciendo desde el piso con la forma del arco del logo",
+  "tipografia": {
+   "titulos": "Belleza (la más parecida a sus placas)",
+   "cuerpo": "Hanken Grotesk"
+  },
+  "wow": "Un racimo para el medio de la mesa: cada uva es la foto de un plato, colgado de una parra; tocás una y se abre la puerta del logo con el plato, qué lleva y el precio, siempre del mismo tamaño"
  }
-]
+ ]
 }

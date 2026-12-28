@@ -3068,6 +3068,29 @@
     "acento": "títulos de su carta vectorizados"
    },
    "wow": "Armá tu plato: bowl negro visto desde arriba en 4 o 6 porciones que se llena con 37 ingredientes con foto; tocás o arrastrás, la pantalla cambia de color por paso, el caracol da la vuelta al borde y el aderezo se sirve encima; precio en vivo y al carrito"
-  }
+  },
+    {
+      "slug": "cafe-nunez",
+      "nombre": "Café Núñez · Café del barrio",
+      "url": "https://cafe-nunez.vercel.app/",
+      "estado": "en curso",
+      "fecha": "2026-12-28",
+      "hero": {
+        "arquetipo": "patron-de-marca (la placa de la marca a pantalla completa)",
+        "animado": true,
+        "botones": 2,
+        "detalle": "Su placa de línea fina redibujada en casilleros: la taza con el chorro y un latte real adentro, 'CAFÉ, SOLCITO & VEREDA.' gigante, la vereda que cambia sola, el sol, las hojas y la rejilla. La intro sube el sol con el logo; el logo vuela a su esquina, el sol a su casillero y desde ahí se dibuja la placa",
+        "mascara_foto": "el cuenco de la taza de su placa"
+      },
+      "navegacion": "sin barra en la portada; la línea del horizonte baja al pasarla y un solcito la recorre según el scroll; menú a pantalla completa que sale como un sol",
+      "botones": "rectángulo salmón donde sale un sol crema al pasar + link subrayado; '+' redondo",
+      "firma": "amanece: todo se descubre en círculo desde una línea de horizonte (fotos, menú, fichas, visor)",
+      "tipografia": {
+        "titulos": "Rakkas (casi la de sus placas)",
+        "cuerpo": "Kumbh Sans"
+      },
+      "wow": "¿Solcito o sombrita?: sombrilla gigante vista desde arriba con seis productos en los gajos; al cambiar de modo se cierra, gira y se abre con otros seis; tocar un gajo lo despliega como abanico hasta llenar la tela, con ficha fija y +",
+      "familia": "placa de marca: petróleo pleno, salmón y dibujo geométrico de línea fina"
+    }
  ]
 }

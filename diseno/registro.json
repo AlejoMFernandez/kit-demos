@@ -3022,8 +3022,8 @@
    "slug": "helka-wine-bar",
    "nombre": "Helka Wine Bar",
    "url": "https://helka-wine-bar.vercel.app/",
-  "estado": "publicada",
-  "fecha": "2026-12-28",
+   "estado": "publicada",
+   "fecha": "2026-12-28",
    "hero": {
     "arquetipo": "ventana-al-local (la copa escondida en la H del logo)",
     "animado": true,
@@ -3139,6 +3139,26 @@
    "url": "https://vatta-cafe.vercel.app/",
    "secciones": "hero de manos · la tarjeta (wow) · la carta entera (lámina de 4 columnas con líneas cruzadas, foto redonda al pasar; pestañas en celu) · la vitrina (escena azul con la sombra + fila de fotos donde la sombra va por la que mirás) · el local (mosaico + visor + reseñas 5/5) · cómo llegar (mapa del kit con el grano) · pie azul noche",
    "nota": "Suma /mostrador: tarjeta de sellos funcionando en localStorage (crear, QR, sumar, canjear)"
+  },
+  {
+   "slug": "la-buena-vida-cafe",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "dibujo-de-la-casa (el frente del logo a pantalla completa, día y noche)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "El frente dibujado de su logo ocupa todo; adentro de la puerta y la ventana está el local real; las puertitas se abren y cae la noche de Una Sera"
+   },
+   "familia": "dibujo a mano del frente sobre papel / verde noche, damero del piso, brazos con mangas de damero de sus afiches",
+   "navegacion": "sello dentado naranja con 'menú' en cursiva que gira con el scroll y abre el menú de los tomates a pantalla completa",
+   "botones": "cinta naranja torcida de su placa 'Nueva fecha' que se endereza",
+   "firma": "brindis: todo sube desde abajo, se inclina 3 grados y se asienta",
+   "tipografia": {
+    "titulos": "League Spartan",
+    "cuerpo": "League Spartan",
+    "acento": "Borel"
+   },
+   "wow": "El brindis: la mesa de Una Sera de frente, 30 lugares; tocás un número, sube tu brazo en verde y toda la mesa contesta; se seña el lugar"
   }
  ]
 }

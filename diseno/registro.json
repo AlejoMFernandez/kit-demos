@@ -3204,7 +3204,16 @@
    "estado": "publicada",
    "url": "https://fraga-chacarita.vercel.app",
    "fecha": "2026-12-28",
-   "secciones": ["hero", "reservar (días + Woki)", "el mantel (WOW)", "carta es/en", "sale así / vuelve así con reseñas", "la esquina (mosaico + visor)", "remeras", "cómo llegar"],
+   "secciones": [
+    "hero",
+    "reservar (días + Woki)",
+    "el mantel (WOW)",
+    "carta es/en",
+    "sale así / vuelve así con reseñas",
+    "la esquina (mosaico + visor)",
+    "remeras",
+    "cómo llegar"
+   ],
    "nota": "Primera demo con la carta en dos idiomas (kit 1.26). fraga-bodegon.vercel.app es de otro desarrollador: la nuestra es fraga-chacarita.",
    "hero": {
     "arquetipo": "mancha-ventana (la salpicadura es la ventana a la comida)",
@@ -3247,7 +3256,7 @@
   {
    "slug": "callaci-pizza",
    "nombre": "Callaci Pizza",
-   "estado": "en curso",
+   "estado": "lista, falta deploy",
    "fecha": "2026-12-28",
    "hero": {
     "arquetipo": "personaje-a-pantalla-completa (el torso del pizzero, el delantal es el cartel)",
@@ -3264,7 +3273,10 @@
     "titulos": "Suez One",
     "cuerpo": "Cabin"
    },
-   "wow": "¿Qué calco le pegás?: 16 ingredientes dibujados como calcos; hasta tres, vuelan a la pizza y se despegan; el pizzero dice cuál pizza real de la carta es, con precio y extras; ficha de tamaño fijo y '+' al carrito"
+   "wow": "¿Qué calco le pegás?: 16 ingredientes dibujados como calcos; hasta tres, vuelan a la pizza y se despegan; el pizzero dice cuál pizza real de la carta es, con precio y extras; ficha de tamaño fijo y '+' al carrito",
+   "url": "https://callaci-pizza.vercel.app",
+   "otras": "foto vieja de los hermanos que se despega sobre la de hoy; carta como pliego 5x2 de tamaño fijo con foto o dibujo y ficha con extras y versión vegana; pingüinos con un tatuaje por bebida; aviso de días cerrados",
+   "formularios_en_pagina": 0
   },
   {
    "slug": "w-bar-de-tapas",

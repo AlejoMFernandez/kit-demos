@@ -75,7 +75,9 @@ export function initCarrito(ctx, opts = {}) {
   // ¿el pedido va con día y franja (encargo) o con hora de hoy? Un encargo con anticipación siempre gana.
   const pideEncargo = () => lineas.some(l => { const c = categorias.find(x => x.id === productos.find(p => p.id === l.id)?.categoria); return c && (c.especial || Number(c.anticipacionHoras) > 0); });
   const modoRetiro = () => (E && (!RH || pideEncargo())) ? 'encargo' : RH && datos.tipo !== 'delivery' ? 'hoy' : null;
-  const opRH = () => opcionesRetiroHoy({ horarios: config.horarios, retiroHoy: P.retiroHoy, tz: ctx.tz });
+  // con sucursales, el retiro usa el horario de la sede elegida
+  const horariosRetiro = () => sucursalPorId(config, datos.sucursal)?.horarios || config.horarios;
+  const opRH = () => opcionesRetiroHoy({ horarios: horariosRetiro(), retiroHoy: P.retiroHoy, tz: ctx.tz });
   const conSena = (c) => c.saldo > 0;
 
   // ---------- botón flotante
@@ -376,7 +378,7 @@ export function initCarrito(ctx, opts = {}) {
 
   // ---------- encargo: día y franja de retiro
   function retiroOpciones() {
-    return opcionesRetiro({ horarios: config.horarios, encargo: P.encargo, tz: ctx.tz, productos, categorias, lineas, ignorarVentanas: !!ctx.forzarEspecial, ocupacion: ocupFr });
+    return opcionesRetiro({ horarios: horariosRetiro(), encargo: P.encargo, tz: ctx.tz, productos, categorias, lineas, ignorarVentanas: !!ctx.forzarEspecial, ocupacion: ocupFr });
   }
   function elegirRetiro(op) {
     let dia = op.dias.find(d => d.fecha === datos.retiroFecha && d.abierto);

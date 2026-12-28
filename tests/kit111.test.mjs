@@ -53,3 +53,8 @@ test('destacados: valores de cliente.json pisados por lo guardado', () => {
   assert.deepEqual(mezclarDestacados(config, {}), { tolva: { origen: 'Perú', notas: 'Dulce' } });
   assert.deepEqual(mezclarDestacados(config, { tolva: { origen: 'Colombia', otro: 'x' } }), { tolva: { origen: 'Colombia', notas: 'Dulce' } });
 });
+
+test('retiroHoy saltea las fechas cerradas', () => {
+  const op = opcionesRetiroHoy({ horarios: H, retiroHoy: { cerrados: ['2026-10-29'] }, ahora: ahora('2026-10-29', 622) });
+  assert.notEqual(op.fecha, '2026-10-29'); assert.equal(op.esHoy, false);
+});

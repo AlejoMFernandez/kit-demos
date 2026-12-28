@@ -85,6 +85,7 @@ export function opcionesRetiro({ horarios, encargo, tz, productos = [], categori
 
 // ---------- retiro en el día, a una hora (kit 1.11): cafeterías y take away
 // cliente.json → "pedidos": { "retiroHoy": { "cadaMin": 15, "prepMin": 10, "asap": true, "diasAdelante": 6 } }
+// "cerrados": ["2026-12-31"] saltea fechas puntuales (feriados, vacaciones).
 // Devuelve el primer día abierto con horarios por delante (hoy si queda tiempo):
 //   { fecha, esHoy, asap: { hora: "10:40" } | null, horas: ["10:45", "11:00", …], prepMin }
 export const configRetiroHoy = (cfg) => (cfg ? { cadaMin: 15, prepMin: 10, asap: true, diasAdelante: 6, ...cfg } : null);
@@ -94,6 +95,7 @@ export function opcionesRetiroHoy({ horarios, retiroHoy, tz, ahora = null }) {
   const paso = Math.max(5, Number(R.cadaMin) || 15), prep = Math.max(0, Number(R.prepMin) || 0);
   for (let i = 0; i <= R.diasAdelante; i++) {
     const n = now.dia + i; const fecha = fechaDeNum(n);
+    if ((R.cerrados || []).includes(fecha)) continue;
     const desdeMin = i === 0 ? now.min + prep : 0;
     const horas = []; let asap = null;
     for (const [a, b] of franjasHorario(horarios, fecha)) {

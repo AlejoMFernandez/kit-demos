@@ -3006,47 +3006,47 @@
    },
    "wow": "¿Qué hay debajo?: bandeja tapada con el paño; se tira con el dedo o el mouse y aparece el plato con precio y el vino de la sommelier; el último es el corte secreto"
   },
- {
-  "slug": "helka-wine-bar",
-  "nombre": "Helka Wine Bar",
-  "estado": "en curso",
-  "hero": {
-   "arquetipo": "ventana-al-local (la copa escondida en la H del logo)",
-   "animado": true,
-   "botones": 2,
-   "detalle": "La intro prende la H del cartel de la puerta y la cámara entra por la copa del hueco: la copa queda a pantalla completa sobre bordó y adentro pasan los ambientes; 'Una copa más. Una vez más.' a los dos lados",
-   "mascara_foto": "la copa del isotipo"
+  {
+   "slug": "helka-wine-bar",
+   "nombre": "Helka Wine Bar",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "ventana-al-local (la copa escondida en la H del logo)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "La intro prende la H del cartel de la puerta y la cámara entra por la copa del hueco: la copa queda a pantalla completa sobre bordó y adentro pasan los ambientes; 'Una copa más. Una vez más.' a los dos lados",
+    "mascara_foto": "la copa del isotipo"
+   },
+   "navegacion": "sin barra: logo + Menú; el menú es vino que sube y tapa la pantalla; cápsula de reserva fija",
+   "botones": "cápsula de fecha de sus placas partida en dos (día y hora | acción)",
+   "familia": "bordó pleno con la copa del logo gigante como ventana",
+   "firma": "el vino sube, tapa y al bajar deja ver lo que sigue",
+   "tipografia": {
+    "titulos": "Bodoni Moda (la de sus placas)",
+    "cuerpo": "Jost"
+   },
+   "wow": "La semana, servida: la botella sirve una noche por copa (cata, arte, bingo, tarot); el vino sube, cambia la foto, el color y la cápsula para anotarse"
   },
-  "navegacion": "sin barra: logo + Menú; el menú es vino que sube y tapa la pantalla; cápsula de reserva fija",
-  "botones": "cápsula de fecha de sus placas partida en dos (día y hora | acción)",
-  "familia": "bordó pleno con la copa del logo gigante como ventana",
-  "firma": "el vino sube, tapa y al bajar deja ver lo que sigue",
-  "tipografia": {
-   "titulos": "Bodoni Moda (la de sus placas)",
-   "cuerpo": "Jost"
+  {
+   "slug": "casa-parra",
+   "nombre": "Casa Parra",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "objeto-grafico-propio (la lámpara del salón, enorme)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "La lámpara negra y cobre del salón cuelga gigante y su cono de luz ocupa la pantalla; adentro 'A las ocho se prende la casa.' y el plato que sube desde abajo. En la intro la luz parpadea y se prende"
+   },
+   "navegacion": "dintel: franja oscura arriba como el borde plano del logo, aparece al pasar el hero con Reservar siempre a mano; menú en forma de puerta",
+   "botones": "umbral: redondeado arriba como la puerta y apoyado en una línea de piso",
+   "familia": "arcos concéntricos del logo y lámpara plana: verdes, tinto y luz ocre",
+   "firma": "la puerta: todo se abre creciendo desde el piso con la forma del arco del logo",
+   "tipografia": {
+    "titulos": "Belleza (la más parecida a sus placas)",
+    "cuerpo": "Hanken Grotesk"
+   },
+   "wow": "Un racimo para el medio de la mesa: cada uva es la foto de un plato, colgado de una parra; tocás una y se abre la puerta del logo con el plato, qué lleva y el precio, siempre del mismo tamaño"
   },
-  "wow": "La semana, servida: la botella sirve una noche por copa (cata, arte, bingo, tarot); el vino sube, cambia la foto, el color y la cápsula para anotarse"
- },
- {
-  "slug": "casa-parra",
-  "nombre": "Casa Parra",
-  "estado": "en curso",
-  "hero": {
-   "arquetipo": "objeto-grafico-propio (la lámpara del salón, enorme)",
-   "animado": true,
-   "botones": 1,
-   "detalle": "La lámpara negra y cobre del salón cuelga gigante y su cono de luz ocupa la pantalla; adentro 'A las ocho se prende la casa.' y el plato que sube desde abajo. En la intro la luz parpadea y se prende"
-  },
-  "navegacion": "dintel: franja oscura arriba como el borde plano del logo, aparece al pasar el hero con Reservar siempre a mano; menú en forma de puerta",
-  "botones": "umbral: redondeado arriba como la puerta y apoyado en una línea de piso",
-  "familia": "arcos concéntricos del logo y lámpara plana: verdes, tinto y luz ocre",
-  "firma": "la puerta: todo se abre creciendo desde el piso con la forma del arco del logo",
-  "tipografia": {
-   "titulos": "Belleza (la más parecida a sus placas)",
-   "cuerpo": "Hanken Grotesk"
-  },
-  "wow": "Un racimo para el medio de la mesa: cada uva es la foto de un plato, colgado de una parra; tocás una y se abre la puerta del logo con el plato, qué lleva y el precio, siempre del mismo tamaño"
- },
   {
    "slug": "the-slow-kale",
    "nombre": "The Slow Kale (TSK)",
@@ -3069,28 +3069,48 @@
    },
    "wow": "Armá tu plato: bowl negro visto desde arriba en 4 o 6 porciones que se llena con 37 ingredientes con foto; tocás o arrastrás, la pantalla cambia de color por paso, el caracol da la vuelta al borde y el aderezo se sirve encima; precio en vivo y al carrito"
   },
-    {
-      "slug": "cafe-nunez",
-      "nombre": "Café Núñez · Café del barrio",
-      "url": "https://cafe-nunez.vercel.app/",
-      "estado": "en curso",
-      "fecha": "2026-12-28",
-      "hero": {
-        "arquetipo": "patron-de-marca (la placa de la marca a pantalla completa)",
-        "animado": true,
-        "botones": 2,
-        "detalle": "Su placa de línea fina redibujada en casilleros: la taza con el chorro y un latte real adentro, 'CAFÉ, SOLCITO & VEREDA.' gigante, la vereda que cambia sola, el sol, las hojas y la rejilla. La intro sube el sol con el logo; el logo vuela a su esquina, el sol a su casillero y desde ahí se dibuja la placa",
-        "mascara_foto": "el cuenco de la taza de su placa"
-      },
-      "navegacion": "sin barra en la portada; la línea del horizonte baja al pasarla y un solcito la recorre según el scroll; menú a pantalla completa que sale como un sol",
-      "botones": "rectángulo salmón donde sale un sol crema al pasar + link subrayado; '+' redondo",
-      "firma": "amanece: todo se descubre en círculo desde una línea de horizonte (fotos, menú, fichas, visor)",
-      "tipografia": {
-        "titulos": "Rakkas (casi la de sus placas)",
-        "cuerpo": "Kumbh Sans"
-      },
-      "wow": "¿Solcito o sombrita?: sombrilla gigante vista desde arriba con seis productos en los gajos; al cambiar de modo se cierra, gira y se abre con otros seis; tocar un gajo lo despliega como abanico hasta llenar la tela, con ficha fija y +",
-      "familia": "placa de marca: petróleo pleno, salmón y dibujo geométrico de línea fina"
-    }
+  {
+   "slug": "cafe-nunez",
+   "nombre": "Café Núñez · Café del barrio",
+   "url": "https://cafe-nunez.vercel.app/",
+   "estado": "en curso",
+   "fecha": "2026-12-28",
+   "hero": {
+    "arquetipo": "patron-de-marca (la placa de la marca a pantalla completa)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Su placa de línea fina redibujada en casilleros: la taza con el chorro y un latte real adentro, 'CAFÉ, SOLCITO & VEREDA.' gigante, la vereda que cambia sola, el sol, las hojas y la rejilla. La intro sube el sol con el logo; el logo vuela a su esquina, el sol a su casillero y desde ahí se dibuja la placa",
+    "mascara_foto": "el cuenco de la taza de su placa"
+   },
+   "navegacion": "sin barra en la portada; la línea del horizonte baja al pasarla y un solcito la recorre según el scroll; menú a pantalla completa que sale como un sol",
+   "botones": "rectángulo salmón donde sale un sol crema al pasar + link subrayado; '+' redondo",
+   "firma": "amanece: todo se descubre en círculo desde una línea de horizonte (fotos, menú, fichas, visor)",
+   "tipografia": {
+    "titulos": "Rakkas (casi la de sus placas)",
+    "cuerpo": "Kumbh Sans"
+   },
+   "wow": "¿Solcito o sombrita?: sombrilla gigante vista desde arriba con seis productos en los gajos; al cambiar de modo se cierra, gira y se abre con otros seis; tocar un gajo lo despliega como abanico hasta llenar la tela, con ficha fija y +",
+   "familia": "placa de marca: petróleo pleno, salmón y dibujo geométrico de línea fina"
+  },
+  {
+   "slug": "vatta-cafe",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "marca-centrada-objetos-alrededor (manos)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "logo vatta gigante en azul sobre manteca y 'Acá se come con la mano.'; seis manos reales recortadas de sus fotos entran desde los bordes con facturas; tocás una y la mano se la lleva",
+    "mascara_foto": "recortes de manos"
+   },
+   "familia": "azul acero, manteca y loza celeste planos, manos y sombras de manos sobre el producto",
+   "navegacion": "la tarjeta de sellos en chiquito es el menú: suma un sello por cada sección vista",
+   "botones": "tarjetita con el lugar del sello; al tocar cae el grano",
+   "firma": "la mano: entra desde el borde, se lleva cosas y su sombra pasa por cada sección",
+   "tipografia": {
+    "titulos": "DM Serif Display",
+    "cuerpo": "Poppins (la de su carta)"
+   },
+   "wow": "La tarjeta que se llena de café: cada café de su Coffee Guide se sirve con su receta en una taza de la tarjeta, la sombra de la mano la sella y con cinco se da vuelta ('Este lo pagamos nosotros')"
+  }
  ]
 }

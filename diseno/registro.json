@@ -2989,7 +2989,7 @@
   {
    "slug": "mago-parrilla",
    "nombre": "MAGO · Parrilla de Mercado",
-   "estado": "en curso",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "tipografia-gigante-sobre-foto (la mano atraviesa la O)",
     "animado": true,
@@ -3004,7 +3004,9 @@
     "titulos": "Sofia Sans Extra Condensed 800 + itálica dorada",
     "cuerpo": "Montserrat"
    },
-   "wow": "¿Qué hay debajo?: bandeja tapada con el paño; se tira con el dedo o el mouse y aparece el plato con precio y el vino de la sommelier; el último es el corte secreto"
+   "wow": "¿Qué hay debajo?: bandeja tapada con el paño; se tira con el dedo o el mouse y aparece el plato con precio y el vino de la sommelier; el último es el corte secreto",
+   "url": "https://mago-parrilla.vercel.app/",
+   "secciones": "hero con la mano y el fuego · ¿qué hay debajo? (wow) · la carta sin trucos (placa hueso con selector noche/mediodía/cava y foto del plato al costado; celu por categorías) · la cava federal (acordeón de provincias de norte a sur con la sommelier) · quién hace el truco (chef, verde) · la sala · Monroe y Montañeses (mapa del kit con el cartel redondo) · pie"
   },
   {
    "slug": "helka-wine-bar",
@@ -3046,7 +3048,15 @@
     "titulos": "Belleza (la más parecida a sus placas)",
     "cuerpo": "Hanken Grotesk"
    },
-   "secciones": ["portada lámpara", "racimo", "carta en puertas", "horno", "noches con bodega", "al fondo hay lugar", "cómo llegar"],
+   "secciones": [
+    "portada lámpara",
+    "racimo",
+    "carta en puertas",
+    "horno",
+    "noches con bodega",
+    "al fondo hay lugar",
+    "cómo llegar"
+   ],
    "wow": "Un racimo para el medio de la mesa: cada uva es la foto de un plato, colgado de una parra; tocás una y se abre la puerta del logo con el plato, qué lleva y el precio, siempre del mismo tamaño"
   },
   {

@@ -3201,7 +3201,11 @@
   {
    "slug": "fraga-bodegon",
    "nombre": "Fraga Bodegón",
-   "estado": "en curso",
+   "estado": "publicada",
+   "url": "https://fraga-chacarita.vercel.app",
+   "fecha": "2026-12-28",
+   "secciones": ["hero", "reservar (días + Woki)", "el mantel (WOW)", "carta es/en", "sale así / vuelve así con reseñas", "la esquina (mosaico + visor)", "remeras", "cómo llegar"],
+   "nota": "Primera demo con la carta en dos idiomas (kit 1.26). fraga-bodegon.vercel.app es de otro desarrollador: la nuestra es fraga-chacarita.",
    "hero": {
     "arquetipo": "mancha-ventana (la salpicadura es la ventana a la comida)",
     "animado": true,

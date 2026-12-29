@@ -3373,9 +3373,9 @@
     "arquetipo": "tablero-en-vivo (la grilla de su avatar con cuencos en las celdas)",
     "animado": true,
     "botones": 2,
-    "detalle": "papel blanco, líneas hechas con las palabras COMIDA (NO TAN) CALLEJERA y Lardo & Rosemary, logo negro gigante y cuencos reales recortados que cambian de celda"
+    "detalle": "papel blanco, logo negro gigante y cuencos reales recortados que cambian de celda"
    },
-   "familia": "papel blanco con grilla de texto de la marca y cuencos reales recortados",
+   "familia": "papel blanco limpio con cuencos reales recortados",
    "navegacion": "nueve puntos que abren un menú de nueve celdas",
    "botones": "una celda entera de la grilla",
    "firma": "la grilla se abre y se cierra: todo sale del centro y vuelve al centro",

@@ -31,13 +31,20 @@ let leafletP = null;
 function cargarLeaflet() {
   if (window.L?.map) return Promise.resolve(window.L);
   if (leafletP) return leafletP;
-  const css = (href, attr) => { if (document.querySelector(`link[${attr}]`)) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; l.setAttribute(attr, ''); document.head.appendChild(l); };
-  css(new URL('vendor/leaflet/leaflet.css', BASE).href, 'data-kit-leaflet');
-  css(new URL('mapa.css', BASE).href, 'data-kit-mapa-css');
+  // devuelve una promesa: el mapa se crea recién con los estilos puestos (si no, nace con alto 0 y queda vacío)
+  const css = (href, attr) => new Promise((ok) => {
+    const ya = document.querySelector(`link[${attr}]`);
+    if (ya?.sheet) return ok();
+    const l = ya || document.createElement('link');
+    l.addEventListener('load', ok, { once: true }); l.addEventListener('error', ok, { once: true }); setTimeout(ok, 4000);
+    if (!ya) { l.rel = 'stylesheet'; l.href = href; l.setAttribute(attr, ''); document.head.appendChild(l); }
+  });
+  const estilos = Promise.all([css(new URL('vendor/leaflet/leaflet.css', BASE).href, 'data-kit-leaflet'),
+    css(new URL('mapa.css', BASE).href, 'data-kit-mapa-css')]);
   leafletP = new Promise((ok, mal) => {
     const s = document.createElement('script');
     s.src = new URL('vendor/leaflet/leaflet.js', BASE).href;
-    s.onload = () => ok(window.L); s.onerror = () => { leafletP = null; mal(new Error('[kit] no cargó Leaflet')); };
+    s.onload = () => estilos.then(() => ok(window.L)); s.onerror = () => { leafletP = null; mal(new Error('[kit] no cargó Leaflet')); };
     document.head.appendChild(s);
   });
   return leafletP;
@@ -71,6 +78,8 @@ async function montar(el, opts = {}) {
   const est = d.tiles ? { url: d.tiles, attr: d.atribucion || OSM.attr, sub: d.subdominios || 'abc' } : OSM;
   const caja = document.createElement('div');
   caja.className = 'kit-mapa';
+  if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+  caja.style.cssText = 'position:absolute;inset:0'; // no depende de que mapa.css haya llegado
   if (d.filtro) caja.style.setProperty('--kit-mapa-filtro', d.filtro);
   el.querySelectorAll(':scope > iframe, :scope > .mapa__pin, :scope > [data-kit-mapa-viejo]').forEach(n => n.remove());
   el.appendChild(caja);

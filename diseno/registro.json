@@ -3306,7 +3306,7 @@
   {
    "slug": "abreboca",
    "nombre": "Abreboca",
-   "estado": "en curso",
+   "estado": "publicada",
    "fecha": "2026-12-28",
    "hero": {
     "arquetipo": "mural-de-azulejos (la foto del patio partida en azulejos dentro del muro de la casa)",
@@ -3324,7 +3324,8 @@
     "cuerpo": "Manrope (la de su carta)",
     "acento": "Cedarville Cursive"
    },
-   "wow": "La cava arma la tabla: ocho piezas colgadas de la cava, ocho pétalos de la flor del logo; cada pieza que descolgás cae como feta real en su pétalo, con precio al centro, y la flor completa es la degustación"
+   "wow": "La cava arma la tabla: ocho piezas colgadas de la cava, ocho pétalos de la flor del logo; cada pieza que descolgás cae como feta real en su pétalo, con precio al centro, y la flor completa es la degustación",
+   "url": "https://abreboca.vercel.app"
   },
   {
    "slug": "sunday-coffee-brunch",

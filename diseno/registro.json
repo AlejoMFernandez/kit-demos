@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-29",
  "nota": "Registro de diseño de las demos publicadas: solo datos de diseño (qué hero, navegación, tipografía y piezas usó cada una). Antes de proponer un moodboard, leerlo y cumplir diseno/catalogo.md. Al publicar una demo, sumar su entrada (scripts/ficha-diseno.py da los datos). La valoración de cada demo está en la rúbrica del proyecto DEMOS, no acá.",
  "demos": [
   {
@@ -3451,7 +3451,8 @@
   {
    "slug": "bodegon-de-florida",
    "nombre": "El Bodegón de Florida",
-   "estado": "en curso",
+   "estado": "publicada",
+   "url": "https://bodegon-de-florida.vercel.app",
    "fecha": "2026-12-29",
    "hero": {
     "arquetipo": "camiseta-a-pantalla-completa (la V del club de punta a punta)",
@@ -3467,7 +3468,16 @@
     "titulos": "Anton (casi la de sus placas)",
     "cuerpo": "Lato (la de su carta)"
    },
-   "wow": "Armá el cinco: cancha de futsal azul con cinco puestos (entrada, guarnición, bebida, postre, plato); se toca o se arrastra desde el banco, cartel de cambio 'Sale / Entra', la pelota hace el pase, comenta el técnico y termina en la planilla del pedido"
+   "wow": "Armá el cinco: cancha de futsal azul con cinco puestos (entrada, guarnición, bebida, postre, plato); se toca o se arrastra desde el banco, cartel de cambio 'Sale / Entra', la pelota hace el pase, comenta el técnico y termina en la planilla del pedido",
+   "secciones": [
+    "hero camiseta",
+    "armá el cinco",
+    "el plantel (carta)",
+    "viene un refuerzo (cenas gourmet)",
+    "el club",
+    "de local / de visitante",
+    "el fixture y mapa"
+   ]
   }
  ]
 }

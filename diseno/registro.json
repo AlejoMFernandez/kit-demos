@@ -3405,6 +3405,26 @@
    "url": "https://lardo-y-rosemary.vercel.app/",
    "secciones": "hero (intro: un taco se abre en su grilla) · nueve cosas, un plato (wow) · carta de 12 celdas (lista en celu) · portadas a pantalla completa que cambian en nueve partes · pop-ups · el lugar (mosaico, visor, reseñas 5/5) · cómo llegar (mapa del kit con un cuenco) · pie",
    "nota": "Suma js/plato-nuevo.js en /admin: el dueño sube la foto 3x3 de los cuencos y se recorta sola, arma la animación y la portada"
+  },
+  {
+   "slug": "til-cafe",
+   "nombre": "Til · Café de especialidad",
+   "estado": "en curso",
+   "hero": {
+    "arquetipo": "objeto-grafico-propio (el nudo que se vuelve firma)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "Una línea enredada se afloja hasta ser la firma 'Til' de su logo y cae como leche en la taza roja real recortada, gigante y centrada; 'Un ratito / de paz.' a los dos lados"
+   },
+   "familia": "salvia pleno con la línea del logo y hojas planas; taza roja como único acento",
+   "navegacion": "sin barra en el hero; al pasarlo, barra con un hilo que se dibuja con el scroll y un nudito que avanza; menú a pantalla completa",
+   "botones": "hoja: dos esquinas redondas opuestas que se cruzan al tocar",
+   "firma": "el nudo que se afloja: líneas enredadas que se calman",
+   "tipografia": {
+    "titulos": "Playfair Display (la de su logo y su carta)",
+    "cuerpo": "Lato (la de su carta)"
+   },
+   "wow": "¿Cuánto tiempo tenés?: elegís de 10 minutos a toda la tarde y la rama se llena de hojas-foto (café, algo rico, un rincón, nada); de a dos cambia la especie según la promo (eucalipto, cerezo, acacia); sin TACC cambia todo; suma al carrito"
   }
  ]
 }

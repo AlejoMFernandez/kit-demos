@@ -3409,7 +3409,8 @@
   {
    "slug": "til-cafe",
    "nombre": "Til · Café de especialidad",
-   "estado": "en curso",
+   "estado": "publicada",
+   "url": "https://til-cafe.vercel.app",
    "hero": {
     "arquetipo": "objeto-grafico-propio (el nudo que se vuelve firma)",
     "animado": true,

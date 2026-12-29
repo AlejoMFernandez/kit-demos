@@ -3426,26 +3426,47 @@
    },
    "wow": "¿Cuánto tiempo tenés?: elegís de 10 minutos a toda la tarde y la rama se llena de hojas-foto (café, algo rico, un rincón, nada); de a dos cambia la especie según la promo (eucalipto, cerezo, acacia); sin TACC cambia todo; suma al carrito"
   },
-    {
-      "slug": "casa-buffalo",
-      "nombre": "Casa Buffalo",
-      "estado": "en curso",
-      "fecha": "2026-12-29",
-      "hero": {
-        "arquetipo": "mascota-en-primer-plano (la cara del búfalo del logo actúa: disimula y para la oreja)",
-        "animado": true,
-        "botones": 1,
-        "detalle": "'Acá no nos interesa el chisme.' sobre menta; pasa un chisme, abre los ojos y le crece esa oreja"
-      },
-      "familia": "búfalo del logo gigante sobre menta plena con la trama en contorno de sus placas",
-      "navegacion": "los dos cuernos sueltos como botón de menú: giran al tocarlos",
-      "botones": "galletita mordida: el mordisco crece al pasar",
-      "firma": "la C que gira y se cierra (cuernos, platos, fotos, menú)",
-      "tipografia": {
-        "titulos": "Geologica 900",
-        "cuerpo": "Albert Sans"
-      },
-      "wow": "¿Qué pidió la mesa de al lado?: seis mesas; tocás una, el búfalo mira, para la oreja, se tapa la boca y cuenta café, comida y chismecito; se suma ese pedido al carrito"
-    }
-  ]
+  {
+   "slug": "casa-buffalo",
+   "nombre": "Casa Buffalo",
+   "estado": "en curso",
+   "fecha": "2026-12-29",
+   "hero": {
+    "arquetipo": "mascota-en-primer-plano (la cara del búfalo del logo actúa: disimula y para la oreja)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "'Acá no nos interesa el chisme.' sobre menta; pasa un chisme, abre los ojos y le crece esa oreja"
+   },
+   "familia": "búfalo del logo gigante sobre menta plena con la trama en contorno de sus placas",
+   "navegacion": "los dos cuernos sueltos como botón de menú: giran al tocarlos",
+   "botones": "galletita mordida: el mordisco crece al pasar",
+   "firma": "la C que gira y se cierra (cuernos, platos, fotos, menú)",
+   "tipografia": {
+    "titulos": "Geologica 900",
+    "cuerpo": "Albert Sans"
+   },
+   "wow": "¿Qué pidió la mesa de al lado?: seis mesas; tocás una, el búfalo mira, para la oreja, se tapa la boca y cuenta café, comida y chismecito; se suma ese pedido al carrito"
+  },
+  {
+   "slug": "bodegon-de-florida",
+   "nombre": "El Bodegón de Florida",
+   "estado": "en curso",
+   "fecha": "2026-12-29",
+   "hero": {
+    "arquetipo": "camiseta-a-pantalla-completa (la V del club de punta a punta)",
+    "animado": true,
+    "botones": 2,
+    "detalle": "'Defensores de la milanesa' gigante, con las letras que se invierten donde pisa la V; cambian la frase y el plato (flan mixto, fritas, ravioles)"
+   },
+   "familia": "camiseta azul y blanca plana con la V del club y platos reales recortados",
+   "navegacion": "el cuello de la camiseta: una V colgada del borde que abre la formación a pantalla completa",
+   "botones": "banderín con punta en V que se da vuelta al pasar",
+   "firma": "la V que baja: todo se descubre con el borde de abajo en V, como quien se calza la camiseta",
+   "tipografia": {
+    "titulos": "Anton (casi la de sus placas)",
+    "cuerpo": "Lato (la de su carta)"
+   },
+   "wow": "Armá el cinco: cancha de futsal azul con cinco puestos (entrada, guarnición, bebida, postre, plato); se toca o se arrastra desde el banco, cartel de cambio 'Sale / Entra', la pelota hace el pase, comenta el técnico y termina en la planilla del pedido"
+  }
+ ]
 }

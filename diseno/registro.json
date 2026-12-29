@@ -3142,7 +3142,7 @@
   },
   {
    "slug": "la-buena-vida-cafe",
-   "estado": "en curso",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "dibujo-de-la-casa (el frente del logo a pantalla completa, día y noche)",
     "animado": true,
@@ -3158,7 +3158,18 @@
     "cuerpo": "League Spartan",
     "acento": "Borel"
    },
-   "wow": "El brindis: la mesa de Una Sera de frente, 30 lugares; tocás un número, sube tu brazo en verde y toda la mesa contesta; se seña el lugar"
+   "wow": "El brindis: la mesa de Una Sera de frente, 30 lugares; tocás un número, sube tu brazo en verde y toda la mesa contesta; se seña el lugar",
+   "url": "https://la-buena-vida-cafe.vercel.app/",
+   "secciones": [
+    "hero (la casa)",
+    "una sera",
+    "carta",
+    "boxes",
+    "cumple",
+    "familia",
+    "como llegar"
+   ],
+   "nota": "Primer mapa de lugares numerados del kit (1.27): eventos con lugares, seña y aConfirmar."
   },
   {
    "slug": "emilia-cafe",

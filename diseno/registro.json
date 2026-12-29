@@ -3271,7 +3271,7 @@
   {
    "slug": "w-bar-de-tapas",
    "nombre": "W · Bar de Tapas y Vinos",
-   "estado": "en curso",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "objeto-grafico-propio (la venda de la cata a ciegas)",
     "animado": true,
@@ -3284,7 +3284,11 @@
    "tipografia": {
     "titulos": "Girassol (las cuñas de la W)",
     "cuerpo": "Albert Sans"
-   }
+   },
+   "url": "https://w-bar-de-tapas.vercel.app/",
+   "navegacion": "barra-venda: una cinta de oro que aparece al pasar el hero (Tu cava / Menú / Reservar) y menú a pantalla completa",
+   "botones": "listonado: listones verticales como los de la W del logo",
+   "secciones": "hero (intro: la venda tapa la pantalla y se corre) · la cata a ciegas (wow) · carta con ficha de plato · la pared (vinoteca de 61 vinos con filtros) · noches (catas con cupo, SOUR, vinilos) · under · el salón (mosaico y visor de 18) · cómo llegar (mapa del kit) · pie"
   },
   {
    "slug": "abreboca",

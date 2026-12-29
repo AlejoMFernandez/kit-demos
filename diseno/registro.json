@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "emilia-cafe",
-   "estado": "en curso",
+   "estado": "publicada",
    "hero": {
     "arquetipo": "mascota-gigante (la nena abraza el producto)",
     "animado": true,
@@ -3188,7 +3188,9 @@
     "titulos": "Shantell Sans itálica 800 (casi la de sus placas)",
     "cuerpo": "Urbanist (por Cocomat)"
    },
-   "wow": "¿Qué te traigo?: la nena sostiene una bandeja de frente; elegís uno de sus 8 combos y la bebida y cambia lo que lleva; ficha fija con precio y precio por separado; suma al pedido"
+   "wow": "¿Qué te traigo?: la nena sostiene una bandeja de frente; elegís uno de sus 8 combos y la bebida y cambia lo que lleva; ficha fija con precio y precio por separado; suma al pedido",
+   "url": "https://somosemiliacafe.vercel.app/",
+   "secciones": "hero (intro: la nena se asoma) · tira de horarios · ¿qué te traigo? (wow: bandeja con 8 combos) · carta en 4 láminas (una sección por vez en celu) · brunch · cajas · locales con mapa del kit y dos pines · pie"
   },
   {
    "slug": "dieztreinta",

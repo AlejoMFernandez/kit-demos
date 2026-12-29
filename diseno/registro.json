@@ -3257,7 +3257,7 @@
   {
    "slug": "callaci-pizza",
    "nombre": "Callaci Pizza",
-   "estado": "lista, falta deploy",
+   "estado": "publicada",
    "fecha": "2026-12-28",
    "hero": {
     "arquetipo": "personaje-a-pantalla-completa (el torso del pizzero, el delantal es el cartel)",

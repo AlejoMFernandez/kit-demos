@@ -3428,36 +3428,36 @@
    "wow": "¿Cuánto tiempo tenés?: elegís de 10 minutos a toda la tarde y la rama se llena de hojas-foto (café, algo rico, un rincón, nada); de a dos cambia la especie según la promo (eucalipto, cerezo, acacia); sin TACC cambia todo; suma al carrito"
   },
   {
-      "slug": "casa-buffalo",
-      "nombre": "Casa Buffalo",
-      "estado": "publicada",
-      "fecha": "2026-12-29",
-      "hero": {
-        "arquetipo": "mascota-en-primer-plano (la cara del búfalo del logo actúa: disimula y para la oreja)",
-        "animado": true,
-        "botones": 1,
-        "detalle": "'Acá no nos interesa el chisme.' sobre menta; pasa un chisme, abre los ojos y le crece esa oreja"
-      },
-      "familia": "búfalo del logo gigante sobre menta plena con la trama en contorno de sus placas",
-      "navegacion": "los dos cuernos sueltos como botón de menú: giran al tocarlos",
-      "botones": "galletita mordida: el mordisco crece al pasar",
-      "firma": "la C que gira y se cierra (cuernos, platos, fotos, menú)",
-      "tipografia": {
-        "titulos": "Geologica 900",
-        "cuerpo": "Albert Sans"
-      },
-      "wow": "¿Qué pidió la mesa de al lado?: seis mesas; tocás una, el búfalo mira, para la oreja, se tapa la boca y cuenta café, comida y chismecito; se suma ese pedido al carrito",
-      "url": "https://casa-buffalo.vercel.app",
-      "secciones": [
-        "portada",
-        "las mesas (wow)",
-        "carta en dos láminas",
-        "por las dudas, sin caras (barra)",
-        "4,9 en Google",
-        "cómo llegar"
-      ],
-      "nota": "Las mesas son una sección de la carta con campos propios (café, plato, chismecito): se editan desde el panel. En desktop la carta abre una lámina y la otra asoma como lomo vertical (su COMIDAS en vertical). Pedido solo al panel: el local no publica WhatsApp."
-    },
+   "slug": "casa-buffalo",
+   "nombre": "Casa Buffalo",
+   "estado": "publicada",
+   "fecha": "2026-12-29",
+   "hero": {
+    "arquetipo": "mascota-en-primer-plano (la cara del búfalo del logo actúa: disimula y para la oreja)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "'Acá no nos interesa el chisme.' sobre menta; pasa un chisme, abre los ojos y le crece esa oreja"
+   },
+   "familia": "búfalo del logo gigante sobre menta plena con la trama en contorno de sus placas",
+   "navegacion": "los dos cuernos sueltos como botón de menú: giran al tocarlos",
+   "botones": "galletita mordida: el mordisco crece al pasar",
+   "firma": "la C que gira y se cierra (cuernos, platos, fotos, menú)",
+   "tipografia": {
+    "titulos": "Geologica 900",
+    "cuerpo": "Albert Sans"
+   },
+   "wow": "¿Qué pidió la mesa de al lado?: seis mesas; tocás una, el búfalo mira, para la oreja, se tapa la boca y cuenta café, comida y chismecito; se suma ese pedido al carrito",
+   "url": "https://casa-buffalo.vercel.app",
+   "secciones": [
+    "portada",
+    "las mesas (wow)",
+    "carta en dos láminas",
+    "por las dudas, sin caras (barra)",
+    "4,9 en Google",
+    "cómo llegar"
+   ],
+   "nota": "Las mesas son una sección de la carta con campos propios (café, plato, chismecito): se editan desde el panel. En desktop la carta abre una lámina y la otra asoma como lomo vertical (su COMIDAS en vertical). Pedido solo al panel: el local no publica WhatsApp."
+  },
   {
    "slug": "bodegon-de-florida",
    "nombre": "El Bodegón de Florida",
@@ -3520,6 +3520,39 @@
     "cómo llegar"
    ],
    "nota": "Primer centro de estética y primer uso del modo salón del kit (1.28)."
+  },
+  {
+   "slug": "el-bodegon-hostal-boutique",
+   "nombre": "El Bodegón Hostal Boutique",
+   "estado": "publicada",
+   "experimento": "A",
+   "url": "https://el-bodegon-punta-del-diablo.vercel.app",
+   "fecha": "2026-12-31",
+   "hero": {
+    "arquetipo": "pared-continua (la pared de la foto del comedor se funde con el fondo y el título queda escrito en ella)",
+    "animado": true,
+    "botones": 1,
+    "detalle": "'Solo para grandes. Se desayuna como chicos.' sobre la pared clara; abajo, las mesas y sillas de colores; el posavasos del logo entra rodando con el 9,5 de Booking",
+    "mascara_foto": "fundido arriba"
+   },
+   "familia": "mesas pintadas planas (tapa clara, canto oscuro) en amarillo, lima, turquesa y frambuesa sobre pared lavanda claro",
+   "navegacion": "logo + Menú con tres tablitas; menú a pantalla completa con una mesa de color por sección; barra fija al pasar el hero",
+   "botones": "tabla pintada con canto que baja al apretarla",
+   "firma": "se arrima: todo entra de costado y frena como una silla; intro con las cuatro tablas del respaldo que cruzan la pantalla",
+   "tipografia": {
+    "titulos": "Henny Penny (la del logo)",
+    "cuerpo": "Karla"
+   },
+   "wow": "El desayuno se arma solo: mesa larga de tres colores vista de frente; seis fotos redondas con los aros del posavasos llegan de a una y al final se acercan dos sillas ('Faltan ustedes dos.')",
+   "secciones": [
+    "hero",
+    "reservas (calendario propio + color preferido)",
+    "habitaciones por color",
+    "desayuno (WOW)",
+    "galería: cada mesa es un lugar",
+    "cómo llegar"
+   ],
+   "nota": "Calendario dibujado por la demo y conectado al módulo estadías (store.createEstadia); tarifas vacías hasta que el dueño las cargue."
   }
  ]
 }

@@ -730,3 +730,7 @@ body { margin: 0; background: var(--kit-bg); color: var(--kit-text); font-family
 @media(min-width:1000px){.kad-ev:has(.kad-lugs){grid-template-columns:190px minmax(0,1fr) 220px}.kad-ev:has(.kad-lugs) .kad-ev__acc{grid-column:1/-1}}
 /* formulario del evento (kit 1.25): aire entre campos */
 .kad-form { display: grid; gap: 14px; }
+
+/* salón (kit 1.28): diseño o pedido de la clienta en el turno */
+.kad-cc__nota{white-space:pre-line;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--kit-primary,#111) 9%,transparent);font-weight:600}
+.kad-est-tf__extra[hidden]{display:none}

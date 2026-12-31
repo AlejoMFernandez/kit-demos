@@ -18,9 +18,9 @@ export function panelCanchas(ctx, { hoy, render }) {
   const titulo = (x) => {
     if (x.origen === 'bloqueo') return `${t('canBloqueado')}${x.motivo ? ` · ${x.motivo}` : ''}`;
     const d = dep(x.deporte); if (!d) return x.canchas.map(c => nombreCancha(C, c)).join(' + ');
-    return d.combinada ? d.nombre : nombreCancha(C, x.unidad || x.canchas[0]);
+    return d.combinada ? d.nombre : C.salon ? `${d.nombre} · ${nombreCancha(C, x.unidad || x.canchas[0])}` : nombreCancha(C, x.unidad || x.canchas[0]);
   };
-  const tipo = (x) => x.origen === 'bloqueo' ? 'bloqueo' : x.origen === 'abono' ? 'abono' : x.origen === 'web' ? (x.pagoEstado === 'aprobado' ? 'web' : 'webpend') : 'wa';
+  const tipo = (x) => x.origen === 'bloqueo' ? 'bloqueo' : x.origen === 'abono' ? 'abono' : x.origen === 'web' ? (x.pagoEstado === 'aprobado' || (C.salon && x.estado !== 'pendiente') ? 'web' : 'webpend') : 'wa';
   const wa = (x, clave = 'canWADueno', extra = {}) => x.telefono ? linkWhatsApp(x.telefono, t(clave, { negocio: config.nombre, cancha: titulo(x), fecha: fCorta(x.fecha), desde: hhmm(x.desde), nombre: (x.nombre || '').split(' ')[0], ...extra })).url : '';
 
   // ---------- grilla
@@ -38,14 +38,14 @@ export function panelCanchas(ctx, { hoy, render }) {
       const grupos = []; idx.forEach(i => { const g = grupos[grupos.length - 1]; if (g && i === g[g.length - 1] + 1) g.push(i); else grupos.push([i]); });
       grupos.forEach(g => bloques.push(`<button type="button" class="kad-cb kad-cb--${tipo(o)}${o.estado === 'pendiente' ? ' is-pend' : ''}${o.estado === 'jugado' ? ' is-jugado' : ''}${g.length > 1 ? ' is-comb' : ''}" data-c-id="${esc(o.id)}"
         style="left:${pct(o.desde).toFixed(3)}%;width:${(pct(o.hasta) - pct(o.desde)).toFixed(3)}%;top:${g[0] * H + 4}px;height:${g.length * H - 8}px"
-        title="${esc(`${titulo(o)} · ${hhmm(o.desde)}–${hhmm(o.hasta)} · ${o.nombre || ''}`)}"><b>${esc(o.origen === 'abono' ? `★ ${o.nombre}` : o.origen === 'bloqueo' ? t('canBloqueado') : (o.nombre || t(`origen_${o.origen}`)))}</b><span>${esc(o.origen === 'bloqueo' ? (o.motivo || '') : dep(o.deporte)?.combinada ? dep(o.deporte).nombre : `${hhmm(o.desde)} · ${t(`origen_${o.origen}`) || ''}`)}</span></button>`));
+        title="${esc(`${titulo(o)} · ${hhmm(o.desde)}–${hhmm(o.hasta)} · ${o.nombre || ''}`)}"><b>${esc(o.origen === 'abono' ? `★ ${o.nombre}` : o.origen === 'bloqueo' ? t('canBloqueado') : (o.nombre || t(`origen_${o.origen}`)))}</b><span>${esc(o.origen === 'bloqueo' ? (o.motivo || '') : dep(o.deporte)?.combinada ? dep(o.deporte).nombre : C.salon ? `${hhmm(o.desde)} · ${dep(o.deporte)?.nombre || ''}` : `${hhmm(o.desde)} · ${t(`origen_${o.origen}`) || ''}`)}</span></button>`));
     });
     return `<div class="kad-cg-scroll"><div class="kad-cg">
       <div class="kad-cg__horas"><span></span><div class="kad-cg__track">${horas.map(m => `<i style="left:${pct(m)}%">${m >= 1440 ? '24' : hhmm(m).slice(0, 2)}</i>`).join('')}</div></div>
       <div class="kad-cg__cuerpo">
         <div class="kad-cg__nombres">${filas.map(f => `<span style="height:${H}px">${esc(f.nombre)}</span>`).join('')}</div>
         <div class="kad-cg__track kad-cg__area" style="height:${filas.length * H}px" data-c-area>
-          ${picoIni < fin ? `<div class="kad-cg__pico" style="left:${pct(picoIni)}%;right:0"></div>` : ''}
+          ${!C.salon && picoIni < fin ? `<div class="kad-cg__pico" style="left:${pct(picoIni)}%;right:0"></div>` : ''}
           ${horas.map(m => `<i class="kad-cg__l" style="left:${pct(m)}%"></i>`).join('')}
           ${filas.map((f, i) => `<div class="kad-cg__fila" style="top:${i * H}px;height:${H}px" data-c-fila="${esc(f.id)}"></div>`).join('')}
           ${bloques.join('')}
@@ -56,11 +56,12 @@ export function panelCanchas(ctx, { hoy, render }) {
 
   function tarjeta(x, acciones = true) {
     const link = wa(x);
-    const pago = x.origen === 'web' ? (x.pagoEstado === 'aprobado' ? `${t('canPagado')} ${x.sena ? ctx.money(x.sena) : ''}` : x.pagoEstado === 'cobrado' ? t('cobrado') : x.pago === 'mercadopago' ? t('canPagoPend') : t('canEnComplejo')) : '';
+    const pago = C.salon ? (x.pagoEstado === 'cobrado' ? t('cobrado') : '') : x.origen === 'web' ? (x.pagoEstado === 'aprobado' ? `${t('canPagado')} ${x.sena ? ctx.money(x.sena) : ''}` : x.pagoEstado === 'cobrado' ? t('cobrado') : x.pago === 'mercadopago' ? t('canPagoPend') : t('canEnComplejo')) : '';
     return `<article class="kad-cc" data-c-card="${esc(x.id)}">
       <div class="kad-cc__h"><b class="kad-cc__hora">${hhmm(x.desde)}</b><div class="kad-cc__tx"><b>${esc(titulo(x))}</b><span>${esc(fCorta(x.fecha))} · ${esc(x.nombre || '')}${x.origen !== 'bloqueo' ? ` · ${esc(t(`origen_${x.origen}`))}` : ''}</span></div>
         <span class="kad-cc__tag kad-cc__tag--${tipo(x)}">${esc(x.estado === 'pendiente' ? t('pendiente') : x.origen === 'abono' ? t('canAbonoLbl') : t(`origen_${x.origen}`))}</span></div>
       ${(() => { const ps = [x.total != null ? ctx.money(x.total) : '', (x.extras || []).length ? esc(x.extras.map(l => `${l.cant} × ${l.nombre}`).join(', ')) : '', pago ? esc(pago) : '', x.sena && x.pagoEstado === 'aprobado' && x.total != null ? `${esc(t('canResto'))} ${ctx.money(x.total - x.sena)}` : ''].filter(Boolean); return ps.length ? `<p class="kad-cc__sub">${ps.join(' · ')}</p>` : ''; })()}
+      ${x.comentario ? `<p class="kad-cc__sub kad-cc__nota">${esc(x.comentario)}</p>` : ''}
       ${acciones ? `<div class="kad-cc__acc">
         ${x.estado === 'pendiente' ? `<button type="button" class="kit-btn kit-btn--sm" data-c-estado="confirmada">${esc(t('canConfirmar'))}</button>` : ''}
         ${x.origen !== 'abono' && x.origen !== 'bloqueo' && x.estado !== 'pendiente' && x.pagoEstado !== 'cobrado' ? `<button type="button" class="kit-btn kit-btn--sm kit-btn--ghost" data-c-cobre>${esc(t('canCobreResto'))}</button>` : ''}
@@ -83,7 +84,9 @@ export function panelCanchas(ctx, { hoy, render }) {
     const minutosOcup = ocup.reduce((s, o) => s + o.canchas.length * (Math.min(o.hasta, fin) - Math.max(o.desde, ini)), 0);
     const senas = turnos.filter(x => x.fecha === F && ACTIVO(x) && x.origen === 'web' && x.pagoEstado === 'aprobado').length;
     let libres = 0;
-    C.deportes.filter(d => !d.combinada).forEach(d => d.canchas.forEach(c => inicios(C, config.horarios, F, d.id).forEach(m => {
+    // salón: horas sueltas libres por profesional
+    if (C.salon && F >= ahora.fecha) C.canchas.forEach(c => { for (let m = ini; m < fin; m += 60) if (!(F === ahora.fecha && m < ahora.min) && libre(ocup, [c.id], F, m, m + 60)) libres++; });
+    C.deportes.filter(d => !d.combinada && !C.salon).forEach(d => d.canchas.forEach(c => inicios(C, config.horarios, F, d.id).forEach(m => {
       if (F === ahora.fecha && m < ahora.min) return; if (F < ahora.fecha) return;
       if (libre(ocup, [c], F, m, m + d.duracion)) libres++;
     })));
@@ -102,11 +105,11 @@ export function panelCanchas(ctx, { hoy, render }) {
       <div class="kad-ck">
         <div><span>${esc(t('canTurnosHoy'))}</span><b>${jugables.length}</b></div>
         <div><span>${esc(t('canOcupacion'))}</span><b>${minutosTot ? Math.round(minutosOcup / minutosTot * 100) : 0}%</b></div>
-        <div><span>${esc(t('canSenasCobradas'))}</span><b>${senas}</b></div>
-        <div><span>${esc(t('canLibresAhora'))}</span><b class="is-ok">${libres}</b></div>
+        ${C.salon ? `<div><span>${esc(t('canPendientes'))}</span><b>${pend.length}</b></div>` : `<div><span>${esc(t('canSenasCobradas'))}</span><b>${senas}</b></div>`}
+        <div><span>${esc(C.salon ? 'Horas libres' : t('canLibresAhora'))}</span><b class="is-ok">${libres}</b></div>
       </div>
       <section class="kad-card-box kad-cg-box">
-        <div class="kad-cg-ley"><span class="kad-cb kad-cb--web">${esc(t('origen_web'))} · ${esc(t('canPagado').toLowerCase())}</span><span class="kad-cb kad-cb--webpend">${esc(t('origen_web'))} · ${esc(t('pendiente').toLowerCase())}</span><span class="kad-cb kad-cb--wa">WhatsApp / ${esc(t('origen_mostrador').toLowerCase())}</span><span class="kad-cb kad-cb--abono">★ ${esc(t('canAbonoLbl'))}</span><span class="kad-cb kad-cb--bloqueo">${esc(t('canBloqueado'))}</span><span class="kad-cg-ley__pico">${esc(t('canPico'))}</span></div>
+        <div class="kad-cg-ley"><span class="kad-cb kad-cb--web">${esc(t('origen_web'))}${C.salon ? '' : ` · ${esc(t('canPagado').toLowerCase())}`}</span><span class="kad-cb kad-cb--webpend">${esc(t('origen_web'))} · ${esc(t('pendiente').toLowerCase())}</span><span class="kad-cb kad-cb--wa">WhatsApp / ${esc(t('origen_mostrador').toLowerCase())}</span><span class="kad-cb kad-cb--abono">★ ${esc(t('canAbonoLbl'))}</span><span class="kad-cb kad-cb--bloqueo">${esc(t('canBloqueado'))}</span>${C.salon ? '' : `<span class="kad-cg-ley__pico">${esc(t('canPico'))}</span>`}</div>
         ${grilla(ocup, F, ini, fin)}
       </section>
       <div class="kad-est-cols kad-cc-cols">
@@ -118,13 +121,13 @@ export function panelCanchas(ctx, { hoy, render }) {
           ${abonosAct.length ? `<ul class="kad-ca">${abonosAct.map(a => `<li><b>${esc(t('canSemana')[a.dow])} ${hhmm(a.hora)}</b><span>${esc(dep(a.deporte)?.combinada ? dep(a.deporte).nombre : nombreCancha(C, a.unidad))} · ${esc(a.nombre)}</span><button type="button" class="kit-btn kit-btn--sm kit-btn--ghost kit-btn--danger-t" data-c-baja="${esc(a.id)}">${esc(t('canDarBaja'))}</button></li>`).join('')}</ul>` : `<p class="kad-vacio">—</p>`}
         </section>
         <section class="kad-card-box"><h2>${esc(t('canTarifas'))}</h2>
-          <div class="kad-est-scroll"><table class="kad-tf-tabla"><thead><tr><th></th><th scope="col">${esc(t('canNoPico'))}</th><th scope="col">${esc(t('canPico'))}</th></tr></thead><tbody>
+          <div class="kad-est-scroll"><table class="kad-tf-tabla">${C.salon ? '' : `<thead><tr><th></th><th scope="col">${esc(t('canNoPico'))}</th><th scope="col">${esc(t('canPico'))}</th></tr></thead>`}<tbody>
           ${C.deportes.map(d => `<tr><th scope="row">${esc(d.nombre)}<small>${d.duracion % 60 ? `${Math.floor(d.duracion / 60)}:${String(d.duracion % 60).padStart(2, '0')} h` : `${d.duracion / 60} h`}</small></th>
             <td><input class="kad-tf" inputmode="numeric" data-c-tf="${esc(d.id)}|noPico" value="${tf[d.id]?.noPico ?? ''}" aria-label="${esc(`${d.nombre} · ${t('canNoPico')}`)}"></td>
-            <td><input class="kad-tf" inputmode="numeric" data-c-tf="${esc(d.id)}|pico" value="${tf[d.id]?.pico ?? ''}" aria-label="${esc(`${d.nombre} · ${t('canPico')}`)}"></td></tr>`).join('')}
+            ${C.salon ? '' : `<td><input class="kad-tf" inputmode="numeric" data-c-tf="${esc(d.id)}|pico" value="${tf[d.id]?.pico ?? ''}" aria-label="${esc(`${d.nombre} · ${t('canPico')}`)}"></td>`}</tr>`).join('')}
           ${C.extras.map(x => `<tr><th scope="row">${esc(x.nombre)}<small>${esc(t('canExtrasPrecio'))}</small></th><td colspan="2"><input class="kad-tf" inputmode="numeric" data-c-tfx="${esc(x.id)}" value="${tf.extras?.[x.id] ?? ''}" aria-label="${esc(x.nombre)}"></td></tr>`).join('')}
           </tbody></table></div>
-          <div class="kad-est-tf__extra"><label class="kit-field"><span>${esc(t('canPicoDesde'))}</span><input class="kad-tf" type="time" step="1800" data-c-pico value="${esc(tf.picoDesde)}"></label>
+          <div class="kad-est-tf__extra"${C.salon ? ' hidden' : ''}><label class="kit-field"><span>${esc(t('canPicoDesde'))}</span><input class="kad-tf" type="time" step="1800" data-c-pico value="${esc(tf.picoDesde)}"></label>
             <label class="kit-field"><span>${esc(t('canSenaPct'))}</span><input class="kad-tf" inputmode="numeric" data-c-sena value="${tf.sena ?? ''}"></label></div>
           <p class="kad-hint">${esc(t('canPicoNota'))}</p>
         </section>
@@ -220,7 +223,7 @@ export function panelCanchas(ctx, { hoy, render }) {
       <fieldset class="kad-cbx"><legend class="kit-label">${esc(t('canCancha'))}</legend>
         <label><input type="checkbox" data-todas checked> ${esc(t('canTodas'))}</label>
         ${C.canchas.map(c => `<label><input type="checkbox" name="canchas" value="${esc(c.id)}" checked> ${esc(c.nombre)}</label>`).join('')}</fieldset>
-      <label class="kit-field"><span>${esc(t('canMotivo'))}</span><input name="motivo" maxlength="40" value="lluvia"></label>
+      <label class="kit-field"><span>${esc(t('canMotivo'))}</span><input name="motivo" maxlength="40" value="${C.salon ? '' : 'lluvia'}"></label>
       <p class="kit-msg" role="alert" hidden></p>
       <button class="kit-btn kit-btn--block kit-btn--big">${esc(t('canBloquear'))}</button></form>`);
     const p = popup({ titulo: t('canBloquear'), contenido: f, clase: 'kit-pop--sm' });
@@ -231,7 +234,7 @@ export function panelCanchas(ctx, { hoy, render }) {
     f.addEventListener('submit', async (ev) => {
       ev.preventDefault(); const msg = $('.kit-msg', f);
       const canchas = $$('[name=canchas]:checked', f).map(c => c.value);
-      const fecha = f.fecha.value; const desde = Number(f.desde.value); const hasta = Number(f.hasta.value); const motivo = f.motivo.value.trim() || 'lluvia';
+      const fecha = f.fecha.value; const desde = Number(f.desde.value); const hasta = Number(f.hasta.value); const motivo = f.motivo.value.trim() || (C.salon ? '' : 'lluvia');
       if (!canchas.length || !(hasta > desde)) { msg.textContent = t('error'); msg.hidden = false; return; }
       const [turnos, abonos] = await Promise.all([store.getTurnosCancha(), store.getAbonosCancha()]);
       const afectados = ocupacionDia(turnos, abonos, fecha).filter(o => o.origen !== 'bloqueo' && o.canchas.some(c => canchas.includes(c)) && o.desde < hasta && desde < o.hasta);

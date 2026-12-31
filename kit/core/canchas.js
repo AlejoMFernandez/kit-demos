@@ -28,10 +28,12 @@ export function configCanchas(config = {}) {
   }));
   return {
     canchas, deportes,
+    // salón (kit 1.28): las "canchas" son profesionales o mesas y los "deportes", servicios. Sin hora pico ni seña.
+    salon: C.rubro === 'salon', demoNombres: C.demoNombres || null,
     tarifas: C.tarifas || {},
     pico: { desde: '18:00', findes: true, feriados: true, ...(C.pico || {}) },
     feriados: C.feriados || config.feriados || [],
-    sena: C.sena ?? 30,
+    sena: C.sena ?? (C.rubro === 'salon' ? 0 : 30),
     extras: C.extras || [],
     diasAdelante: C.diasAdelante || 14,
     anticipacionMin: C.anticipacionMin ?? 30,
@@ -57,7 +59,7 @@ export const deportesDeCancha = (cfg, canchaId) => cfg.deportes.filter(d => d.ca
 export function inicios(cfg, horarios, fecha, depId) {
   const d = deporteDe(cfg, depId); if (!d) return [];
   const out = [];
-  franjas(horarios, fecha).forEach(([a, b]) => { for (let m = a; m + d.duracion <= b; m += d.duracion) out.push(m); });
+  franjas(horarios, fecha).forEach(([a, b]) => { for (let m = a; m + d.duracion <= b; m += d.cada || d.duracion) out.push(m); });
   return out;
 }
 
@@ -69,6 +71,7 @@ export function ventanaDia(horarios, fecha) {
 
 // ---------- precios
 export function esPico(cfg, fecha, desde, picoDesde) {
+  if (cfg.salon) return false;
   const w = diaSemana(fecha);
   if (cfg.pico.findes && (w === 0 || w === 6)) return true;
   if (cfg.pico.feriados && cfg.feriados.includes(fecha)) return true;
@@ -157,24 +160,36 @@ export function ocupacionDemo(cfg, horarios, hoy, ahoraMin = 0, abonos = []) {
       if (!ok(d.canchas, m, d.duracion)) return;
       turnos.push(demoTurno(d, d.id, d.canchas, f, m, i, turnos.length));
     }));
+    // salón: cada profesional hace servicios distintos, así la agenda de ejemplo se ve como un día real
+    if (cfg.salon) {
+      cfg.canchas.forEach(c => franjas(horarios, f).forEach(([a, b]) => { for (let m = a; m < b; m += 60) {
+        const ds = cfg.deportes.filter(d => d.canchas.includes(c.id) && m + d.duracion <= b); const k = hash(`${c.id}|${f}|${m}`);
+        if (!ds.length || k > 520) continue;
+        const d = ds[hash(`${m}${f}${c.id}s`) % ds.length];
+        if (ok([c.id], m, d.duracion)) turnos.push(demoTurno(d, c.id, [c.id], f, m, i, turnos.length, cfg));
+      } }));
+      continue;
+    }
     cfg.deportes.filter(d => !d.combinada).forEach(d => d.canchas.forEach(c => inicios(cfg, horarios, f, d.id).forEach(m => {
       const w = diaSemana(f); const finde = w === 0 || w === 6;
       const prob = m >= 18 * 60 ? 560 : m >= 12 * 60 ? 260 : 170;
       if (hash(`${c}|${f}|${m}`) > prob + (finde ? 180 : 0)) return;
       if (!ok([c], m, d.duracion)) return;
-      turnos.push(demoTurno(d, c, [c], f, m, i, turnos.length));
+      turnos.push(demoTurno(d, c, [c], f, m, i, turnos.length, cfg));
     })));
   }
   return turnos.map(t => (t.fecha < hoy || (t.fecha === hoy && t.hasta <= ahoraMin) ? { ...t, estado: 'jugado' } : t));
 }
-function demoTurno(d, unidad, canchas, fecha, m, i, n) {
+function demoTurno(d, unidad, canchas, fecha, m, i, n, cfg = {}) {
+  const NN = cfg.demoNombres || NOMBRES;
   const k = hash(`${unidad}${fecha}${m}o`);
   const origen = k < 420 ? 'web' : k < 760 ? 'whatsapp' : 'mostrador';
-  return { id: `demo-${unidad}-${fecha}-${m}`, codigo: '', deporte: d.id, unidad, canchas, fecha, desde: m, hasta: m + d.duracion, nombre: NOMBRES[(n + k) % NOMBRES.length],
-    telefono: '', extras: [], origen, pago: origen === 'web' ? 'mercadopago' : 'complejo', pagoEstado: origen === 'web' ? 'aprobado' : 'a_coordinar', estado: 'confirmada', demo: true, creado: new Date().toISOString() };
+  return { id: `demo-${unidad}-${fecha}-${m}`, codigo: '', deporte: d.id, unidad, canchas, fecha, desde: m, hasta: m + d.duracion, nombre: NN[(cfg.salon ? n : n + k) % NN.length],
+    telefono: '', extras: [], origen, pago: origen === 'web' && !cfg.salon ? 'mercadopago' : 'complejo', pagoEstado: origen === 'web' && !cfg.salon ? 'aprobado' : 'a_coordinar', estado: 'confirmada', demo: true, creado: new Date().toISOString() };
 }
 export function abonosDemo(cfg) {
   const out = [];
+  if (cfg.salon) return out;
   const pad = cfg.deportes.find(d => !d.combinada && d.duracion >= 80); const fut = cfg.deportes.find(d => !d.combinada && d.duracion < 80);
   if (pad?.canchas[0]) out.push({ id: 'demo-ab1', deporte: pad.id, unidad: pad.canchas[0], canchas: [pad.canchas[0]], dow: 2, hora: 20 * 60, duracion: pad.duracion, nombre: 'Los del martes', telefono: '', estado: 'activo', liberadas: [], demo: true });
   if (pad?.canchas[1]) out.push({ id: 'demo-ab2', deporte: pad.id, unidad: pad.canchas[1], canchas: [pad.canchas[1]], dow: 4, hora: 18 * 60 + 30, duracion: pad.duracion, nombre: 'Fernández', telefono: '', estado: 'activo', liberadas: [], demo: true });

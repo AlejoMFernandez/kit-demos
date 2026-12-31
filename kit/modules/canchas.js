@@ -139,7 +139,7 @@ export function initCanchas(ctx, opts = {}) {
     if (!d || !sel.fecha || sel.desde == null || !sel.unidad || !api.libre(d.id, sel.unidad, sel.fecha, sel.desde)) throw falla('sin_lugar', t('canOcupado'));
     let tn;
     try {
-      tn = await store.createTurnoCancha({ deporte: d.id, unidad: sel.unidad, fecha: sel.fecha, desde: sel.desde, extras: sel.extras || {}, nombre, telefono, pago, origen: 'web' });
+      tn = await store.createTurnoCancha({ deporte: d.id, unidad: sel.unidad, fecha: sel.fecha, desde: sel.desde, extras: sel.extras || {}, nombre, telefono, pago, origen: 'web', comentario: String(datos.comentario || '').trim().slice(0, 400) });
     } catch (err) {
       if (err.code === 'sin_lugar' || /sin_lugar/.test(err.message)) { cargar(); throw falla('sin_lugar', t('canOcupado')); }
       console.error('[kit] cancha', err); throw falla('error', t('error'));
@@ -166,9 +166,9 @@ export function initCanchas(ctx, opts = {}) {
   function resumenDe(x) {
     return { codigo: x.codigo, cancha: titulo(x.deporte, x.unidad), fecha: fLarga(x.fecha), desde: hhmm(x.desde), hasta: hhmm(x.hasta), nombre: x.nombre,
       extras: (x.extras || []).map(l => `${l.cant} × ${l.nombre}`).join(', '), total: x.total != null ? ctx.money(x.total) : t('sinPrecio'),
-      sena: x.sena ? ctx.money(x.sena) : '', resto: x.total != null ? ctx.money(x.total - (x.sena || 0)) : '', negocio: config.nombre, turno: x };
+      sena: x.sena ? ctx.money(x.sena) : '', resto: x.total != null ? ctx.money(x.total - (x.sena || 0)) : '', negocio: config.nombre, servicio: dep(x.deporte)?.nombre || '', profesional: uNombre(x.deporte, x.unidad), comentario: x.comentario || '', turno: x };
   }
-  const mensajeWA = (r, pago) => [t('canWA', r), r.extras ? `${t('canExtras')}: ${r.extras}` : '', t(pago === 'mercadopago' ? 'canWAPagoMP' : 'canWAPagoAlla', r)].filter(Boolean).join('\n');
+  const mensajeWA = (r, pago) => [t('canWA', r), r.extras ? `${t('canExtras')}: ${r.extras}` : '', r.comentario || '', C.salon ? '' : t(pago === 'mercadopago' ? 'canWAPagoMP' : 'canWAPagoAlla', r)].filter(Boolean).join('\n');
 
   function listo(turno, resumen, pago, waUrl) {
     document.querySelectorAll('.kit-pop--can').forEach(p => p.querySelector('[data-close]')?.click());

@@ -586,3 +586,21 @@ Nunca dibujar un pin encima de un iframe de Google: se queda quieto y deja de ma
 - `/carta/` muestra Español / English, recuerda la elección y `?lang=en` abre directo en inglés (sirve para un QR aparte).
 - En la web: `import { traducirCarta } from './kit/core/idiomas.js'` y `traducirCarta(config, cats, prods, 'en')`.
 - Producción: los campos van en `productos.extra` (`supabase/migracion-campos.sql`).
+
+## Salón de belleza: turnos por profesional (kit 1.28)
+
+El módulo de canchas también sirve para estética, peluquería o barbería (primer uso: Estética & Beauty, Villa Bosch). Con `"rubro": "salon"` las "canchas" son profesionales o mesas y los "deportes" son servicios:
+
+```json
+"modulos": { "carta": false, "carrito": false, "canchas": true, "cartaQR": false, "admin": true },
+"canchas": { "rubro": "salon",
+  "canchas":  [{ "id": "adri", "nombre": "Adri" }, { "id": "m2", "nombre": "Mesa 2" }],
+  "deportes": [{ "id": "esculpidas", "nombre": "Uñas esculpidas", "duracion": 180, "cada": 60, "canchas": ["adri", "m2"] }],
+  "tarifas":  { "esculpidas": { "noPico": null } }, "demoNombres": ["Caro M."] }
+```
+
+- `cada` (minutos): cada cuánto se ofrece un inicio, si no es igual a la duración (sirve también para canchas).
+- Sin hora pico, sin seña y sin abonos de ejemplo. Un solo precio por servicio (`noPico`), editable en el panel; `null` = "Consultar".
+- `kit.canchas.reservar(sel, { nombre, telefono, comentario })`: el `comentario` (el diseño elegido) viaja al WhatsApp y se ve en la tarjeta del panel.
+- Los textos se cambian con `textos` en cliente.json (`canchas`: "Agenda", `canCancha`: "Profesional", `canDeporte`: "Servicio"…).
+- Producción: falta que `crear_turno_cancha` en Supabase guarde el `comentario` y respete `cada`.
